@@ -3,6 +3,139 @@ const cover = (id) =>
 
 export const blogPosts = [
   {
+    slug: "whatsapp-ai-automation-for-business",
+    title: "WhatsApp AI Automation for Business: Templates, Queues, and When You Need an Agent",
+    excerpt:
+      "Most WhatsApp “AI” is a canned reply. The useful build is a queue into your CRM, a named approver, and a clear line between a template, automation, and an agent.",
+    category: "AI",
+    topic: "ai",
+    layout: "vs-choice",
+    kicker: "Automation",
+    overlay: "WhatsApp ops",
+    publishedAt: "2026-12-01",
+    author: "Tech Eeez",
+    seoTitle: "WhatsApp AI Automation for Business | Tech Eeez",
+    seoDescription:
+      "How to brief WhatsApp AI automation: templates vs agents, CRM write-back, a human send, and Meta policy. For teams in the UK, UAE, and India. No ranking claims.",
+    relatedService: "ai-automation",
+    image: cover("photo-1556742049-0cfed4f6a45d"),
+    imageAlt: "Retail counter used to illustrate WhatsApp as a business front desk, not a Tech Eeez shop",
+    sections: [
+      {
+        heading: null,
+        paragraphs: [
+          "The number on the visiting card is the real inbox. A website form is the polite extra. If your team already lives in WhatsApp, a chatbot sticker on the homepage will not empty the unread pile. You need a queue, a system of record, and a person who still clicks send when money, a booking, or a customer record is involved.",
+          "Tech Eeez is an international AI and software agency. We build [AI automation](/services/ai-automation) and [AI agents](/services/ai-agents) for companies in the UK, UAE, and India. This article is the WhatsApp brief. It is not a country clone of the [UK](/blog/ai-agent-development-uk-businesses), [UAE](/blog/ai-agent-development-uae-dubai-businesses), or [India](/blog/ai-agent-development-india-mumbai-businesses) agent pages. Those cover tool-using agents. This page covers the channel most of those agents actually sit on.",
+        ],
+      },
+      {
+        heading: "Template, automation, or agent",
+        paragraphs: [
+          "A WhatsApp template is a pre-approved message you send outside the customer window: an order update, an appointment reminder, a payment link. If the job is “send this copy when the CRM status changes,” you need automation and a Business Solution Provider, not a model.",
+          "Automation is the plumbing: new chat becomes a lead, a label, a ticket, a row in Zoho or HubSpot. An [AI agent](/blog/ai-agents-vs-chatbots) is given a job and may look things up, draft a reply, and wait for a human. Mixing the three in one RFP is how you buy a demo that cannot send a template after 24 hours.",
+        ],
+      },
+      {
+        heading: "The 24-hour window and the policy you cannot skip",
+        paragraphs: [
+          "Once a customer messages you, you can reply freely inside the customer care window. Outside that window you send approved templates. That is Meta’s rule, not a slogan. If your vendor cannot explain who holds the WhatsApp Business Platform account, which BSP you use, and who approves template copy, stop the call.",
+          "We do not invent a green tick. Official Business API access sits with you or with a BSP you already pay. We connect the workflow. Unattended broadcasts, scraped numbers, and “AI that closes deals while you sleep” are how accounts get banned. We will not build that.",
+        ],
+      },
+      {
+        heading: "What a first WhatsApp workflow looks like",
+        paragraphs: [
+          "Week one maps the current human path: who picks up the phone, what they copy into the CRM, which messages they ignore. Week two connects one number to one system of record with logging on and send off. Week three replays real threads, including voice notes, photos of invoices, and Hinglish. Week four is a go or no-go.",
+          "If a labelled queue and a canned reply are enough, we ship that and call it automation. If the next step is “look up the party and draft from the rate list,” that is an agent sitting on the same number. Keep a named person in the loop for anything that leaves the company, changes a ledger, or collects money. Unattended UPI or card collection from a bot is a chargeback, not a case study.",
+        ],
+      },
+      {
+        heading: "UK, UAE, and India on the same channel",
+        paragraphs: [
+          "Indian and UAE desks often treat WhatsApp as the front desk. UK teams more often mix email, a form, and WhatsApp for a subset of customers. The brief still names the channel. We will not pretend a UK inbox is empty because Dubai runs on chat.",
+          "Languages have to be specified. Hinglish, English, and Arabic show up in the same week for some operators. We name the languages in the proposal, test on your threads, and route anything uncertain to a person. We do not claim every dialect on day one. The registered office stays Mumbai. We do not operate a UK or Dubai office.",
+        ],
+      },
+      {
+        heading: "How we measure a first month",
+        paragraphs: [
+          "We track whether the thread became a CRM row, whether a human had to rewrite the draft, and whether anything irreversible happened without approval. Time saved is a follow-up number once those three are stable.",
+          "If the system files twenty chats a day and a person sends eighteen drafts with light edits, that is a win. If staff mute the bot, we change the retrieval or we stop. We will not quote a rupee, dirham, or pound saving we have not measured on your volume.",
+        ],
+      },
+      {
+        heading: "What to do next",
+        paragraphs: [
+          "If the unread pile is the job, start on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917). Read the [AI automation service page](/services/ai-automation) for scope. If the next step needs tool use, use the [AI agent development page](/services/ai-agents) and the [agents versus chatbots article](/blog/ai-agents-vs-chatbots).",
+          "Bring ten real threads, including the ugly ones. We will tell you if a template and a queue are enough.",
+        ],
+      },
+    ],
+  },
+  {
+    slug: "rag-applications-business-knowledge",
+    title: "RAG Applications for Business Knowledge: Answers From Your Files, Not the Open Web",
+    excerpt:
+      "A useful knowledge assistant cites your policy and refuses when the file is missing. Uploading PDFs into a public chat is not that product.",
+    category: "AI",
+    topic: "ai",
+    layout: "vs-choice",
+    kicker: "RAG",
+    overlay: "Your documents",
+    publishedAt: "2026-12-01",
+    author: "Tech Eeez",
+    seoTitle: "RAG Applications for Business Knowledge | Tech Eeez",
+    seoDescription:
+      "How to brief a RAG application: approved documents, citations, refusal when retrieval is weak, and access control. For teams in the UK, UAE, and India.",
+    relatedService: "rag-applications",
+    image: cover("photo-1454165804606-c3d57bc86b40"),
+    imageAlt: "Documents and a laptop on a desk used to illustrate retrieval over business files",
+    sections: [
+      {
+        heading: null,
+        paragraphs: [
+          "Someone on the floor asks the same policy question every week. The answer lives in a PDF, a Notion page, or a WhatsApp forward from 2023. A public chatbot will guess. A [RAG application](/services/rag-applications) should look up the approved file, quote the passage, and stop if the file is not there.",
+          "Tech Eeez is an international AI and software agency. We build retrieval-augmented generation for companies in the UK, UAE, and India. This is the knowledge brief. It is separate from [WhatsApp automation](/blog/whatsapp-ai-automation-for-business) and from [AI agent development](/services/ai-agents). RAG grounds answers. An agent may then use those answers as one tool among others.",
+        ],
+      },
+      {
+        heading: "What RAG is, in operational terms",
+        paragraphs: [
+          "Retrieval-augmented generation means the model searches a closed set of your documents before it writes. The output should carry a citation: which file, which section. If retrieval is weak, the system should refuse or pass the question to a person. Fluent nonsense is the failure mode, not a feature.",
+          "Uploading a folder into a consumer chat is not that. You do not control retention, access, or whether the answer came from your rate list or from the open web. We choose hosting in discovery: your AWS or Azure account, a private index, and least privilege. We will not bolt residency on after a public demo. If personal data must stay in India under DPDP, or in a named region for a UAE or UK buyer, say so before we pick a host.",
+        ],
+      },
+      {
+        heading: "Start with a corpus the business already trusts",
+        paragraphs: [
+          "Week one is the source list: policies, product docs, SOPs, closed tickets you are allowed to reuse. If the shared drive is a mix of drafts and forwards, RAG will guess. Clean the source or start with twenty files the operations lead will sign.",
+          "Week two is chunking, access lists, and a question set from real staff. Week three scores answers: cited, partial, refused. Week four is a decision to watch it internally or stop. Stopping is cheaper than a year of a bot the floor staff ignore.",
+        ],
+      },
+      {
+        heading: "Where RAG sits next to agents and chatbots",
+        paragraphs: [
+          "A chatbot answers from a script or a model. RAG grounds those answers in your files. An agent may call RAG as a tool, then draft a WhatsApp or ticket reply. Read the [agents versus chatbots article](/blog/ai-agents-vs-chatbots) if the team is still arguing about the label. Do not buy an “agent platform” when the job is search over twenty PDFs.",
+          "Access control matters. Sales should not retrieve HR files. A customer-facing assistant should not see internal cost sheets. We implement roles against the same identity you already use, or we say in week one that the identity source is not ready.",
+        ],
+      },
+      {
+        heading: "What we will not promise",
+        paragraphs: [
+          "We will not claim the assistant will replace a knowledge manager. We will not claim an AI citation in Google or ChatGPT. We will not quote a headcount cut. Quality is whether staff get a cited answer on the questions you already ask, and whether the system stays quiet when the file is missing.",
+          "The people who build it are on the [About page](/about). Contact is +91 9619118917, WhatsApp on the same number, and support@techeeez.com. The registered office is in Mumbai. We do not operate a UK or Dubai office.",
+        ],
+      },
+      {
+        heading: "What to do next",
+        paragraphs: [
+          "If the shared drive is the job, start on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917). Read the [RAG applications service page](/services/rag-applications). Bring twenty trusted files and ten real questions, including ones that should return “I don’t know.”",
+          "If the next step is a WhatsApp queue, use the [automation brief](/blog/whatsapp-ai-automation-for-business). If it is tool use into a CRM, use [AI agent development](/services/ai-agents).",
+        ],
+      },
+    ],
+  },
+  {
     slug: "ai-agent-development-india-mumbai-businesses",
     title: "AI Agent Development for Indian Businesses: A Practical Brief from the Mumbai Office",
     excerpt:
@@ -47,14 +180,14 @@ export const blogPosts = [
         heading: "Chatbot, RAG, or agent",
         paragraphs: [
           "A chatbot answers from a script or a model. Retrieval-augmented generation grounds those answers in your rate list, return policy, and GST FAQ. An agent is given a job and may call tools: look up the party, draft a reply, open a ticket, stop when the source is weak. Indian teams often ask for an agent and need RAG plus a human send button first. That is the build that ships.",
-          "We wrote a longer comparison of agents and chatbots. Use that if the team is still arguing about the label. Use this page if the job is already a WhatsApp-to-system path. We also wrote a UK brief and a UAE brief for buyers who are not in India. Those pages are not this page with the city swapped. Time zone, data law, and the channel are different. Here the office and the working day are the same as yours.",
+          "We wrote a longer [comparison of agents and chatbots](/blog/ai-agents-vs-chatbots). Use that if the team is still arguing about the label. Use this page if the job is already a WhatsApp-to-system path. We also wrote a [UK brief](/blog/ai-agent-development-uk-businesses) and a [UAE brief](/blog/ai-agent-development-uae-dubai-businesses) for buyers who are not in India. Those pages are not this page with the city swapped. Time zone, data law, and the channel are different. Here the office and the working day are the same as yours.",
         ],
       },
       {
         heading: "The Mumbai office, and the offices we do not have",
         paragraphs: [
           "The registered office is Shop No 4017, 2nd Floor, Eaze Zone Mall, Sunder Nagar, Malad West, Mumbai 400064. Workshops can happen there. GST billing comes from an Indian entity at that address. Same IST as Bengaluru, Hyderabad, Pune, and Delhi. You do not need a 6.30am London call to ship a WhatsApp agent.",
-          "We will not list a Koramangala studio, a HITEC City floor, or a Cyber Hub meeting room we do not rent. Doorway pages that only change the city name are a short path to a penalty. The commercial URL is the AI agent development service page. This article supports it. If you need someone sitting in your office five days a week, hire that person. If you need an API, a prompt, an evaluation set, and a watched production lane, the people on the About page are the product.",
+          "We will not list a Koramangala studio, a HITEC City floor, or a Cyber Hub meeting room we do not rent. Doorway pages that only change the city name are a short path to a penalty. The commercial URL is the [AI agent development service page](/services/ai-agents). This article supports it. If you need someone sitting in your office five days a week, hire that person. If you need an API, a prompt, an evaluation set, and a watched production lane, the people on the [About page](/about) are the product.",
         ],
       },
       {
@@ -112,7 +245,7 @@ export const blogPosts = [
       {
         heading: "What to do next",
         paragraphs: [
-          "If you have a workflow, start on the contact page or WhatsApp +91 9619118917. Read the AI agent development service page for scope, and the agents versus chatbots article if the team is still choosing a shape. Bring the ten threads. We will tell you if a chatbot is enough.",
+          "If you have a workflow, start on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917). Read the [AI agent development service page](/services/ai-agents) for scope, and the [agents versus chatbots article](/blog/ai-agents-vs-chatbots) if the team is still choosing a shape. Bring the ten threads. We will tell you if a chatbot is enough.",
           "If you are not ready to build, the useful homework is still the same: one job, one system of record, one approver, and whether the first channel is WhatsApp. That document is worth more than another vendor reel filmed against a skyline.",
         ],
       },
@@ -162,7 +295,7 @@ export const blogPosts = [
         heading: "Chatbot, RAG, or agent",
         paragraphs: [
           "A chatbot answers. Retrieval-augmented generation grounds those answers in your rate cards, policies, and PDFs. An agent is given a job and may call tools: look up a unit, draft a reply, open a ticket, stop when the source is weak. UAE teams often ask for an Arabic-English agent and need RAG plus a human send button first. That is the build that ships.",
-          "We wrote a longer comparison of agents and chatbots. Use that if the team is still arguing about the label. Use this page if the job is already a WhatsApp-to-system path and you want a remote agency to build the first workflow. We also wrote a UK version of this brief, and an India brief for buyers who share the Mumbai office timezone. The UAE version is not a city swap. The queue, the hours, and the data rules are different.",
+          "We wrote a longer [comparison of agents and chatbots](/blog/ai-agents-vs-chatbots). Use that if the team is still arguing about the label. Use this page if the job is already a WhatsApp-to-system path and you want a remote agency to build the first workflow. We also wrote a [UK version](/blog/ai-agent-development-uk-businesses) of this brief, and an [India brief](/blog/ai-agent-development-india-mumbai-businesses) for buyers who share the Mumbai office timezone. The UAE version is not a city swap. The queue, the hours, and the data rules are different.",
         ],
       },
       {
@@ -176,7 +309,7 @@ export const blogPosts = [
         heading: "PDPL, residency, and what we will not promise",
         paragraphs: [
           "The UAE Personal Data Protection Law is a contract and architecture problem, not a slogan on a landing page. If personal data must stay in the UAE or in a named region, say so before we pick a host or an index. Access lists, logging, and a data processing schedule belong in the proposal. We will not bolt residency on after a public demo.",
-          "We will not quote a dirham saving we have not measured on your volume. We will not claim a ranking, an AI citation, or a headcount cut. We will not publish a /dubai/ clone of the homepage. Doorway pages that only change the emirate name are a short path to a penalty. The commercial URL is the AI agent development service page. This article supports it. The registered office stays Mumbai.",
+          "We will not quote a dirham saving we have not measured on your volume. We will not claim a ranking, an AI citation, or a headcount cut. We will not publish a /dubai/ clone of the homepage. Doorway pages that only change the emirate name are a short path to a penalty. The commercial URL is the [AI agent development service page](/services/ai-agents). This article supports it. The registered office stays Mumbai.",
         ],
       },
       {
@@ -226,7 +359,7 @@ export const blogPosts = [
       {
         heading: "What to do next",
         paragraphs: [
-          "If you have a workflow, start on the contact page or WhatsApp +91 9619118917. Read the AI agent development service page for scope, and the agents versus chatbots article if the team is still choosing a shape. Bring the ten threads. We will tell you if a chatbot is enough.",
+          "If you have a workflow, start on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917). Read the [AI agent development service page](/services/ai-agents) for scope, and the [agents versus chatbots article](/blog/ai-agents-vs-chatbots) if the team is still choosing a shape. Bring the ten threads. We will tell you if a chatbot is enough.",
           "If you are not ready to build, the useful homework is still the same: one job, one system of record, one approver, and whether the first channel is WhatsApp. That document is worth more than another vendor demo filmed against a Dubai skyline.",
         ],
       },
@@ -269,7 +402,7 @@ export const blogPosts = [
         heading: "Chatbot, RAG, or agent",
         paragraphs: [
           "A chatbot answers. Retrieval-augmented generation grounds those answers in your documents. An agent is given a job and is allowed to use tools: look up a record, draft a reply, open a ticket, stop when the source is weak. UK teams often ask for an agent and need RAG plus a human send button. That is not a lesser project. It is the one that ships.",
-          "We wrote a longer comparison of agents and chatbots. Use that if the team is still arguing about the label. Use this page if you already know you need tool use and you want a remote studio to build the first workflow. There is a UAE version and an India version of this brief. They are not city swaps.",
+          "We wrote a longer [comparison of agents and chatbots](/blog/ai-agents-vs-chatbots). Use that if the team is still arguing about the label. Use this page if you already know you need tool use and you want a remote studio to build the first workflow. There is a [UAE version](/blog/ai-agent-development-uae-dubai-businesses) and an [India version](/blog/ai-agent-development-india-mumbai-businesses) of this brief. They are not city swaps.",
         ],
       },
       {
@@ -291,7 +424,7 @@ export const blogPosts = [
       {
         heading: "What we will not do for UK search",
         paragraphs: [
-          "We will not publish a /uk/ clone of the homepage. Doorway pages that only change the city name are a short path to a penalty and a long path to no enquiries. The service page for AI agent development is the commercial URL. This article supports it. The office address stays Mumbai.",
+          "We will not publish a /uk/ clone of the homepage. Doorway pages that only change the city name are a short path to a penalty and a long path to no enquiries. The [service page for AI agent development](/services/ai-agents) is the commercial URL. This article supports it. The office address stays Mumbai.",
           "We will not add fake Google reviews, invented case studies, or a London phone number. Contact is +91 9619118917, WhatsApp on the same number, and support@techeeez.com.",
         ],
       },
@@ -337,7 +470,7 @@ export const blogPosts = [
       {
         heading: "What to do next",
         paragraphs: [
-          "If you have a workflow, start on the contact page or WhatsApp +91 9619118917. Read the AI agent development service page for scope, and the agents versus chatbots article if the team is still choosing a shape. Bring the ten examples. We will tell you if a chatbot is enough.",
+          "If you have a workflow, start on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917). Read the [AI agent development service page](/services/ai-agents) for scope, and the [agents versus chatbots article](/blog/ai-agents-vs-chatbots) if the team is still choosing a shape. Bring the ten examples. We will tell you if a chatbot is enough.",
           "If you are not ready to build, the useful homework is still the same: one job, one system of record, one approver. That document is worth more than another vendor demo. When you do brief us, say whether the first workflow is mail, voice, or an internal copilot. Mixing all three in month one is how these projects stall.",
         ],
       },
@@ -443,7 +576,7 @@ export const blogPosts = [
         paragraphs: [
           "Write down the job in one sentence, the systems involved, who approves irreversible steps, and how you will know it worked in four weeks. Bring a handful of real examples, including failures. If you cannot name those, you are not ready for an agent. You may still be ready for a chatbot or a cleaner knowledge base.",
           "From there we usually split the work: AI agent development for tool-using workflows, AI automation for rules and integrations, RAG when the model must ground answers in your documents, and custom SaaS when the product itself is the system. The labels matter less than the job.",
-          "If you want that conversation, start on the contact page, call or WhatsApp +91 9619118917, or read the AI agent development service page. Bring the workflow. We will tell you if a chatbot is enough.",
+          "If you want that conversation, start on the [contact page](/contact), call or [WhatsApp +91 9619118917](https://wa.me/919619118917), or read the [AI agent development service page](/services/ai-agents). There is also a [UK brief](/blog/ai-agent-development-uk-businesses), a [UAE brief](/blog/ai-agent-development-uae-dubai-businesses), and an [India brief](/blog/ai-agent-development-india-mumbai-businesses). Bring the workflow. We will tell you if a chatbot is enough.",
         ],
       },
       {
@@ -469,7 +602,7 @@ export const blogPosts = [
     publishedAt: "2026-07-01",
     seoTitle: "How Modern Web Development Helps Businesses Scale",
     seoDescription:
-      "Learn how modern web development decisions improve speed, reliability, and long-term business scalability for teams in Mumbai.",
+      "Learn how modern web development decisions improve speed, reliability, and long-term business scalability for teams in the UK, UAE, and India.",
     relatedService: "web-development",
     image: cover("photo-1498050108023-c3279e81b4d4"),
     imageAlt: "Developer working on a modern web application at a desk",
@@ -875,7 +1008,8 @@ export const getRelatedPosts = (slug, limit = 2) => {
 export const postPlainText = (post) =>
   post.sections
     .flatMap((section) => section.paragraphs || (section.body ? [section.body] : []))
-    .join(" ");
+    .join(" ")
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1");
 
 export const estimateReadingTime = (post) => {
   const words = postPlainText(post).split(/\s+/).length;

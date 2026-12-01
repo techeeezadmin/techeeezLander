@@ -6,6 +6,7 @@ import { BlogCard } from "../components/BlogCard";
 import { BlogCover } from "../components/BlogCover";
 import { PrimaryButton } from "../components/Buttons";
 import { Seo, breadcrumbJsonLd } from "../components/Seo";
+import { RichText } from "../components/RichText";
 import {
   estimateReadingTime,
   formatPostDate,
@@ -39,7 +40,7 @@ export function BlogPost() {
 
   if (!post) return <NotFound />;
 
-  const related = getRelatedPosts(post.slug);
+  const related = getRelatedPosts(post.slug, 3);
   const relatedService = getServiceBySlug(post.relatedService);
   const minutes = estimateReadingTime(post);
   const accent = getCategoryAccent(post.category);
@@ -108,12 +109,11 @@ export function BlogPost() {
                     ) : null}
                     <div className="space-y-4">
                       {paras.map((para, paraIndex) => (
-                        <p
+                        <RichText
                           key={para.slice(0, 48)}
+                          text={para}
                           className={index === 0 && paraIndex === 0 ? "article-lead" : undefined}
-                        >
-                          {para}
-                        </p>
+                        />
                       ))}
                     </div>
                   </section>

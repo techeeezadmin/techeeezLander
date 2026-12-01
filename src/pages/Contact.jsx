@@ -3,7 +3,7 @@ import { useSearchParams } from "react-router-dom";
 import { Breadcrumbs } from "../components/Breadcrumbs";
 import { FadeInUp } from "../components/FadeInUp";
 import { ExternalButton, SubmitButton } from "../components/Buttons";
-import { Seo, organizationJsonLd, breadcrumbJsonLd } from "../components/Seo";
+import { Seo, organizationJsonLd, breadcrumbJsonLd, faqJsonLd } from "../components/Seo";
 import { siteConfig } from "../data/site";
 
 const fieldClass =
@@ -50,7 +50,8 @@ export function Contact() {
             { name: "Home", path: "/" },
             { name: "Contact", path: "/contact" },
           ]),
-        ]}
+          faqJsonLd(siteConfig.contactFaqs),
+        ].filter(Boolean)}
       />
       <main className="mx-auto w-full max-w-7xl px-6 pb-20 pt-36">
         <div className="grid gap-16 lg:grid-cols-[1fr_1fr] lg:items-start">
@@ -122,6 +123,23 @@ export function Contact() {
             </form>
           </FadeInUp>
         </div>
+
+        {siteConfig.contactFaqs?.length ? (
+          <section className="mt-20 max-w-3xl border-t border-white/10 pt-16">
+            <h2 className="text-2xl font-medium">Questions before you write</h2>
+            <div className="mt-8 space-y-4">
+              {siteConfig.contactFaqs.map((item) => (
+                <details
+                  key={item.question}
+                  className="rounded-2xl border border-white/10 bg-[#18181c] px-5 py-4"
+                >
+                  <summary className="cursor-pointer text-lg font-medium">{item.question}</summary>
+                  <p className="mt-3 text-sm leading-6 text-[#D4D4D8]">{item.answer}</p>
+                </details>
+              ))}
+            </div>
+          </section>
+        ) : null}
 
         <address className="mt-24 grid gap-6 border-t border-white/10 pt-10 text-sm not-italic text-[#D4D4D8] md:grid-cols-4">
           <p>

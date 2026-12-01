@@ -32,7 +32,7 @@ export function ServiceDetail() {
   if (faqs) jsonLd.push(faqs);
   const relatedPosts = blogPosts
     .filter((post) => post.relatedService === service.slug)
-    .slice(0, 2);
+    .slice(0, 3);
 
   return (
     <>
@@ -180,7 +180,7 @@ export function ServiceDetail() {
               <span className="font-serif italic">action?</span>
             </h2>
             <p className="mt-5 max-w-xl text-[#D4D4D8]">
-              Talk to Tech Eeez in Mumbai about your current requirements and next-phase roadmap.
+              Talk to Tech Eeez about agents, automation, or software for teams in the UK, UAE, and India.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <PrimaryButton to="/contact">Start a project</PrimaryButton>

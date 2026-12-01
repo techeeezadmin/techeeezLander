@@ -13,7 +13,7 @@ export const services = [
     showcase: true,
     seoTitle: "AI Solutions & Automation Services | Tech Eeez",
     seoDescription:
-      "AI development and automation services from Tech Eeez in Mumbai — custom assistants, machine learning, and workflows that turn data into decisions.",
+      "AI development and automation services from Tech Eeez, an international agency — custom assistants, machine learning, and workflows that turn data into decisions.",
     capabilities: [
       "Custom AI assistants and internal copilots",
       "Process automation with machine learning",
@@ -88,6 +88,11 @@ export const services = [
         answer:
           "Yes. Tech Eeez is an international agency. We work with UK and UAE teams on overlapping hours, with WhatsApp and email as the default contact path. Our registered office is in Mumbai. We do not operate a UK or Dubai office.",
       },
+      {
+        question: "Where are the country-specific briefs?",
+        answer:
+          "There are practical articles for UK, UAE, and India AI agent work, plus a comparison of agents versus chatbots. The commercial page is AI Agent Development. We do not publish /uk/ or /dubai/ clones of the homepage.",
+      },
     ],
   },
   {
@@ -104,7 +109,7 @@ export const services = [
     showcase: false,
     seoTitle: "AI Automation Services | Tech Eeez",
     seoDescription:
-      "AI automation services from Tech Eeez — workflow automation, document processing, and AI-assisted operations for businesses in Mumbai, the UK, and the UAE.",
+      "AI automation services from Tech Eeez — workflow automation, document processing, and AI-assisted operations for businesses in the UK, UAE, and India.",
     capabilities: [
       "Workflow automation across CRM, email, spreadsheets, and internal tools",
       "Document and email processing into structured records",
@@ -130,6 +135,11 @@ export const services = [
         question: "Will this replace our existing software?",
         answer:
           "Usually no. Most automation sits on top of the CRM, helpdesk, or finance tools you already run. We replace a process, not a whole stack, unless the current tool is the bottleneck.",
+      },
+      {
+        question: "How is automation different from an AI agent?",
+        answer:
+          "Automation is the rules, queues, and integrations. An agent is given a job and may call tools. Many WhatsApp and CRM jobs start as automation. We only add an agent when the path needs judgement or tool use that a rule cannot cover.",
       },
     ],
   },
@@ -174,6 +184,11 @@ export const services = [
         answer:
           "We recommend saying so at the start of the call and offering a path to a person. That is clearer for the caller and safer for the business.",
       },
+      {
+        question: "Do you work with UK and UAE numbers?",
+        answer:
+          "Yes, as a build for the number and PBX you already have. We do not invent a local telecom licence. Outbound voice still needs consent and an honest opener.",
+      },
     ],
   },
   {
@@ -217,6 +232,11 @@ export const services = [
         answer:
           "Yes. Deployment depends on data sensitivity, existing cloud (AWS or Azure), and whether documents can leave the network. We choose the hosting model in discovery, not after the app is built.",
       },
+      {
+        question: "Will this replace our shared drive?",
+        answer:
+          "It sits on the documents you already trust. If the files are a mess of forwards and drafts, retrieval will guess. We clean the corpus or start smaller. The system should refuse when the source is weak.",
+      },
     ],
   },
   {
@@ -233,7 +253,7 @@ export const services = [
     showcase: false,
     seoTitle: "SaaS Development Company | Tech Eeez",
     seoDescription:
-      "SaaS product development from Tech Eeez in Mumbai — MVPs, multi-tenant web apps, and custom software products built to launch, learn, and scale.",
+      "SaaS product development from Tech Eeez — MVPs, multi-tenant web apps, and custom software products for teams in the UK, UAE, and India.",
     capabilities: [
       "MVP scoping and first production release",
       "Multi-tenant web applications with roles and audit trails",
@@ -276,7 +296,7 @@ export const services = [
     showcase: true,
     seoTitle: "Web Development Services | Tech Eeez",
     seoDescription:
-      "Web development company in Mumbai building fast, conversion-ready websites and web apps with modern frameworks and performance-focused delivery.",
+      "Web development from Tech Eeez, an international agency building fast, conversion-ready websites and web apps with modern frameworks and performance-focused delivery.",
     capabilities: [
       "Responsive interfaces across devices",
       "Modern frontend architectures",
