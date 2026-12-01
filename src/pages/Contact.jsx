@@ -11,6 +11,7 @@ const fieldClass =
 
 export function Contact() {
   const [status, setStatus] = useState("idle");
+  const [error, setError] = useState("");
   const [params] = useSearchParams();
   const intent = params.get("intent");
   const defaultMessage =
@@ -20,22 +21,35 @@ export function Contact() {
         ? "I would like to improve our search visibility across Google and AI-powered discovery."
         : "";
 
-  const onSubmit = (event) => {
+  const onSubmit = async (event) => {
     event.preventDefault();
-    const form = new FormData(event.currentTarget);
-    const name = form.get("name");
-    const email = form.get("email");
-    const message = form.get("message");
-    const phone = form.get("phone");
-    const company = form.get("company");
-    if (form.get("website")) return;
+    const formEl = event.currentTarget;
+    const data = new FormData(formEl);
+    if (data.get("_gotcha")) return;
+    data.set("_subject", `Project inquiry from ${data.get("name") || "techeeez.com"}`);
     setStatus("sending");
-    const subject = encodeURIComponent(`Project inquiry from ${name}`);
-    const body = encodeURIComponent(
-      `${message}\n\nFrom: ${name} <${email}>\nPhone: ${phone || "-"}\nCompany: ${company || "-"}`,
-    );
-    window.location.href = `mailto:${siteConfig.email}?subject=${subject}&body=${body}`;
-    window.setTimeout(() => setStatus("sent"), 600);
+    setError("");
+    try {
+      const response = await fetch(siteConfig.formspree, {
+        method: "POST",
+        body: data,
+        headers: { Accept: "application/json" },
+      });
+      if (response.ok) {
+        setStatus("sent");
+        formEl.reset();
+        return;
+      }
+      const payload = await response.json().catch(() => ({}));
+      setStatus("error");
+      setError(
+        payload.error ||
+          "The message could not be sent. Use WhatsApp or email instead.",
+      );
+    } catch {
+      setStatus("error");
+      setError("The message could not be sent. Use WhatsApp or email instead.");
+    }
   };
 
   return (
@@ -76,7 +90,14 @@ export function Contact() {
           </FadeInUp>
 
           <FadeInUp delay={80}>
-            <form onSubmit={onSubmit} noValidate={false}>
+            <form
+              action={siteConfig.formspree}
+              method="POST"
+              onSubmit={onSubmit}
+              noValidate={false}
+            >
+              <input type="hidden" name="_subject" value="Project inquiry from techeeez.com" />
+              {intent ? <input type="hidden" name="intent" value={intent} /> : null}
               <div className="grid gap-6 md:grid-cols-2">
                 <label className="relative block text-sm text-[#D4D4D8]">
                   Full Name *
@@ -97,7 +118,7 @@ export function Contact() {
               </div>
               <label className="hidden">
                 Website
-                <input name="website" tabIndex={-1} autoComplete="off" />
+                <input name="_gotcha" tabIndex={-1} autoComplete="off" />
               </label>
               <label className="mt-6 block text-sm text-[#D4D4D8]">
                 Message *
@@ -117,7 +138,12 @@ export function Contact() {
               </SubmitButton>
               {status === "sent" ? (
                 <p className="mt-4 text-sm text-[#D4D4D8]" role="status">
-                  Opening your email client so we can continue the conversation.
+                  Message sent. We will reply by email.
+                </p>
+              ) : null}
+              {status === "error" ? (
+                <p className="mt-4 text-sm text-[#F5A8A8]" role="alert">
+                  {error}
                 </p>
               ) : null}
             </form>

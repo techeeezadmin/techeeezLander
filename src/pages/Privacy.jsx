@@ -19,8 +19,9 @@ export function Privacy() {
       >
         <div className="max-w-[720px] space-y-5 text-[16px] leading-7 text-[#D4D4D8]">
           <p>
-            Tech Eeez may collect contact details submitted through forms for
-            communication and service inquiry purposes.
+            Tech Eeez may collect contact details submitted through the website
+            form for communication and service inquiry purposes. Form submissions
+            are delivered via Formspree to support@techeeez.com.
           </p>
           <p>
             Submitted data should only be used for legitimate business
