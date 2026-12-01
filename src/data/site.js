@@ -6,6 +6,7 @@ export const siteConfig = {
   url: "https://techeeez.com",
   gtmId: "GTM-TD3VHTLR",
   email: "support@techeeez.com",
+  formspree: "https://formspree.io/f/xnpdeabw",
   phone: "+91 9619118917",
   whatsapp: "https://wa.me/919619118917",
   address: {
