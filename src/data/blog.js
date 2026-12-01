@@ -469,7 +469,7 @@ export const blogPosts = [
     publishedAt: "2026-07-01",
     seoTitle: "How Modern Web Development Helps Businesses Scale",
     seoDescription:
-      "Learn how modern web development decisions improve speed, reliability, and long-term business scalability for teams in Mumbai.",
+      "Learn how modern web development decisions improve speed, reliability, and long-term business scalability for teams in the UK, UAE, and India.",
     relatedService: "web-development",
     image: cover("photo-1498050108023-c3279e81b4d4"),
     imageAlt: "Developer working on a modern web application at a desk",

@@ -72,7 +72,7 @@ const staticPages = [
     path: "/work",
     title: "Tech Eeez Projects & Case Studies",
     description:
-      "Selected clients and partnerships by Tech Eeez — product, platform, and digital delivery in Mumbai.",
+      "Selected clients and partnerships by Tech Eeez — product, platform, and digital delivery for teams in the UK, UAE, and India.",
     h1: "Selected clients",
     excerpt: "A focused snapshot of organizations that have worked with Tech Eeez.",
     changefreq: "monthly",

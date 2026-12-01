@@ -87,7 +87,7 @@ function blogIndexJsonLd() {
         "@type": "Blog",
         name: "Tech Eeez Insights",
         description:
-          "Practical writing on SEO, AI search, web development, cloud, analytics, and software from Tech Eeez in Mumbai.",
+          "Practical writing on SEO, AI search, web development, cloud, analytics, and software from Tech Eeez, an international AI and software agency.",
         url: `${siteConfig.url}/blog`,
         publisher: {
           "@type": "Organization",

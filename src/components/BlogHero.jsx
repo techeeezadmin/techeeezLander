@@ -53,9 +53,9 @@ export function BlogPageIntro() {
         </span>
       </h1>
       <p className="blog-intro__lede">
-        Practical writing from Tech Eeez in Mumbai on web development, cloud,
+        Practical writing from Tech Eeez on AI agents, web development, cloud,
         analytics, cybersecurity, mobile apps, and system integration — written
-        for teams that need to ship with clarity.
+        for teams in the UK, UAE, and India.
       </p>
       <div className="blog-intro__actions">
         <PrimaryButton to="/contact">Talk to our team</PrimaryButton>

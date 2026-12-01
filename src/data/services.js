@@ -13,7 +13,7 @@ export const services = [
     showcase: true,
     seoTitle: "AI Solutions & Automation Services | Tech Eeez",
     seoDescription:
-      "AI development and automation services from Tech Eeez in Mumbai — custom assistants, machine learning, and workflows that turn data into decisions.",
+      "AI development and automation services from Tech Eeez, an international agency — custom assistants, machine learning, and workflows that turn data into decisions.",
     capabilities: [
       "Custom AI assistants and internal copilots",
       "Process automation with machine learning",
@@ -104,7 +104,7 @@ export const services = [
     showcase: false,
     seoTitle: "AI Automation Services | Tech Eeez",
     seoDescription:
-      "AI automation services from Tech Eeez — workflow automation, document processing, and AI-assisted operations for businesses in Mumbai, the UK, and the UAE.",
+      "AI automation services from Tech Eeez — workflow automation, document processing, and AI-assisted operations for businesses in the UK, UAE, and India.",
     capabilities: [
       "Workflow automation across CRM, email, spreadsheets, and internal tools",
       "Document and email processing into structured records",
@@ -233,7 +233,7 @@ export const services = [
     showcase: false,
     seoTitle: "SaaS Development Company | Tech Eeez",
     seoDescription:
-      "SaaS product development from Tech Eeez in Mumbai — MVPs, multi-tenant web apps, and custom software products built to launch, learn, and scale.",
+      "SaaS product development from Tech Eeez — MVPs, multi-tenant web apps, and custom software products for teams in the UK, UAE, and India.",
     capabilities: [
       "MVP scoping and first production release",
       "Multi-tenant web applications with roles and audit trails",
@@ -276,7 +276,7 @@ export const services = [
     showcase: true,
     seoTitle: "Web Development Services | Tech Eeez",
     seoDescription:
-      "Web development company in Mumbai building fast, conversion-ready websites and web apps with modern frameworks and performance-focused delivery.",
+      "Web development from Tech Eeez, an international agency building fast, conversion-ready websites and web apps with modern frameworks and performance-focused delivery.",
     capabilities: [
       "Responsive interfaces across devices",
       "Modern frontend architectures",

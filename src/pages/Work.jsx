@@ -20,7 +20,7 @@ export function Work() {
     <>
       <Seo
         title="Tech Eeez Projects & Case Studies"
-        description="Selected clients and partnerships by Tech Eeez — product, platform, and digital delivery in Mumbai."
+        description="Selected clients and partnerships by Tech Eeez — product, platform, and digital delivery for teams in the UK, UAE, and India."
         path="/work"
         jsonLd={breadcrumbJsonLd([
           { name: "Home", path: "/" },
