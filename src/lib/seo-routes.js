@@ -97,6 +97,14 @@ const staticPages = [
     excerpt: `Email ${siteConfig.email}, call ${siteConfig.phone}, or WhatsApp ${siteConfig.phone}.`,
     changefreq: "monthly",
     priority: "0.8",
+    jsonLd: [
+      organizationJsonLd(),
+      breadcrumbJsonLd([
+        { name: "Home", path: "/" },
+        { name: "Contact", path: "/contact" },
+      ]),
+      faqJsonLd(siteConfig.contactFaqs),
+    ].filter(Boolean),
   },
   {
     path: "/privacy-policy",

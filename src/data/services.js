@@ -88,6 +88,11 @@ export const services = [
         answer:
           "Yes. Tech Eeez is an international agency. We work with UK and UAE teams on overlapping hours, with WhatsApp and email as the default contact path. Our registered office is in Mumbai. We do not operate a UK or Dubai office.",
       },
+      {
+        question: "Where are the country-specific briefs?",
+        answer:
+          "There are practical articles for UK, UAE, and India AI agent work, plus a comparison of agents versus chatbots. The commercial page is AI Agent Development. We do not publish /uk/ or /dubai/ clones of the homepage.",
+      },
     ],
   },
   {
@@ -130,6 +135,11 @@ export const services = [
         question: "Will this replace our existing software?",
         answer:
           "Usually no. Most automation sits on top of the CRM, helpdesk, or finance tools you already run. We replace a process, not a whole stack, unless the current tool is the bottleneck.",
+      },
+      {
+        question: "How is automation different from an AI agent?",
+        answer:
+          "Automation is the rules, queues, and integrations. An agent is given a job and may call tools. Many WhatsApp and CRM jobs start as automation. We only add an agent when the path needs judgement or tool use that a rule cannot cover.",
       },
     ],
   },
@@ -174,6 +184,11 @@ export const services = [
         answer:
           "We recommend saying so at the start of the call and offering a path to a person. That is clearer for the caller and safer for the business.",
       },
+      {
+        question: "Do you work with UK and UAE numbers?",
+        answer:
+          "Yes, as a build for the number and PBX you already have. We do not invent a local telecom licence. Outbound voice still needs consent and an honest opener.",
+      },
     ],
   },
   {
@@ -216,6 +231,11 @@ export const services = [
         question: "Can this run on our own cloud or private network?",
         answer:
           "Yes. Deployment depends on data sensitivity, existing cloud (AWS or Azure), and whether documents can leave the network. We choose the hosting model in discovery, not after the app is built.",
+      },
+      {
+        question: "Will this replace our shared drive?",
+        answer:
+          "It sits on the documents you already trust. If the files are a mess of forwards and drafts, retrieval will guess. We clean the corpus or start smaller. The system should refuse when the source is weak.",
       },
     ],
   },

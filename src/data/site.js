@@ -72,6 +72,28 @@ export const siteConfig = {
     { href: "/contact", label: "Contact" },
   ],
   social: [],
+  contactFaqs: [
+    {
+      question: "Do you have an office in the UK or Dubai?",
+      answer:
+        "No. Tech Eeez is an international agency. The registered office is in Malad West, Mumbai. We work with UK and UAE teams remotely on overlapping hours. We do not operate a UK or Dubai office.",
+    },
+    {
+      question: "How do I start a project?",
+      answer:
+        "WhatsApp +91 9619118917, email support@techeeez.com, or the form on this page. Bring one workflow, the systems it touches, and who approves send.",
+    },
+    {
+      question: "Can we visit the Mumbai office?",
+      answer:
+        "Yes. Book it. The address is Shop No 4017, 2nd Floor Eaze Zone Mall, Sunder Nagar, Malad West, Mumbai 400064.",
+    },
+    {
+      question: "Do you work only with Indian companies?",
+      answer:
+        "No. A large share of the work is for UK and UAE teams. The same people also build for Indian companies.",
+    },
+  ],
 };
 
 export const videos = {

@@ -1709,6 +1709,17 @@ button:hover .btn-arrow {
   color: #f4f4f5;
 }
 
+.article-link {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+  text-decoration-color: rgba(255, 255, 255, 0.35);
+}
+
+.article-link:hover {
+  text-decoration-color: rgba(255, 255, 255, 0.85);
+}
+
 .process-rail {
   position: relative;
 }
