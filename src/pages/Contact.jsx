@@ -1,8 +1,9 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import { Breadcrumbs } from "../components/Breadcrumbs";
 import { FadeInUp } from "../components/FadeInUp";
 import { ExternalButton, SubmitButton } from "../components/Buttons";
+import { ContactSuccess } from "../components/ContactSuccess";
 import { Seo, organizationJsonLd, breadcrumbJsonLd, faqJsonLd } from "../components/Seo";
 import { siteConfig } from "../data/site";
 
@@ -20,6 +21,17 @@ export function Contact() {
       : intent === "visibility"
         ? "I would like to improve our search visibility across Google and AI-powered discovery."
         : "";
+
+  useEffect(() => {
+    if (status !== "sent") return undefined;
+    document.getElementById("contact-sent")?.scrollIntoView({
+      behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches
+        ? "auto"
+        : "smooth",
+      block: "center",
+    });
+    return undefined;
+  }, [status]);
 
   const onSubmit = async (event) => {
     event.preventDefault();
@@ -90,6 +102,9 @@ export function Contact() {
           </FadeInUp>
 
           <FadeInUp delay={80}>
+            {status === "sent" ? (
+              <ContactSuccess onReset={() => setStatus("idle")} />
+            ) : (
             <form
               action={siteConfig.formspree}
               method="POST"
@@ -136,17 +151,13 @@ export function Contact() {
               <SubmitButton loading={status === "sending"} className="mt-8">
                 Send message
               </SubmitButton>
-              {status === "sent" ? (
-                <p className="mt-4 text-sm text-[#D4D4D8]" role="status">
-                  Message sent. We will reply by email.
-                </p>
-              ) : null}
               {status === "error" ? (
                 <p className="mt-4 text-sm text-[#F5A8A8]" role="alert">
                   {error}
                 </p>
               ) : null}
             </form>
+            )}
           </FadeInUp>
         </div>
 
