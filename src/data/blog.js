@@ -3,6 +3,90 @@ const cover = (id) =>
 
 export const blogPosts = [
   {
+    slug: "ai-agents-uae-businesses-december-2026",
+    title: "AI Agents for UAE Businesses in December 2026: WhatsApp, PDPL, and Sunday–Thursday Hours",
+    excerpt:
+      "A December working brief for UAE operators: WhatsApp as the front desk, Sunday–Thursday overlap with Mumbai, PDPL in the contract, and remote delivery with no invented Dubai office.",
+    category: "AI",
+    topic: "ai",
+    layout: "vs-choice",
+    kicker: "December",
+    overlay: "UAE Dec 2026",
+    publishedAt: "2026-12-02",
+    author: "Tech Eeez",
+    seoTitle: "AI Agents for UAE Businesses, December 2026 | Tech Eeez",
+    seoDescription:
+      "December 2026 AI agent brief for UAE businesses: WhatsApp as the front desk, Sunday–Thursday overlap, PDPL and residency, remote delivery from Mumbai. No Dubai office.",
+    relatedService: "ai-agents",
+    image: cover("photo-1556761175-5973dc0f32e7"),
+    imageAlt: "Team at a table used to illustrate a UAE AI agent working brief, not a Tech Eeez Dubai office",
+    sections: [
+      {
+        heading: null,
+        paragraphs: [
+          "The [November UAE agent brief](/blog/ai-agent-development-uae-dubai-businesses) is the longer remote-delivery piece: tools, a named approver, and why a free-zone plaque is not the product. This page is the December rotation. It exists because year-end in the Emirates is a real calendar, not a new city landing page. Hospitality, property, and trade desks are still on WhatsApp. Procurement still wants a vendor locked before January. None of that needs a `/dubai/` clone.",
+          "Tech Eeez is an international AI and software agency. We build [AI agents](/services/ai-agents) for companies in the UAE, the UK, and India. Delivery is remote from the Mumbai registered office. We do not operate a Dubai, DIFC, ADGM, or UK office, and we will not invent one for December search. If you need the people who will actually build the first workflow, they are on the [About page](/about): Aman Satija, Neeraj Shukla, Rahul Pandey, Saurabh Singh, and Karma.",
+        ],
+      },
+      {
+        heading: "Why this is a December brief, not a city swap",
+        paragraphs: [
+          "Doorway pages that only change the emirate name are a penalty path. This article does not repeat the November outline with a skyline swap. It answers four December questions a UAE operator actually has: what is still the front desk, which hours overlap with Mumbai, what PDPL has to be in the contract before a host is picked, and what is sane to start before the year turns.",
+          "If you want the full chatbot-versus-agent shape, residency list, and procurement one-pager, use the [November UAE brief](/blog/ai-agent-development-uae-dubai-businesses). Use this page if you are choosing a first workflow in the next four weeks.",
+        ],
+      },
+      {
+        heading: "WhatsApp is still the UAE front desk",
+        paragraphs: [
+          "December does not move the queue onto the website form. Guests, viewers, and trade counterparts still open the number on the visiting card. The CRM is the thing nobody updated. An [AI agent](/blog/ai-agents-vs-chatbots) that only watches a web form will miss the real inbox. An agent allowed to read a business WhatsApp thread, look up the account, draft a reply, and wait for a human send is closer to how the desk works this month.",
+          "That is still tool use with a person in the loop, not a canned “Thank you for contacting us.” Unattended Arabic or English auto-send on a peak-season thread is how you get a public complaint. If the job is only a labelled queue and a template, start with [WhatsApp automation](/blog/whatsapp-ai-automation-for-business) and call it automation. Keep a named approver for anything that leaves the company, changes a record, or collects a dirham.",
+        ],
+      },
+      {
+        heading: "Sunday–Thursday overlap with Mumbai, in this calendar",
+        paragraphs: [
+          "UAE is UTC+4. India is UTC+5:30. The shared window is most of a working day, not a thin morning slot. The Emirates run Sunday to Thursday. Mumbai’s weekday sits Monday to Friday, often with Saturday still in the office. Monday to Thursday is the clean overlap for workshops and go-lives. Sunday in the UAE needs a named person in Mumbai who is actually on. Friday in the UAE is off; Mumbai can still ship async.",
+          "December adds named closures, not a 24-hour Business Bay NOC. UAE National Day week, year-end close, and visitor season hit the same WhatsApp number. Indian Christmas week can thin the studio. Write the days your desk is shut and the days ours is into the proposal. We plan live sessions on the overlap. We do not pretend to staff overnight coverage we do not run. Async sits on WhatsApp and email, including [WhatsApp +91 9619118917](https://wa.me/919619118917).",
+        ],
+      },
+      {
+        heading: "PDPL belongs in the December contract",
+        paragraphs: [
+          "The UAE Personal Data Protection Law is a contract and architecture problem. If personal data must stay in the UAE or in a named region, say so before we pick a host, an index, or a model vendor. Access lists, logging, a data processing schedule, and who may see a WhatsApp transcript belong in the proposal you sign this month. We will not bolt residency onto a public demo in January.",
+          "We are not your counsel and we will not quote a compliance badge we do not hold. We will name the region, the least-privilege accounts, and the retention period for drafts and recordings. If you cannot say where customer data is allowed to live, you are not ready for an agent that reads the inbox. You are ready for a one-page residency note.",
+        ],
+      },
+      {
+        heading: "Voice, chat, or a tool-using agent this month",
+        paragraphs: [
+          "December RFPs often mix three jobs: empty the WhatsApp pile, catch missed calls, and look up a CRM row. Those are three products. Chat is [WhatsApp automation](/blog/whatsapp-ai-automation-for-business) or an agent on that number. Missed calls are an [AI voice agent](/blog/ai-voice-agents-for-business) on a line you already control, with an honest opener and a handoff. Tool use into Zoho, HubSpot, or a property desk is [AI agent development](/services/ai-agents).",
+          "Mixing all three in the last three weeks of the year is how a project becomes slideware. Pick the channel that already holds the volume. If the unread pile is chat, start there. If the missed-call list is worse, read the voice brief and keep the same human-approval rule.",
+        ],
+      },
+      {
+        heading: "What is sane to start before the year turns",
+        paragraphs: [
+          "A four-week path still fits: week one maps the current human path on WhatsApp, including mixed Arabic and English and the ugly duplicates from a portal. Week two connects one number to one system of record with logging on and send off. Week three replays ten real threads. Week four is a go or a stop. Stopping is cheaper than carrying a bot through January that the floor staff mute.",
+          "Do not open a four-channel platform, a new free-zone entity, or an unsupervised send in December. If a rule-based label and a canned reply are enough for the holiday peak, we build that and still call it automation. Named clients and shipped work sit on the [Work page](/work). We will not pad this brief with invented logos, dirham savings, or rankings.",
+        ],
+      },
+      {
+        heading: "What we will not put on a UAE page",
+        paragraphs: [
+          "We will not publish a `/dubai/` or `/uae/` clone of the homepage. We will not list a DIFC, ADGM, or Business Bay office we do not have. The registered office stays Mumbai. Contact is +91 9619118917, WhatsApp on the same number, and support@techeeez.com.",
+          "We will not claim a Google ranking, an AI citation, a testimonial we were not given, or a headcount cut. Quality is whether a December thread became a CRM row, whether a human had to rewrite the draft, and whether anything irreversible happened without approval.",
+        ],
+      },
+      {
+        heading: "What to do next",
+        paragraphs: [
+          "If you have a workflow, start on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917). Read the [AI agent development service page](/services/ai-agents) for scope. Bring ten real threads, including the ones you would rather not show a vendor.",
+          "For the longer remote-delivery brief, use the [November UAE article](/blog/ai-agent-development-uae-dubai-businesses). If the missed-call list is the job, use the [voice agents brief](/blog/ai-voice-agents-for-business). If the unread pile is chat without tool use yet, use [WhatsApp automation](/blog/whatsapp-ai-automation-for-business).",
+        ],
+      },
+    ],
+  },
+  {
     slug: "whatsapp-ai-automation-for-business",
     title: "WhatsApp AI Automation for Business: Templates, Queues, and When You Need an Agent",
     excerpt:
@@ -360,7 +444,7 @@ export const blogPosts = [
         heading: "What to do next",
         paragraphs: [
           "If you have a workflow, start on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917). Read the [AI agent development service page](/services/ai-agents) for scope, and the [agents versus chatbots article](/blog/ai-agents-vs-chatbots) if the team is still choosing a shape. Bring the ten threads. We will tell you if a chatbot is enough.",
-          "If you are not ready to build, the useful homework is still the same: one job, one system of record, one approver, and whether the first channel is WhatsApp. That document is worth more than another vendor demo filmed against a Dubai skyline.",
+          "For the December working calendar — Sunday–Thursday overlap, PDPL in the contract, and what is sane to start before January — use the [December 2026 UAE brief](/blog/ai-agents-uae-businesses-december-2026). If you are not ready to build, the useful homework is still the same: one job, one system of record, one approver, and whether the first channel is WhatsApp. That document is worth more than another vendor demo filmed against a Dubai skyline.",
         ],
       },
     ],
