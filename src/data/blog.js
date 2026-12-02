@@ -85,6 +85,75 @@ export const blogPosts = [
         ],
       },
     ],
+  },  {
+    slug: "ai-voice-agents-for-business",
+    title: "AI Voice Agents for Business: When a Call Should Be Answered by Software",
+    excerpt:
+      "A useful voice agent answers overflow and after-hours calls, writes a structured note, and hands off. A cheaper IVR that traps the caller is a different product.",
+    category: "AI",
+    topic: "ai",
+    layout: "vs-choice",
+    kicker: "Voice",
+    overlay: "On the line",
+    publishedAt: "2026-12-02",
+    author: "Tech Eeez",
+    seoTitle: "AI Voice Agents for Business | Tech Eeez",
+    seoDescription:
+      "How to brief an AI voice agent: inbound overflow, after-hours capture, honest opener, handoff, and the number you already have. For teams in the UK, UAE, and India.",
+    relatedService: "ai-voice-agents",
+    image: cover("photo-1525182008055-f88b95ff7980"),
+    imageAlt: "Person on a headset taking a business call, used to illustrate voice agents rather than a Tech Eeez office",
+    sections: [
+      {
+        heading: null,
+        paragraphs: [
+          "The missed-call list is a quieter inbox than WhatsApp and a harsher one. A caller who gets hold music, a six-option tree, then silence will not fill in your website form. They will try a competitor who picks up. If the job is “catch the enquiry and give a person a clean note,” that is an [AI voice agent](/services/ai-voice-agents), not a chatbot with a speaker icon.",
+          "Tech Eeez is an international AI and software agency. We build voice agents for companies in the UK, UAE, and India. This page is the voice brief. It is not a rewrite of the [UK](/blog/ai-agent-development-uk-businesses), [UAE](/blog/ai-agent-development-uae-dubai-businesses), or [India](/blog/ai-agent-development-india-mumbai-businesses) agent articles, and it is not the [WhatsApp automation](/blog/whatsapp-ai-automation-for-business) brief. Those cover tools and chat. This one covers the phone number on the ads and the door.",
+        ],
+      },
+      {
+        heading: "Voice agent, IVR, chatbot, WhatsApp",
+        paragraphs: [
+          "An IVR is a menu: press 1 for sales. A chatbot types. [WhatsApp automation](/blog/whatsapp-ai-automation-for-business) sits on a thread you already have. A voice agent talks, listens, and is allowed a small set of jobs: capture a name and reason, answer a published FAQ, book into a slot you actually have, then pass the recording or summary to a person.",
+          "If the caller must pay, sign, or change a live record, a human still clicks. An [AI agent](/blog/ai-agents-vs-chatbots) that can use tools is a cousin of this build, not a substitute. Mixing “replace the reception desk” with “never let a caller wait” in one RFP is how you buy a demo that collapses on a noisy line.",
+        ],
+      },
+      {
+        heading: "What a first inbound flow looks like",
+        paragraphs: [
+          "Week one is the current human path: which number rings, who picks up, what they type into the CRM, which calls they send to voicemail. We write the questions the agent is allowed to answer and the questions it must refuse. Week two connects one number or one SIP trunk you already control, with recording on, outbound off, and a named queue for handoff. Week three is dirty audio: interruptions, two people on speaker, a road, an accent the demo never heard. Week four is a go or a stop.",
+          "After-hours coverage is the honest first win. Business-hours overflow is the second. Replacing every receptionist on day one is not a first win. If a labelled voicemail and a callback SLA are enough, we say so and we do not sell a model.",
+        ],
+      },
+      {
+        heading: "The opener, the recording, and the handoff",
+        paragraphs: [
+          "Callers should hear that they are speaking to an assistant and that they can ask for a person. That is clearer for them and safer for you. We record with a stated purpose and a retention period you name. Hidden recording and “the AI will close the deal” openers are how you get a complaint, not a case study.",
+          "Handoff is the product. The agent writes a structured note: who called, which number, what they wanted, what was promised, and the recording or transcript link. If that note does not land in the same CRM or helpdesk your staff already open, the build is a toy. Warm transfer where the carrier and PBX allow it; otherwise a callback queue with an owner. Dead air after “please hold” is a failed handoff.",
+        ],
+      },
+      {
+        heading: "Your number, your PBX, three markets",
+        paragraphs: [
+          "We build against the number and PBX you already have: a UK geographic or 03, a UAE landline, an Indian mobile or DID. We do not invent a local telecom licence, a DIFC switch, or a Ofcom registration you do not hold. Outbound voice needs consent and an honest opener. Cold AI autodial is not a service we will ship.",
+          "UK callers often expect a quick path to a person during advertised hours. UAE desks mix English and Arabic, Sunday to Thursday. Indian lines mix English, Hindi, and Hinglish, often on WhatsApp in the same hour as the missed call. Name the languages in the proposal. We test with native speakers on your real numbers. We do not claim every dialect on day one. The registered office stays Mumbai. We do not operate a UK or Dubai office.",
+        ],
+      },
+      {
+        heading: "What we will not promise",
+        paragraphs: [
+          "We will not quote a pick-up rate or a cost-per-call we have not measured on your trunk. We will not claim the agent is indistinguishable from a trained receptionist. We will not claim it can handle abuse, legal threats, or medical advice. Those go to a person or the call ends.",
+          "Quality is whether overflow and after-hours calls become CRM rows with a usable note, and whether callers who ask for a human get one. If staff mute the line, we change the flow or we stop. The people who build it are on the [About page](/about).",
+        ],
+      },
+      {
+        heading: "What to do next",
+        paragraphs: [
+          "If missed calls are the job, start on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917). Read the [AI voice agents service page](/services/ai-voice-agents) for scope. Bring last month’s call volume, the number that should ring, and ten recordings or notes of calls that went badly.",
+          "If the unread pile is chat, use the [WhatsApp automation brief](/blog/whatsapp-ai-automation-for-business). If the next step is tool use into a CRM without a live call, use [AI agent development](/services/ai-agents).",
+        ],
+      },
+    ],
   },
   {
     slug: "whatsapp-ai-automation-for-business",
@@ -150,7 +219,7 @@ export const blogPosts = [
       {
         heading: "What to do next",
         paragraphs: [
-          "If the unread pile is the job, start on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917). Read the [AI automation service page](/services/ai-automation) for scope. If the next step needs tool use, use the [AI agent development page](/services/ai-agents) and the [agents versus chatbots article](/blog/ai-agents-vs-chatbots).",
+          "If the unread pile is the job, start on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917). Read the [AI automation service page](/services/ai-automation) for scope. If the missed-call list is the job, use the [voice agents brief](/blog/ai-voice-agents-for-business). If the next step needs tool use, use the [AI agent development page](/services/ai-agents) and the [agents versus chatbots article](/blog/ai-agents-vs-chatbots).",
           "Bring ten real threads, including the ugly ones. We will tell you if a template and a queue are enough.",
         ],
       },

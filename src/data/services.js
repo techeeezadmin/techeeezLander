@@ -194,6 +194,16 @@ export const services = [
         answer:
           "Yes, as a build for the number and PBX you already have. We do not invent a local telecom licence. Outbound voice still needs consent and an honest opener.",
       },
+      {
+        question: "Will you replace our reception team?",
+        answer:
+          "No as a first build. The useful first job is after-hours coverage and overflow, with a structured handoff. Replacing every live conversation is a later decision, and often the wrong one.",
+      },
+      {
+        question: "Do you record calls?",
+        answer:
+          "When you want a record, yes, with a stated purpose, a retention period, and an opener that says so. Hidden recording is not part of the build. See the journal brief on AI voice agents for how we brief the flow.",
+      },
     ],
   },
   {
