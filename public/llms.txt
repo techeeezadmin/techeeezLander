@@ -34,6 +34,7 @@ Location: Shop No 4017, 2nd Floor Eaze Zone Mall, Sunder Nagar, Malad West, Mumb
 
 ## Journal
 
+- [AI Agents for UAE Businesses in December 2026](https://techeeez.com/blog/ai-agents-uae-businesses-december-2026)
 - [AI Voice Agents for Business](https://techeeez.com/blog/ai-voice-agents-for-business)
 - [WhatsApp AI Automation for Business](https://techeeez.com/blog/whatsapp-ai-automation-for-business)
 - [RAG Applications for Business Knowledge](https://techeeez.com/blog/rag-applications-business-knowledge)
