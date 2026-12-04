@@ -3,6 +3,84 @@ const cover = (id) =>
 
 export const blogPosts = [
   {
+    slug: "pdpl-ai-agents-uae-businesses",
+    title: "PDPL and AI Agents for UAE Businesses: WhatsApp Transcripts, Hosting, and the Contract",
+    excerpt:
+      "A UAE AI agent that reads WhatsApp is a personal-data system. This brief covers transcripts, a Mumbai processor, hosting region, and what belongs in the schedule before a model is picked.",
+    category: "AI",
+    topic: "ai",
+    layout: "vs-choice",
+    kicker: "PDPL",
+    overlay: "UAE PDPL",
+    publishedAt: "2026-12-04",
+    author: "Tech Eeez",
+    seoTitle: "PDPL and AI Agents for UAE Businesses | Tech Eeez",
+    seoDescription:
+      "How UAE teams should brief PDPL for an AI agent: WhatsApp transcripts, hosting region, access lists, and a Mumbai-registered processor. No Dubai office, no compliance badge.",
+    relatedService: "ai-agents",
+    image: cover("photo-1450101499163-c8848c66ca85"),
+    imageAlt:
+      "A contract and pen on a desk, used to illustrate a PDPL schedule for a UAE AI agent, not a Tech Eeez Dubai office",
+    sections: [
+      {
+        heading: null,
+        paragraphs: [
+          "If an [AI agent](/services/ai-agents) can read a UAE WhatsApp inbox, it is processing personal data. The name, the mobile number, the voice note, the unit enquiry, and the draft reply are not “just prompts.” They sit under the UAE Personal Data Protection Law. The [December 2026 calendar brief](/blog/ai-agents-uae-businesses-december-2026) says PDPL has to be in the contract this month. This page is the processing brief: what a transcript is, who is the controller, where the host lives, and what we will write before anyone picks a model.",
+          "Tech Eeez is an international AI and software agency. We build agents for companies in the UAE, the UK, and India. Delivery is remote from the Mumbai registered office. We do not operate a Dubai, DIFC, ADGM, or UK office. We are not your counsel and we do not hold a PDPL certification to flash on a landing page. The people who will actually see a staging transcript are on the [About page](/about): Aman Satija, Neeraj Shukla, Rahul Pandey, Saurabh Singh, and Karma.",
+        ],
+      },
+      {
+        heading: "This is a processing brief, not a city landing page",
+        paragraphs: [
+          "The [November UAE agent article](/blog/ai-agent-development-uae-dubai-businesses) is the remote-delivery piece: tools, a named approver, and why a free-zone plaque is not the product. The December calendar page is the remaining Sunday–Thursday weeks after National Day. This article does not repeat either outline with a skyline swap. It is for the operator who already knows the first channel is WhatsApp and now has to say where those threads may live.",
+          "We will not publish a `/dubai/` clone. Doorway pages that only change the emirate name are a penalty path. If you need the first-workflow shape, use the November brief. If you need what still fits before January, use the December brief. Use this page if the blocker is data, not the demo.",
+        ],
+      },
+      {
+        heading: "WhatsApp transcripts are personal data",
+        paragraphs: [
+          "A business WhatsApp thread in the UAE usually holds a name, a mobile number, a language, a property or order reference, sometimes a passport image, a trade-licence photo, or a voice note. An agent that reads that inbox, looks up the CRM, and drafts a reply is processing that data. Logging the lookup is also processing. Storing the draft for evaluation is also processing.",
+          "Call it a transcript, a conversation log, or “the fine-tunes we might run later.” The label does not move it outside PDPL. If you cannot say who may open a thread, how long a draft is kept, and what happens when a customer asks for erasure, you are not ready for an agent on that number. You are ready for a one-page schedule. [WhatsApp automation](/blog/whatsapp-ai-automation-for-business) that only labels a chat and writes a CRM row has the same problem, just a smaller blast radius.",
+        ],
+      },
+      {
+        heading: "UAE controller, Mumbai processor, no DIFC plaque",
+        paragraphs: [
+          "In a normal build the UAE company is the controller: you decide the purpose, you own the WhatsApp number, you already hold the CRM. Tech Eeez is a processor for the work we are hired to do. The registered office is in Malad West, Mumbai. Staff who debug a staging failure will see examples. That is a cross-border path. Write it down. Do not hide it behind a Business Bay virtual address we do not rent.",
+          "A Dubai agency with a Marina floor can still be a processor. A DIFC or ADGM entity can still be a processor. The pin code is not the control. Access lists, logging, a named region, and a deletion path are the control. We will not invent a UAE entity so a procurement form has a local box ticked. If that box is mandatory, we are the wrong vendor and we will say so on the first call.",
+        ],
+      },
+      {
+        heading: "Name the region before you name the model",
+        paragraphs: [
+          "If personal data must stay in the UAE, or in a named region, say so before we pick a host, an index, or a model vendor. Signing in December and bolting residency on in January is how a demo becomes a stall. We choose hosting in discovery: your AWS or Azure account where we can, a private index, least privilege, and a region you can point to. We will not drop WhatsApp exports into a public chatbot to “see if it works.”",
+          "The WhatsApp Business Platform account and the Business Solution Provider sit with you or with a BSP you already pay. That BSP is another processor. So is the CRM. So is the voice vendor if missed calls are in scope — read the [voice agents brief](/blog/ai-voice-agents-for-business) for recordings and retention on a line you already control. One schedule should name all of them. A slide that only names “OpenAI or equivalent” is not a schedule.",
+        ],
+      },
+      {
+        heading: "What belongs in the schedule you sign this month",
+        paragraphs: [
+          "Write the purpose in one sentence: draft replies from the CRM, log the lookup, wait for a human send. List the systems: the business WhatsApp number, the BSP, Zoho or HubSpot or the property desk, the shared drive if [RAG](/blog/rag-applications-business-knowledge) is in the path. Name who at your company may open a transcript. Name who at Tech Eeez may open staging. Name the retention period for drafts, evaluation sets, and recordings. Name the region. Name what happens on erasure and on contract end.",
+          "Keep send off until that list exists. Unattended Arabic or English auto-send on a peak-season thread is how a complaint becomes a data incident as well as a brand problem. A named approver is still the product. Sunday–Thursday overlap with Mumbai is the working window for workshops; async sits on WhatsApp and email, including [WhatsApp +91 9619118917](https://wa.me/919619118917). We do not pretend to staff a 24-hour PDPL desk in DIFC.",
+        ],
+      },
+      {
+        heading: "What we will not put on a PDPL page",
+        paragraphs: [
+          "We will not claim a PDPL, ISO, or GDPR badge we do not hold. We will not quote a regulator. We will not invent a Data Protection Officer on our side for a first workflow. We will not publish a `/uae/` or `/dubai/` clone of the homepage. The registered office stays Mumbai. Contact is +91 9619118917, WhatsApp on the same number, and support@techeeez.com.",
+          "We will not claim a Google ranking, an AI citation, a testimonial we were not given, or a headcount cut. Quality is whether a thread became a CRM row, whether a human had to rewrite the draft, whether anything irreversible happened without approval, and whether we can say where that thread lived.",
+        ],
+      },
+      {
+        heading: "What to do next",
+        paragraphs: [
+          "If the inbox is the job, start on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917). Read the [AI agent development service page](/services/ai-agents) for scope. Bring ten real threads and a one-line answer to where customer data is allowed to live. If you cannot answer that line, we write the schedule first and we do not pick a host.",
+          "For the remaining December working weeks, use the [December 2026 UAE brief](/blog/ai-agents-uae-businesses-december-2026). For the longer remote-delivery brief, use the [November UAE article](/blog/ai-agent-development-uae-dubai-businesses). If the unread pile is chat without tool use yet, use [WhatsApp automation](/blog/whatsapp-ai-automation-for-business). If the missed-call list is the job, use the [voice agents brief](/blog/ai-voice-agents-for-business).",
+        ],
+      },
+    ],
+  },
+  {
     slug: "ai-agents-uae-businesses-december-2026",
     title: "AI Agents for UAE Businesses in December 2026: WhatsApp, PDPL, and Sunday–Thursday Hours",
     excerpt:
@@ -54,7 +132,7 @@ export const blogPosts = [
         heading: "PDPL has to be in the contract you sign this month",
         paragraphs: [
           "The UAE Personal Data Protection Law is a contract and architecture problem. If personal data must stay in the UAE or in a named region, say so before we pick a host, an index, or a model vendor. Access lists, logging, a data processing schedule, and who may see a WhatsApp transcript belong in the proposal. Signing in December and bolting residency on in January is how a demo becomes a stall.",
-          "We are not your counsel and we will not quote a compliance badge we do not hold. We will name the region, the least-privilege accounts, and the retention period for drafts and recordings. If you cannot say where customer data is allowed to live, you are not ready for an agent that reads the inbox. You are ready for a one-page residency note.",
+          "We are not your counsel and we will not quote a compliance badge we do not hold. We will name the region, the least-privilege accounts, and the retention period for drafts and recordings. If you cannot say where customer data is allowed to live, you are not ready for an agent that reads the inbox. You are ready for a one-page residency note. The longer processing brief is the [PDPL and WhatsApp transcripts article](/blog/pdpl-ai-agents-uae-businesses).",
         ],
       },
       {
@@ -82,7 +160,7 @@ export const blogPosts = [
         heading: "What to do next",
         paragraphs: [
           "If you have a workflow, start on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917). Read the [AI agent development service page](/services/ai-agents) for scope. Bring ten real threads, including the ones you would rather not show a vendor.",
-          "For the longer remote-delivery brief, use the [November UAE article](/blog/ai-agent-development-uae-dubai-businesses). If the missed-call list is the job, use the [voice agents brief](/blog/ai-voice-agents-for-business). If the unread pile is chat without tool use yet, use [WhatsApp automation](/blog/whatsapp-ai-automation-for-business).",
+          "For the longer remote-delivery brief, use the [November UAE article](/blog/ai-agent-development-uae-dubai-businesses). For transcripts, hosting region, and the data schedule, use the [PDPL brief](/blog/pdpl-ai-agents-uae-businesses). If the missed-call list is the job, use the [voice agents brief](/blog/ai-voice-agents-for-business). If the unread pile is chat without tool use yet, use [WhatsApp automation](/blog/whatsapp-ai-automation-for-business).",
         ],
       },
     ],
@@ -152,7 +230,7 @@ export const blogPosts = [
         heading: "What to do next",
         paragraphs: [
           "If missed calls are the job, start on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917). Read the [AI voice agents service page](/services/ai-voice-agents) for scope. Bring last month’s call volume, the number that should ring, and ten recordings or notes of calls that went badly.",
-          "If the unread pile is chat, use the [WhatsApp automation brief](/blog/whatsapp-ai-automation-for-business). If the next step is tool use into a CRM without a live call, use [AI agent development](/services/ai-agents). UAE desks choosing a first workflow this month can use the [December 2026 UAE brief](/blog/ai-agents-uae-businesses-december-2026).",
+          "If the unread pile is chat, use the [WhatsApp automation brief](/blog/whatsapp-ai-automation-for-business). If the next step is tool use into a CRM without a live call, use [AI agent development](/services/ai-agents). UAE desks choosing a first workflow this month can use the [December 2026 UAE brief](/blog/ai-agents-uae-businesses-december-2026). If the blocker is where WhatsApp transcripts may live, use the [PDPL brief](/blog/pdpl-ai-agents-uae-businesses).",
         ],
       },
     ],
@@ -207,7 +285,7 @@ export const blogPosts = [
       {
         heading: "UK, UAE, and India on the same channel",
         paragraphs: [
-          "Indian and UAE desks often treat WhatsApp as the front desk. UK teams more often mix email, a form, and WhatsApp for a subset of customers. The brief still names the channel. We will not pretend a UK inbox is empty because Dubai runs on chat. UAE operators briefing a first workflow this month can use the [December 2026 UAE agent brief](/blog/ai-agents-uae-businesses-december-2026).",
+          "Indian and UAE desks often treat WhatsApp as the front desk. UK teams more often mix email, a form, and WhatsApp for a subset of customers. The brief still names the channel. We will not pretend a UK inbox is empty because Dubai runs on chat. UAE operators briefing a first workflow this month can use the [December 2026 UAE agent brief](/blog/ai-agents-uae-businesses-december-2026). If the blocker is where those threads may live, use the [PDPL brief](/blog/pdpl-ai-agents-uae-businesses).",
           "Languages have to be specified. Hinglish, English, and Arabic show up in the same week for some operators. We name the languages in the proposal, test on your threads, and route anything uncertain to a person. We do not claim every dialect on day one. The registered office stays Mumbai. We do not operate a UK or Dubai office.",
         ],
       },
@@ -515,7 +593,7 @@ export const blogPosts = [
         heading: "What to do next",
         paragraphs: [
           "If you have a workflow, start on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917). Read the [AI agent development service page](/services/ai-agents) for scope, and the [agents versus chatbots article](/blog/ai-agents-vs-chatbots) if the team is still choosing a shape. Bring the ten threads. We will tell you if a chatbot is enough.",
-          "For the remaining December working weeks — Sunday–Thursday overlap, PDPL in the contract, and what is sane to start before January — use the [December 2026 UAE brief](/blog/ai-agents-uae-businesses-december-2026). If you are not ready to build, the useful homework is still the same: one job, one system of record, one approver, and whether the first channel is WhatsApp. That document is worth more than another vendor demo filmed against a Dubai skyline.",
+          "For the remaining December working weeks — Sunday–Thursday overlap, PDPL in the contract, and what is sane to start before January — use the [December 2026 UAE brief](/blog/ai-agents-uae-businesses-december-2026). For transcripts, hosting region, and the processor schedule, use the [PDPL brief](/blog/pdpl-ai-agents-uae-businesses). If you are not ready to build, the useful homework is still the same: one job, one system of record, one approver, and whether the first channel is WhatsApp. That document is worth more than another vendor demo filmed against a Dubai skyline.",
         ],
       },
     ],
