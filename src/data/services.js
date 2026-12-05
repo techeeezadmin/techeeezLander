@@ -91,12 +91,12 @@ export const services = [
       {
         question: "Where are the country-specific briefs?",
         answer:
-          "There are practical articles for UK, UAE, and India AI agent work, a December 2026 UK working brief on the mailbox, UK GDPR, and the weeks before Christmas, a December 2026 UAE working brief on WhatsApp, PDPL, and Sunday–Thursday hours, plus a comparison of agents versus chatbots. The commercial page is AI Agent Development. We do not publish /uk/ or /dubai/ clones of the homepage.",
+          "There are practical articles for UK, UAE, and India AI agent work, a December 2026 UK working brief on the mailbox, UK GDPR, and the weeks before Christmas, a December 2026 UAE working brief on WhatsApp, PDPL, and workshop overlap with Mumbai, plus a comparison of agents versus chatbots. The commercial page is AI Agent Development. We do not publish /uk/ or /dubai/ clones of the homepage.",
       },
       {
         question: "Can you work with a UAE team without a Dubai office?",
         answer:
-          "Yes. UAE is UTC+4 and India is UTC+5:30, so Sunday to Thursday overlap is most of the working day. We deliver remotely from the Mumbai registered office. We do not operate a Dubai, DIFC, or ADGM office. PDPL and data residency belong in the proposal before we pick a host.",
+          "Yes. The UAE is 90 minutes behind Mumbai. Monday to Thursday is a practical workshop window, and Friday availability is confirmed with each client. We deliver remotely from the Mumbai registered office. We do not operate a Dubai, DIFC, or ADGM office. PDPL and data residency belong in the proposal before we pick a host.",
       },
     ],
   },

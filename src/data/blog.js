@@ -67,14 +67,14 @@ export const blogPosts = [
       {
         heading: "UK morning overlap with Mumbai for the rest of December",
         paragraphs: [
-          "The UK is UTC+0 in December. India is UTC+5:30. London 09:00 is Mumbai 14:30. The shared window is a UK morning and an Indian afternoon. Live listening sessions — dirty audio, interruptions, two people on speaker — sit on that overlap. Monday to Thursday is the clean window. Friday 25 December is Christmas; Boxing Day is Saturday. Indian Christmas week can thin the studio. Write both closures into the proposal.",
+          "The UK is UTC+0 in December. India is UTC+5:30. London 09:00 is Mumbai 14:30. The shared window is a UK morning and an Indian afternoon. Live listening sessions — dirty audio, interruptions, two people on speaker — sit on that overlap. Monday to Thursday is the clean window. Friday 25 December is Christmas Day, and Monday 28 December is the substitute bank holiday for Boxing Day. Confirm UK callback cover and Mumbai staffing in the proposal.",
           "We plan workshops on the overlap. We do not pretend to staff a 24-hour Shoreditch NOC. Async sits on email and WhatsApp, including [WhatsApp +91 9619118917](https://wa.me/919619118917). Out-of-office season is a volume fact. It is not a reason to skip the human handoff.",
         ],
       },
       {
         heading: "What still fits before January",
         paragraphs: [
-          "A two-week path still fits across 8–12 and 15–19 December, with a thin week after that: week one maps which number rings, who picks up, what they type into the CRM, and which calls already go to voicemail. Week two connects one trunk you already control, with recording on, outbound off, and a named queue for handoff. Then ten dirty calls replayed. Then a go or a stop. Stopping is cheaper than carrying a muted line through January.",
+          "A two-week path still fits across 7–11 and 14–18 December, subject to team availability: week one maps which number rings, who picks up, what they type into the CRM, and which calls already go to voicemail. Week two connects one trunk you already control, with recording on, outbound off, and a named queue for handoff. Then ten dirty calls replayed. Then a go or a stop. Stopping is cheaper than carrying a muted line through January.",
           "Do not open a four-channel platform, a new UK entity, or unsupervised outbound in December. Named clients and shipped work sit on the [Work page](/work). We will not pad this brief with invented logos, pickup rates, cost-per-call, or rankings.",
         ],
       },
@@ -125,7 +125,7 @@ export const blogPosts = [
         heading: "This is a calendar brief, not a city landing page",
         paragraphs: [
           "Doorway pages that only change the city name are a penalty path. We will not publish a `/uk/` clone. This article does not repeat the November outline with a Thames swap. It is for operators who still have three clear Monday-to-Friday weeks after 4 December, and who want one workflow live or stopped before the year turns.",
-          "If you need the full chatbot-versus-agent shape, residency list, and procurement one-pager, use the [November UK brief](/blog/ai-agent-development-uk-businesses). Use this page if you are choosing the first channel in the weeks that remain. UAE desks have a separate [December calendar brief](/blog/ai-agents-uae-businesses-december-2026); that page is WhatsApp and Sunday–Thursday. This page is mail and a UK week.",
+          "If you need the full chatbot-versus-agent shape, residency list, and procurement one-pager, use the [November UK brief](/blog/ai-agent-development-uk-businesses). Use this page if you are choosing the first channel in the weeks that remain. UAE desks have a separate [December calendar brief](/blog/ai-agents-uae-businesses-december-2026); that page is WhatsApp and workshop overlap with Mumbai. This page is mail and a UK week.",
         ],
       },
       {
@@ -138,7 +138,7 @@ export const blogPosts = [
       {
         heading: "UK morning overlap with Mumbai for the rest of December",
         paragraphs: [
-          "The UK is UTC+0 in December. India is UTC+5:30. London 09:00 is Mumbai 14:30. The shared window is a UK morning and an Indian afternoon, not a thin slot. Monday to Thursday is the clean overlap for workshops and go-lives. Friday 25 December is Christmas; Boxing Day is Saturday. Indian Christmas week can thin the studio. Write both closures into the proposal.",
+          "The UK is UTC+0 in December. India is UTC+5:30. London 09:00 is Mumbai 14:30. The shared window is a UK morning and an Indian afternoon, not a thin slot. Monday to Thursday is the clean overlap for workshops and go-lives. Friday 25 December is Christmas Day, and Monday 28 December is the substitute bank holiday for Boxing Day. Confirm UK inbox cover and Mumbai staffing in the proposal.",
           "We plan live sessions on the overlap. We do not pretend to staff a 24-hour Shoreditch NOC. Async sits on email and WhatsApp, including [WhatsApp +91 9619118917](https://wa.me/919619118917). Out-of-office season is a volume fact. It is not a reason to skip the human send.",
         ],
       },
@@ -159,7 +159,7 @@ export const blogPosts = [
       {
         heading: "What still fits before January",
         paragraphs: [
-          "A three-week path still fits across 8–12 and 15–19 December, with a thin week after that: week one maps the current human path on the mailbox, including the ugly forwards from a shared inbox. Week two connects one mailbox to one system of record with logging on and send off. Week three replays ten real threads. Then a go or a stop. Stopping is cheaper than carrying a bot through January that the floor staff mute.",
+          "A three-week path can start across 7–11 and 14–18 December, with the final week subject to holiday cover: week one maps the current human path on the mailbox, including the ugly forwards from a shared inbox. Week two connects one mailbox to one system of record with logging on and send off. Week three replays ten real threads. Then a go or a stop. Stopping is cheaper than carrying a bot through January that the floor staff mute.",
           "Do not open a four-channel platform, a new UK entity, or an unsupervised send in December. If a rule-based label and a canned reply are enough for the holiday volume, we build that and still call it automation. Named clients and shipped work sit on the [Work page](/work). We will not pad this brief with invented logos, pound savings, or rankings.",
         ],
       },
@@ -181,9 +181,9 @@ export const blogPosts = [
   },
   {
     slug: "ai-agents-uae-businesses-december-2026",
-    title: "AI Agents for UAE Businesses in December 2026: WhatsApp, PDPL, and Sunday–Thursday Hours",
+    title: "AI Agents for UAE Businesses in December 2026: WhatsApp, PDPL, and Workshop Overlap with Mumbai",
     excerpt:
-      "After UAE National Day, four Sunday–Thursday weeks remain in 2026. This brief covers WhatsApp as the front desk, PDPL in the contract, overlap with Mumbai, and what is sane to start before January.",
+      "The weeks after UAE National Day leave time to scope one workflow before January. This brief covers WhatsApp as the front desk, PDPL in the contract, overlap with Mumbai, and what is sane to start before January.",
     category: "AI",
     topic: "ai",
     layout: "vs-choice",
@@ -193,7 +193,7 @@ export const blogPosts = [
     author: "Tech Eeez",
     seoTitle: "AI Agents for UAE Businesses, December 2026 | Tech Eeez",
     seoDescription:
-      "December 2026 AI agent brief for UAE businesses after National Day: WhatsApp as the front desk, Sunday–Thursday overlap with Mumbai, PDPL in the contract. No Dubai office.",
+      "December 2026 AI agent brief for UAE businesses after National Day: WhatsApp as the front desk, workshop overlap with Mumbai, PDPL in the contract. No Dubai office.",
     relatedService: "ai-agents",
     image: cover("photo-1454165804606-c3d57bc86b40"),
     imageAlt:
@@ -202,14 +202,14 @@ export const blogPosts = [
       {
         heading: null,
         paragraphs: [
-          "UAE National Day is 2 December. This page is the working brief for the rest of the month. The [November UAE agent article](/blog/ai-agent-development-uae-dubai-businesses) is the longer remote-delivery piece: tools, a named approver, and why a free-zone plaque is not the product. This one answers what a UAE operator still has time to brief before January: the WhatsApp number that did not take the holiday off, the Sunday–Thursday overlap with Mumbai, and the PDPL terms that have to sit in the contract before a host is picked.",
+          "UAE National Day is 2 December. This page is the working brief for the rest of the month. The [November UAE agent article](/blog/ai-agent-development-uae-dubai-businesses) is the longer remote-delivery piece: tools, a named approver, and why a free-zone plaque is not the product. This one answers what a UAE operator still has time to brief before January: the WhatsApp number that did not take the holiday off, the workshop overlap with Mumbai, and the PDPL terms that have to sit in the contract before a host is picked.",
           "Tech Eeez is an international AI and software agency. We build [AI agents](/services/ai-agents) for companies in the UAE, the UK, and India. Delivery is remote from the Mumbai registered office. We do not operate a Dubai, DIFC, ADGM, or UK office, and we will not invent one because December search volume is high. The people who will actually build the first workflow are on the [About page](/about): Aman Satija, Neeraj Shukla, Rahul Pandey, Saurabh Singh, and Karma.",
         ],
       },
       {
         heading: "This is a calendar brief, not a city landing page",
         paragraphs: [
-          "Doorway pages that only change the emirate name are a penalty path. We will not publish a `/dubai/` clone. This article does not repeat the November outline with a skyline swap. It is for operators who still have four Sunday-to-Thursday weeks in the UAE calendar after 3 December, and who want one workflow live or stopped before the year turns.",
+          "Doorway pages that only change the emirate name are a penalty path. We will not publish a `/dubai/` clone. This article does not repeat the November outline with a skyline swap. It is for operators who are planning around year-end availability, and who want one workflow live or stopped before the year turns.",
           "If you need the full chatbot-versus-agent shape, residency list, and procurement one-pager, use the [November UAE brief](/blog/ai-agent-development-uae-dubai-businesses). Use this page if you are choosing the first channel in the weeks that remain.",
         ],
       },
@@ -221,9 +221,9 @@ export const blogPosts = [
         ],
       },
       {
-        heading: "Sunday–Thursday overlap with Mumbai for the rest of December",
+        heading: "Workshop overlap with Mumbai for the rest of December",
         paragraphs: [
-          "UAE is UTC+4. India is UTC+5:30. The shared window is most of a working day, not a thin morning slot. The Emirates run Sunday to Thursday. Mumbai’s weekday sits Monday to Friday, often with Saturday still in the office. Monday to Thursday is the clean overlap for workshops and go-lives. Sunday in the UAE needs a named person in Mumbai who is actually on. Friday in the UAE is off; Mumbai can still ship async.",
+          "The UAE is 90 minutes behind Mumbai. Monday to Thursday is a practical window for joint workshops and go-lives. Friday hours vary by organisation. Confirm the client’s hours and holiday cover before booking a workshop or go-live.",
           "Write the closures into the proposal. UAE National Day week, year-end close, and visitor season hit the same WhatsApp number. Indian Christmas week can thin the studio. We plan live sessions on the overlap. We do not pretend to staff a 24-hour Business Bay NOC. Async sits on WhatsApp and email, including [WhatsApp +91 9619118917](https://wa.me/919619118917).",
         ],
       },
@@ -244,7 +244,7 @@ export const blogPosts = [
       {
         heading: "What still fits before January",
         paragraphs: [
-          "A four-week path still fits across the remaining Sunday–Thursday weeks: week one maps the current human path on WhatsApp, including mixed Arabic and English and the ugly duplicates from a portal. Week two connects one number to one system of record with logging on and send off. Week three replays ten real threads. Week four is a go or a stop. Stopping is cheaper than carrying a bot through January that the floor staff mute.",
+          "If both teams have four weeks available, use a staged pilot: week one maps the current human path on WhatsApp, including mixed Arabic and English and the ugly duplicates from a portal. Week two connects one number to one system of record with logging on and send off. Week three replays ten real threads. Week four is a go or a stop. Stopping is cheaper than carrying a bot through January that the floor staff mute.",
           "Do not open a four-channel platform, a new free-zone entity, or an unsupervised send in December. If a rule-based label and a canned reply are enough for visitor season, we build that and still call it automation. Named clients and shipped work sit on the [Work page](/work). We will not pad this brief with invented logos, dirham savings, or rankings.",
         ],
       },
@@ -315,7 +315,7 @@ export const blogPosts = [
         heading: "Your number, your PBX, three markets",
         paragraphs: [
           "We build against the number and PBX you already have: a UK geographic or 03, a UAE landline, an Indian mobile or DID. We do not invent a local telecom licence, a DIFC switch, or a Ofcom registration you do not hold. Outbound voice needs consent and an honest opener. Cold AI autodial is not a service we will ship.",
-          "UK callers often expect a quick path to a person during advertised hours. UAE desks mix English and Arabic, Sunday to Thursday. Indian lines mix English, Hindi, and Hinglish, often on WhatsApp in the same hour as the missed call. Name the languages in the proposal. We test with native speakers on your real numbers. We do not claim every dialect on day one. The registered office stays Mumbai. We do not operate a UK or Dubai office.",
+          "UK callers often expect a quick path to a person during advertised hours. UAE desks may handle both English and Arabic. Confirm the client’s advertised hours and Friday cover. Indian lines mix English, Hindi, and Hinglish, often on WhatsApp in the same hour as the missed call. Name the languages in the proposal. We test with native speakers on your real numbers. We do not claim every dialect on day one. The registered office stays Mumbai. We do not operate a UK or Dubai office.",
         ],
       },
       {
@@ -633,7 +633,7 @@ export const blogPosts = [
       {
         heading: "Hours, language, and the working week",
         paragraphs: [
-          "UAE is UTC+4. India is UTC+5:30. The overlap is most of the working day, not a thin morning window. Sunday to Thursday in the Emirates lines up with a Mumbai weekday. We plan workshops and go-lives on that overlap. We do not pretend to staff a 24-hour NOC in Business Bay.",
+          "UAE is UTC+4. India is UTC+5:30. The overlap is most of the working day, not a thin morning window. Monday to Thursday is a practical window for workshops and go-lives. We confirm Friday availability with each client. We do not pretend to staff a 24-hour NOC in Business Bay.",
           "Language has to be specified. Many UAE desks need English first, Arabic second, or the reverse, plus Hindi or Urdu on internal ops. We do not claim every dialect on day one. We name the languages in the proposal, test with native speakers on your real threads, and route anything uncertain to a person. Voice is a separate product. An AI voice agent on a Dubai landline still needs a transcript, a human path, and an honest opener that this is an assistant.",
         ],
       },
@@ -682,7 +682,7 @@ export const blogPosts = [
       {
         heading: "Questions UAE teams ask us",
         paragraphs: [
-          "Can you work on Dubai hours? Yes, on the overlapping Sunday-to-Thursday window. Async updates sit on WhatsApp and email. Overnight coverage is not a service we pretend to run.",
+          "Can you work on Dubai hours? Yes. We usually schedule workshops Monday to Thursday and confirm Friday availability with the client. Async updates sit on WhatsApp and email. Overnight coverage is not a service we pretend to run.",
           "Can the agent speak Arabic? Where the use case needs it, we specify languages up front and test with native speakers. We do not claim perfect coverage of every dialect.",
           "Will our data train a public model? Not as part of a standard build. We use the stack agreed in the proposal. Your documents stay yours. If retrieval is weak, the system should refuse instead of filling the gap.",
           "Do you only work with Indian companies? No. Tech Eeez is an international agency. The work is for whoever owns the workflow, including UAE and UK teams.",
@@ -692,7 +692,7 @@ export const blogPosts = [
         heading: "What to do next",
         paragraphs: [
           "If you have a workflow, start on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917). Read the [AI agent development service page](/services/ai-agents) for scope, and the [agents versus chatbots article](/blog/ai-agents-vs-chatbots) if the team is still choosing a shape. Bring the ten threads. We will tell you if a chatbot is enough.",
-          "For the remaining December working weeks — Sunday–Thursday overlap, PDPL in the contract, and what is sane to start before January — use the [December 2026 UAE brief](/blog/ai-agents-uae-businesses-december-2026). If you are not ready to build, the useful homework is still the same: one job, one system of record, one approver, and whether the first channel is WhatsApp. That document is worth more than another vendor demo filmed against a Dubai skyline.",
+          "For the remaining December working weeks — workshop overlap with Mumbai, PDPL in the contract, and what is sane to start before January — use the [December 2026 UAE brief](/blog/ai-agents-uae-businesses-december-2026). If you are not ready to build, the useful homework is still the same: one job, one system of record, one approver, and whether the first channel is WhatsApp. That document is worth more than another vendor demo filmed against a Dubai skyline.",
         ],
       },
     ],
