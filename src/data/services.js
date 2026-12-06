@@ -91,7 +91,7 @@ export const services = [
       {
         question: "Where are the country-specific briefs?",
         answer:
-          "There are practical articles for UK, UAE, and India AI agent work, a December 2026 UK working brief on the mailbox, UK GDPR, and the weeks before Christmas, a December 2026 UAE working brief on WhatsApp, PDPL, and workshop overlap with Mumbai, plus a comparison of agents versus chatbots. The commercial page is AI Agent Development. We do not publish /uk/ or /dubai/ clones of the homepage.",
+          "There are practical articles for UK, UAE, and India AI agent work, a December 2026 UK working brief on the mailbox, UK GDPR, and the weeks before Christmas, a December 2026 UAE working brief on WhatsApp, PDPL, and workshop overlap with Mumbai, a December 2026 India working brief on year-end WhatsApp, DPDP, and same-day IST workshops, plus a comparison of agents versus chatbots. The commercial page is AI Agent Development. We do not publish /uk/, /dubai/, or /mumbai/ clones of the homepage.",
       },
       {
         question: "Can you work with a UAE team without a Dubai office?",
