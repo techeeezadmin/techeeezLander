@@ -3,6 +3,91 @@ const cover = (id) =>
 
 export const blogPosts = [
   {
+    slug: "ai-agents-india-businesses-december-2026",
+    title: "AI Agents for Indian Businesses in December 2026: WhatsApp Year-End, DPDP, and Same-Day Mumbai Workshops",
+    excerpt:
+      "Three full working weeks remain before a thin Christmas week. This brief covers WhatsApp as the year-end front desk, DPDP 2023 in the contract you sign this month, and workshops on the same IST day as the Mumbai office.",
+    category: "AI",
+    topic: "ai",
+    layout: "vs-choice",
+    kicker: "December",
+    overlay: "India Dec 2026",
+    publishedAt: "2026-12-06",
+    author: "Tech Eeez",
+    seoTitle: "AI Agents for Indian Businesses, December 2026 | Tech Eeez",
+    seoDescription:
+      "December 2026 AI agent brief for Indian businesses: WhatsApp as the year-end front desk, DPDP 2023 in the contract, same-day IST workshops from the Mumbai registered office. No Bengaluru or Delhi office.",
+    relatedService: "ai-agents",
+    image: cover("photo-1553877522-43269d4ea984"),
+    imageAlt:
+      "People working on laptops at a table, used to illustrate a December India AI agent brief, not a second Tech Eeez office",
+    sections: [
+      {
+        heading: null,
+        paragraphs: [
+          "Today is Sunday 6 December. Three full Monday-to-Friday weeks remain before Christmas Friday, then a thinner close around 1 January. The [November India agent article](/blog/ai-agent-development-india-mumbai-businesses) is the longer remote-delivery piece: WhatsApp-to-system path, a named approver, DPDP, GST billing from Malad West. This page is the calendar brief for what an Indian operator still has time to start before January: the year-end WhatsApp pile, the DPDP terms that have to sit in the contract before a host is picked, and workshops on the same working day as the Mumbai office.",
+          "Tech Eeez is an international AI and software agency. We build [AI agents](/services/ai-agents) for companies in India, the UK, and the UAE. Delivery is from the Mumbai registered office. We do not operate a Bengaluru campus, a Pune delivery centre, or a Delhi sales floor, and we will not invent one because December search volume is high. The people who will actually build the first workflow are on the [About page](/about): Aman Satija, Neeraj Shukla, Rahul Pandey, Saurabh Singh, and Karma.",
+        ],
+      },
+      {
+        heading: "This is a calendar brief, not a city landing page",
+        paragraphs: [
+          "Doorway pages that only change the city name are a penalty path. We will not publish a `/mumbai/`, `/delhi/`, or `/bengaluru/` clone of the homepage. This article does not repeat the November outline with a Gateway swap. It is for operators who still have three clear working weeks after 6 December, and who want one workflow live or stopped before the year turns.",
+          "If you need the full chatbot-versus-agent shape, DPDP list, GST billing, and procurement one-pager, use the [November India brief](/blog/ai-agent-development-india-mumbai-businesses). Use this page if you are choosing the first channel in the weeks that remain. UK desks have a separate [December mailbox brief](/blog/ai-agents-uk-businesses-december-2026). UAE desks have a [December WhatsApp brief](/blog/ai-agents-uae-businesses-december-2026). Those pages are mail-plus-Christmas and National-Day-plus-PDPL. This page is year-end chat on IST.",
+        ],
+      },
+      {
+        heading: "WhatsApp is the year-end front desk, including this month",
+        paragraphs: [
+          "Diwali is already over. December in India is year-end discounting, wedding-season enquiries, dealer settlement chats, and “bill before the 31st” threads. The visiting-card number does not take 25 December off even when the floor does. Email is the PDF and the purchase order. The CRM is the thing nobody updated while the team was closing the month. An [AI agent](/blog/ai-agents-vs-chatbots) that only watches a website form will miss the real queue this month.",
+          "The useful build is still tool use with a person in the loop: read a business WhatsApp thread, look up the party in Zoho, HubSpot, Leadsquared, or Tally where an API exists, draft a reply, wait for a human send. Unattended Hinglish auto-send on a year-end refund or credit-note thread is how you get a chargeback, not a case study. If the job is only a labelled queue and a template, start with [WhatsApp automation](/blog/whatsapp-ai-automation-for-business) and call it automation. Keep a named approver for anything that leaves the company, changes a ledger, or collects a rupee.",
+        ],
+      },
+      {
+        heading: "Workshops are the same IST day, including the rest of December",
+        paragraphs: [
+          "Indian buyers share the clock with the Mumbai office. There is no London-morning overlap to protect and no 90-minute Gulf offset to write into the calendar. A 11:00 workshop is 11:00 for both rooms. That is the December advantage of an India brief: live listening on dirty threads — voice notes, challan photos, four-person forwards — can sit on ordinary working hours.",
+          "Write the closures into the proposal anyway. Friday 25 December is Christmas. Thursday 31 December and Friday 1 January thin many metro desks. Studio cover in Mumbai can thin the same week. We plan live sessions on 7–11, 14–18, and 21–24 December. We do not pretend the Christmas week is a full sprint. Async sits on WhatsApp and email, including [WhatsApp +91 9619118917](https://wa.me/919619118917).",
+        ],
+      },
+      {
+        heading: "DPDP 2023 has to be in the contract you sign this month",
+        paragraphs: [
+          "The Digital Personal Data Protection Act, 2023 is a contract and architecture problem. If personal data must stay in India, say so before we pick a host, an index, or a model vendor. Consent, purpose, access lists, a data processing schedule, and who may see a WhatsApp transcript belong in the proposal. Signing in December and bolting residency on in January is how a demo becomes a stall.",
+          "We are not your counsel and we will not quote a DPDP badge or a TRAI clearance we do not hold. We will name the region, the least-privilege accounts, and the retention period for drafts and recordings. GST billing still comes from the Indian entity at the Mumbai registered office. An [AI voice agent](/blog/ai-voice-agents-for-business) on a number you already control still needs an honest opener, a transcript, and a path to a person. Cold AI autodial and DND blasting are not services we will ship. If you cannot say where customer data is allowed to live, you are not ready for an agent that reads the inbox. You are ready for a one-page residency note.",
+        ],
+      },
+      {
+        heading: "Chat, voice, or a tool-using agent — pick one for December",
+        paragraphs: [
+          "Year-end RFPs often mix three jobs: empty the WhatsApp pile, catch missed calls, and look up a CRM or Tally row. Those are three products. Chat is [WhatsApp automation](/blog/whatsapp-ai-automation-for-business) or an agent on that number. Missed calls are an [AI voice agent](/blog/ai-voice-agents-for-business) on a line you already control, with an honest opener and a handoff. Tool use into Zoho, HubSpot, Leadsquared, or the ERP is [AI agent development](/services/ai-agents).",
+          "Mixing all three in the last weeks of the year is how a project becomes slideware. Pick the channel that already holds the volume. If the unread pile is chat, start there. If the missed-call list is worse, read the voice brief and keep the same human-approval rule. Many Indian companies close books on 31 March, not 31 December. December pressure is sales, GST, and inventory — not a reason to unsupervised-send.",
+        ],
+      },
+      {
+        heading: "What still fits before January",
+        paragraphs: [
+          "A three-week path still fits across 7–11, 14–18, and 21–24 December, subject to team availability: week one maps which WhatsApp number actually rings, who picks up, what they type into the CRM, and which threads already go unanswered. Week two connects one number you already control, with logging on and send off. Week three replays ten real threads, including Hinglish, a photo instead of a SKU, and a duplicate IndiaMART lead. Then a go or a stop. Stopping is cheaper than carrying a muted bot through January.",
+          "Do not open a four-channel platform, a new city entity, or unsupervised UPI collection in December. If a rule-based label and a canned reply are enough for the year-end volume, we build that and still call it automation. Named clients and shipped work sit on the [Work page](/work). We will not pad this brief with invented logos, rupee savings, or rankings.",
+        ],
+      },
+      {
+        heading: "What we will not put on an India page",
+        paragraphs: [
+          "We will not publish a `/mumbai/`, `/delhi/`, or `/bengaluru/` clone of the homepage. We will not list a Koramangala studio, a HITEC City floor, or a Cyber Hub meeting room we do not rent. The registered office stays Shop No 4017, 2nd Floor, Eaze Zone Mall, Sunder Nagar, Malad West, Mumbai 400064. Contact is +91 9619118917, WhatsApp on the same number, and support@techeeez.com.",
+          "We will not claim a Google ranking, an AI citation, a testimonial we were not given, a headcount cut, or a rupee saving we have not measured on your volume. Quality is whether a December thread became a CRM row with a usable note, whether a human had to rewrite the draft, and whether anything irreversible happened without approval.",
+        ],
+      },
+      {
+        heading: "What to do next",
+        paragraphs: [
+          "If the year-end WhatsApp pile is the job, start on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917). Read the [AI agent development service page](/services/ai-agents) for scope. Bring ten real threads, including the ones you would rather not show a vendor.",
+          "For the longer remote-delivery brief, use the [November India article](/blog/ai-agent-development-india-mumbai-businesses). If the unread pile is chat without tool use yet, use [WhatsApp automation](/blog/whatsapp-ai-automation-for-business). If the missed-call list is the job, use the [voice agents brief](/blog/ai-voice-agents-for-business). UK operators this month should use the [December 2026 UK brief](/blog/ai-agents-uk-businesses-december-2026). UAE operators should use the [December UAE brief](/blog/ai-agents-uae-businesses-december-2026), not this page with the city swapped.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "ai-voice-agents-uk-businesses-december-2026",
     title: "AI Voice Agents for UK Businesses in December 2026: Overflow, After-Hours, and PECR",
     excerpt:
@@ -89,7 +174,7 @@ export const blogPosts = [
         heading: "What to do next",
         paragraphs: [
           "If missed calls are the job, start on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917). Read the [AI voice agents service page](/services/ai-voice-agents) for scope. Bring last month’s call volume, the number that should ring, and ten recordings or notes of calls that went badly.",
-          "For the product shape — opener, recording, handoff — use the [voice agents brief](/blog/ai-voice-agents-for-business). For the mailbox as the UK front desk this month, use the [December 2026 UK agents brief](/blog/ai-agents-uk-businesses-december-2026). For the longer remote-delivery piece, use the [November UK article](/blog/ai-agent-development-uk-businesses). UAE operators this month should use the [December UAE brief](/blog/ai-agents-uae-businesses-december-2026), not this page with the city swapped.",
+          "For the product shape — opener, recording, handoff — use the [voice agents brief](/blog/ai-voice-agents-for-business). For the mailbox as the UK front desk this month, use the [December 2026 UK agents brief](/blog/ai-agents-uk-businesses-december-2026). For the longer remote-delivery piece, use the [November UK article](/blog/ai-agent-development-uk-businesses). UAE operators this month should use the [December UAE brief](/blog/ai-agents-uae-businesses-december-2026). Indian operators should use the [December India brief](/blog/ai-agents-india-businesses-december-2026), not this page with the city swapped.",
         ],
       },
     ],
@@ -174,7 +259,7 @@ export const blogPosts = [
         heading: "What to do next",
         paragraphs: [
           "If you have a workflow, start on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917). Read the [AI agent development service page](/services/ai-agents) for scope. Bring ten real threads, including the ones you would rather not show a vendor.",
-          "For the longer remote-delivery brief, use the [November UK article](/blog/ai-agent-development-uk-businesses). If the missed-call list is the job, use the [December UK voice brief](/blog/ai-voice-agents-uk-businesses-december-2026). If a subset of the unread pile is chat, use [WhatsApp automation](/blog/whatsapp-ai-automation-for-business). UAE operators this month should use the [December UAE brief](/blog/ai-agents-uae-businesses-december-2026), not this page with the city swapped.",
+          "For the longer remote-delivery brief, use the [November UK article](/blog/ai-agent-development-uk-businesses). If the missed-call list is the job, use the [December UK voice brief](/blog/ai-voice-agents-uk-businesses-december-2026). If a subset of the unread pile is chat, use [WhatsApp automation](/blog/whatsapp-ai-automation-for-business). UAE operators this month should use the [December UAE brief](/blog/ai-agents-uae-businesses-december-2026). Indian operators should use the [December India brief](/blog/ai-agents-india-businesses-december-2026), not this page with the city swapped.",
         ],
       },
     ],
@@ -259,7 +344,7 @@ export const blogPosts = [
         heading: "What to do next",
         paragraphs: [
           "If you have a workflow, start on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917). Read the [AI agent development service page](/services/ai-agents) for scope. Bring ten real threads, including the ones you would rather not show a vendor.",
-          "For the longer remote-delivery brief, use the [November UAE article](/blog/ai-agent-development-uae-dubai-businesses). UK desks this month should use the [December 2026 UK brief](/blog/ai-agents-uk-businesses-december-2026), not this page with the city swapped. If the missed-call list is the job, use the [voice agents brief](/blog/ai-voice-agents-for-business). If the unread pile is chat without tool use yet, use [WhatsApp automation](/blog/whatsapp-ai-automation-for-business).",
+          "For the longer remote-delivery brief, use the [November UAE article](/blog/ai-agent-development-uae-dubai-businesses). UK desks this month should use the [December 2026 UK brief](/blog/ai-agents-uk-businesses-december-2026). Indian operators should use the [December India brief](/blog/ai-agents-india-businesses-december-2026), not this page with the city swapped. If the missed-call list is the job, use the [voice agents brief](/blog/ai-voice-agents-for-business). If the unread pile is chat without tool use yet, use [WhatsApp automation](/blog/whatsapp-ai-automation-for-business).",
         ],
       },
     ],
@@ -329,7 +414,7 @@ export const blogPosts = [
         heading: "What to do next",
         paragraphs: [
           "If missed calls are the job, start on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917). Read the [AI voice agents service page](/services/ai-voice-agents) for scope. Bring last month’s call volume, the number that should ring, and ten recordings or notes of calls that went badly.",
-          "If the unread pile is chat, use the [WhatsApp automation brief](/blog/whatsapp-ai-automation-for-business). If the next step is tool use into a CRM without a live call, use [AI agent development](/services/ai-agents). UAE desks choosing a first workflow this month can use the [December 2026 UAE brief](/blog/ai-agents-uae-businesses-december-2026). UK desks choosing a mailbox workflow before Christmas can use the [December 2026 UK brief](/blog/ai-agents-uk-businesses-december-2026).",
+          "If the unread pile is chat, use the [WhatsApp automation brief](/blog/whatsapp-ai-automation-for-business). If the next step is tool use into a CRM without a live call, use [AI agent development](/services/ai-agents). UAE desks choosing a first workflow this month can use the [December 2026 UAE brief](/blog/ai-agents-uae-businesses-december-2026). UK desks choosing a mailbox workflow before Christmas can use the [December 2026 UK brief](/blog/ai-agents-uk-businesses-december-2026). Indian desks choosing a year-end WhatsApp workflow can use the [December 2026 India brief](/blog/ai-agents-india-businesses-december-2026).",
         ],
       },
     ],
@@ -384,7 +469,7 @@ export const blogPosts = [
       {
         heading: "UK, UAE, and India on the same channel",
         paragraphs: [
-          "Indian and UAE desks often treat WhatsApp as the front desk. UK teams more often mix email, a form, and WhatsApp for a subset of customers. The brief still names the channel. We will not pretend a UK inbox is empty because Dubai runs on chat. UAE operators briefing a first workflow this month can use the [December 2026 UAE agent brief](/blog/ai-agents-uae-businesses-december-2026). UK operators briefing the mailbox before Christmas can use the [December 2026 UK brief](/blog/ai-agents-uk-businesses-december-2026).",
+          "Indian and UAE desks often treat WhatsApp as the front desk. UK teams more often mix email, a form, and WhatsApp for a subset of customers. The brief still names the channel. We will not pretend a UK inbox is empty because Dubai runs on chat. UAE operators briefing a first workflow this month can use the [December 2026 UAE agent brief](/blog/ai-agents-uae-businesses-december-2026). UK operators briefing the mailbox before Christmas can use the [December 2026 UK brief](/blog/ai-agents-uk-businesses-december-2026). Indian operators briefing the year-end WhatsApp pile can use the [December 2026 India brief](/blog/ai-agents-india-businesses-december-2026).",
           "Languages have to be specified. Hinglish, English, and Arabic show up in the same week for some operators. We name the languages in the proposal, test on your threads, and route anything uncertain to a person. We do not claim every dialect on day one. The registered office stays Mumbai. We do not operate a UK or Dubai office.",
         ],
       },
@@ -578,7 +663,7 @@ export const blogPosts = [
         heading: "What to do next",
         paragraphs: [
           "If you have a workflow, start on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917). Read the [AI agent development service page](/services/ai-agents) for scope, and the [agents versus chatbots article](/blog/ai-agents-vs-chatbots) if the team is still choosing a shape. Bring the ten threads. We will tell you if a chatbot is enough.",
-          "If you are not ready to build, the useful homework is still the same: one job, one system of record, one approver, and whether the first channel is WhatsApp. That document is worth more than another vendor reel filmed against a skyline.",
+          "For the remaining December working weeks — WhatsApp as the year-end front desk, DPDP in the contract, and same-day IST workshops — use the [December 2026 India brief](/blog/ai-agents-india-businesses-december-2026). If you are not ready to build, the useful homework is still the same: one job, one system of record, one approver, and whether the first channel is WhatsApp. That document is worth more than another vendor reel filmed against a skyline.",
         ],
       },
     ],
