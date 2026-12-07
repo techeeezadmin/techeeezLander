@@ -146,6 +146,11 @@ export const services = [
         answer:
           "Automation is the rules, queues, and integrations. An agent is given a job and may call tools. Many WhatsApp and CRM jobs start as automation. We only add an agent when the path needs judgement or tool use that a rule cannot cover.",
       },
+      {
+        question: "Where is the December India WhatsApp brief?",
+        answer:
+          "There is a December 2026 India journal brief on WhatsApp as the year-end front desk, Meta session and template rules, GST billing from the Mumbai entity, Hinglish threads, a named human send, and DPDP in the contract. The commercial page is AI Automation. We do not publish /mumbai/, /delhi/, or /bengaluru/ clones of the homepage.",
+      },
     ],
   },
   {
