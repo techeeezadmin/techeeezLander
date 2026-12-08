@@ -300,6 +300,11 @@ export const services = [
         answer:
           "You do. We build in a repository you control, with the stack agreed in the proposal. We do not lock the product to a proprietary Tech Eeez platform.",
       },
+      {
+        question: "How should a UK team brief a remote studio for a first SaaS MVP?",
+        answer:
+          "Write one workflow, one first user, one auth or payment path, where staging and personal data may live, and who signs off. Delivery is remote from the Mumbai registered office. We do not operate a London studio. The UK SaaS MVP journal brief walks through that one-pager. We do not publish /uk/ or /london/ clones of the homepage.",
+      },
     ],
   },
   {
@@ -342,6 +347,11 @@ export const services = [
         question: "How do you ensure performance?",
         answer:
           "We focus on lightweight components, optimized assets, and technical best practices to keep pages fast.",
+      },
+      {
+        question: "Is a SaaS MVP the same as a website?",
+        answer:
+          "No. A marketing site is pages and conversion. A SaaS MVP is accounts, one workflow, and a login a named user returns to. UK teams briefing a first product should use the SaaS MVP journal brief, not a brochure RFP.",
       },
     ],
   },

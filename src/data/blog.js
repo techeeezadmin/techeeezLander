@@ -3,6 +3,99 @@ const cover = (id) =>
 
 export const blogPosts = [
   {
+    slug: "saas-mvp-for-uk-businesses",
+    title:
+      "How a UK Team Should Brief a Remote Studio for a First SaaS MVP",
+    excerpt:
+      "The 4 December UK agents brief is the mailbox calendar. This page is the product brief: one workflow, one first user, one payment or auth path, a staging URL, and a named person who signs off. No London office.",
+    category: "SaaS",
+    topic: "saas",
+    layout: "vs-choice",
+    kicker: "Brief",
+    overlay: "UK SaaS MVP",
+    publishedAt: "2026-12-08",
+    author: "Tech Eeez",
+    seoTitle: "SaaS MVP Brief for UK Businesses | Tech Eeez",
+    seoDescription:
+      "How a UK team briefs a remote studio for a first SaaS MVP: one workflow, one user, one payment or auth path, staging, and who signs off. International agency, Mumbai registered office. No London office.",
+    relatedService: "saas-development",
+    image: cover("photo-1531403009284-440f080d1e12"),
+    imageAlt:
+      "Whiteboard and product sketches used to illustrate a UK SaaS MVP brief, not a Tech Eeez London studio",
+    sections: [
+      {
+        heading: null,
+        paragraphs: [
+          "Today is Tuesday 8 December. The [4 December UK agents brief](/blog/ai-agents-uk-businesses-december-2026) is the mailbox calendar: unread mail, UK GDPR in the contract, overlap with Mumbai before Christmas. This page is a different product. It is how a UK founder, product owner, or operations lead should brief a remote studio for a first [SaaS MVP](/services/saas-development): one workflow, one user, one payment or auth path, a staging URL, and a named person who signs the build off. If those five lines are missing, you are asking for a platform, not an MVP.",
+          "Tech Eeez is an international AI and software agency. We build SaaS products, [web applications](/services/web-development), and [AI agents](/services/ai-agents) for companies in the UK, the UAE, and India. Delivery is remote from the Mumbai registered office. We do not operate a London, Manchester, or Birmingham studio, and we will not invent a Companies House entity because a UK buyer asked for a local plaque. The people who will actually ship the first login are on the [About page](/about): Aman Satija, Neeraj Shukla, Rahul Pandey, Saurabh Singh, and Karma.",
+        ],
+      },
+      {
+        heading: "This is a briefing page, not a city landing page",
+        paragraphs: [
+          "Doorway pages that only change the city name are a penalty path. We will not publish a `/uk/`, `/london/`, or `/saas-uk/` clone of the homepage, and we will not republish the [SaaS service page](/services/saas-development) with a Thames photograph. This article does not repeat the December UK agents outline with a login screen swapped in. It is for operators who already know the next thing to ship is a product people log into, and who need a remote studio to understand the brief without a week of workshops in Shoreditch.",
+          "If the unread pile is mail, use the [December 2026 UK agents brief](/blog/ai-agents-uk-businesses-december-2026). If the missed-call list is worse, use the [December UK voice brief](/blog/ai-voice-agents-uk-businesses-december-2026). If you need a marketing site, a brochure, or a conversion page, use [web development](/services/web-development). Use this page if the job is the first version of a software product a UK team would pay for, or would run internally instead of a spreadsheet.",
+        ],
+      },
+      {
+        heading: "Write one workflow, not a platform",
+        paragraphs: [
+          "A UK SaaS brief that starts with “CRM plus customer portal plus billing plus mobile plus AI” is four products and a research programme. The first MVP is the one job a paying user, or an internal operator, would log in to finish this quarter. Write that job in one sentence. Example: a UK facilities manager logs in on Monday, sees the jobs assigned this week, marks one complete, and the client PDF updates. That is a product. “Also an agent that writes the proposal, a customer app, and Stripe Connect for subcontractors” is a backlog, not a first release.",
+          "Name the system this workflow replaces. Spreadsheet, shared inbox, WhatsApp group, or a tool you already resent paying for. If you cannot point at the current path, the studio will invent one, and you will spend January arguing with a demo. Keep adjacent ideas on a later list. We will read that list. We will not build it in v1. The [SaaS service page](/services/saas-development) is the product shape: accounts, roles, a workflow people will use. This page is the brief you send so that shape stays small.",
+        ],
+      },
+      {
+        heading: "Name one first user in a sentence",
+        paragraphs: [
+          "Who logs in first? An internal operator, a paying customer, or an admin who only exists so someone can invite the others? Write the role, the job they are trying to finish, and what “done” looks like on screen. Roles, permissions, and an audit trail come after that person can complete the job without a call to you. If the first user is “everyone in the company, plus the client, plus the accountant,” you have not chosen a first user.",
+          "Bring ten real examples of that job as it happens today: the spreadsheet tab, the forwarded thread, the PDF you currently email. Ugly is useful. A deck of screens from a competitor is not a brief. We test the first login against those examples, not against a persona workshop. If you cannot name the first user in one sentence, stop and write that sentence before you ask for a proposal.",
+        ],
+      },
+      {
+        heading: "Pick one payment path and one auth path",
+        paragraphs: [
+          "Auth is how that user gets in. Pick one for v1: magic link, Google Workspace, or email and password. Adding SSO, a customer login, and a contractor login in the same sprint is how an MVP becomes an identity project. Payment is how money moves, if it moves at all in v1. Pick one: Stripe in GBP, invoice outside the product, or “no money in v1 because this is an internal tool.” Mixing two billing models and a marketplace split on day one is a finance product hiding inside a workflow product.",
+          "UK VAT and the invoice still come from the Indian entity at the Mumbai registered office: Shop No 4017, 2nd Floor, Eaze Zone Mall, Sunder Nagar, Malad West, Mumbai 400064. We will not issue a UK Ltd invoice we do not have, and we will not list a Companies House number we do not hold. If your procurement team needs a UK billing entity, say so in the first message. That is a commercial constraint. It is not a reason for us to invent an office.",
+        ],
+      },
+      {
+        heading: "Staging, region, and who signs off",
+        paragraphs: [
+          "Name the staging URL pattern you will actually open. A private staging host on AWS or Azure, in a region you can defend, is the default. If the SaaS holds personal data of UK users, say whether that data must stay in the UK or the EEA before we pick a region, a database, or a model vendor. UK GDPR and the Data Protection Act 2018 belong in the contract the same way they do on an agent brief. Signing a build and bolting residency on after the first login is how a demo stalls in legal review.",
+          "Name two people. On your side: the UK person who can say “this is the workflow” and accept or reject a staging build. On ours: the engineer who merges, which will be one of the people on the [About page](/about). A committee of six “stakeholders” with no named signer is how a two-week MVP becomes a quarterly status call. We are not your counsel and we will not quote an ICO registration or a Cyber Essentials badge we do not hold. We will name the region, the least-privilege accounts, and how long staging data lives.",
+        ],
+      },
+      {
+        heading: "UK mornings, Mumbai afternoons, Christmas cover",
+        paragraphs: [
+          "The UK is UTC+0 in December. India is UTC+5:30. London 09:00 is Mumbai 14:30. The shared window is a UK morning and an Indian afternoon. Use that window for the kickoff, the staging walkthrough, and the sign-off call. Do not brief us as if we staff a 24-hour Shoreditch stand-up. Async sits on email and [WhatsApp +91 9619118917](https://wa.me/919619118917).",
+          "Friday 25 December is Christmas Day. Monday 28 December is the substitute bank holiday for Boxing Day. Write UK cover and Mumbai cover into the proposal if you want a staging review in that week. We plan live sessions on ordinary overlap days. We do not pretend 24 December is a go-live date. A first login on staging before the break, with a stop-or-continue on the first full week of January, is a sane shape. A platform launch on Christmas Eve is not.",
+        ],
+      },
+      {
+        heading: "A SaaS MVP, a website, and an agent are three products",
+        paragraphs: [
+          "A marketing site is [web development](/services/web-development): pages, performance, conversion. An [AI agent](/services/ai-agents) sits on a mailbox, a helpdesk, or a number you already control, with a human send. A SaaS MVP is accounts, one workflow, and a login a named user returns to. Those three can share a company later. They should not share a first sprint.",
+          "If the real pain this month is unread mail, start with the [December 2026 UK agents brief](/blog/ai-agents-uk-businesses-december-2026) and keep the SaaS idea on paper. If the real pain is “our operators live in a spreadsheet and the customer never sees status,” start here and leave the agent for a later release. Mixing “empty the inbox” with “ship the product” in one RFP is how you buy a demo that logs in and still cannot do the job. Named clients and shipped work sit on the [Work page](/work). We will not pad this brief with invented ARR, user counts, or rankings.",
+        ],
+      },
+      {
+        heading: "What we will not put on a UK SaaS page",
+        paragraphs: [
+          "We will not publish a `/uk/` or `/london/` clone of the homepage. We will not list a Companies House entity, a London phone number, or a Shoreditch desk we do not have. The registered office stays Mumbai. Contact is +91 9619118917, WhatsApp on the same number, and support@techeeez.com.",
+          "We will not claim a Google ranking, an AI citation, a testimonial we were not given, a headcount cut, or an ARR figure we have not measured on your product. We will not invent a UK Ltd, a VAT number we do not hold, or a Cyber Essentials badge. Quality is whether the named first user can finish the one workflow on staging, whether payment or auth did one job, and whether a human had to sign off before production.",
+        ],
+      },
+      {
+        heading: "What to do next",
+        paragraphs: [
+          "If the first SaaS login is the job, start on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917). Read the [SaaS development service page](/services/saas-development) for scope. Bring one workflow in a sentence, one first user, a choice of auth and payment, where personal data is allowed to live, and the name of the person who will sign off staging.",
+          "For a marketing site rather than a product, use [web development](/services/web-development). For the mailbox as the UK front desk this month, use the [December 2026 UK agents brief](/blog/ai-agents-uk-businesses-december-2026). For missed calls, use the [December UK voice brief](/blog/ai-voice-agents-uk-businesses-december-2026). UAE and India operators should use their own December briefs, not this page with the city swapped.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "whatsapp-ai-automation-india-december-2026",
     title:
       "WhatsApp AI Automation for Indian Businesses in December 2026: Year-End Front Desk, Meta Templates, and a Named Human Send",
@@ -352,7 +445,7 @@ export const blogPosts = [
         heading: "What to do next",
         paragraphs: [
           "If you have a workflow, start on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917). Read the [AI agent development service page](/services/ai-agents) for scope. Bring ten real threads, including the ones you would rather not show a vendor.",
-          "For the longer remote-delivery brief, use the [November UK article](/blog/ai-agent-development-uk-businesses). If the missed-call list is the job, use the [December UK voice brief](/blog/ai-voice-agents-uk-businesses-december-2026). If a subset of the unread pile is chat, use [WhatsApp automation](/blog/whatsapp-ai-automation-for-business). UAE operators this month should use the [December UAE brief](/blog/ai-agents-uae-businesses-december-2026). Indian operators should use the [December 2026 India agents brief](/blog/ai-agents-india-businesses-december-2026) or the [December 2026 India WhatsApp automation brief](/blog/whatsapp-ai-automation-india-december-2026), not this page with the city swapped.",
+          "For the longer remote-delivery brief, use the [November UK article](/blog/ai-agent-development-uk-businesses). If the missed-call list is the job, use the [December UK voice brief](/blog/ai-voice-agents-uk-businesses-december-2026). If the next thing to ship is a product people log into, use the [UK SaaS MVP brief](/blog/saas-mvp-for-uk-businesses). If a subset of the unread pile is chat, use [WhatsApp automation](/blog/whatsapp-ai-automation-for-business). UAE operators this month should use the [December UAE brief](/blog/ai-agents-uae-businesses-december-2026). Indian operators should use the [December 2026 India agents brief](/blog/ai-agents-india-businesses-december-2026) or the [December 2026 India WhatsApp automation brief](/blog/whatsapp-ai-automation-india-december-2026), not this page with the city swapped.",
         ],
       },
     ],
@@ -1528,6 +1621,7 @@ export const estimateReadingTime = (post) => {
 
 export const categoryAccents = {
   AI: "#c4b5fd",
+  SaaS: "#67e8f9",
   "Web Development": "#67e8f9",
   SEO: "#67e8f9",
   "AI Search": "#c4b5fd",
@@ -1544,6 +1638,7 @@ export const getCategoryAccent = (category) =>
 export const blogTopics = [
   { id: "all", label: "All" },
   { id: "ai", label: "AI" },
+  { id: "saas", label: "SaaS" },
   { id: "seo", label: "SEO" },
   { id: "ai-search", label: "AI Search" },
   { id: "web", label: "Web Development" },
