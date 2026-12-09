@@ -14,6 +14,7 @@ export const blogPosts = [
     kicker: "Brief",
     overlay: "UK SaaS MVP",
     publishedAt: "2026-12-08",
+    updatedAt: "2026-12-09",
     author: "Tech Eeez",
     seoTitle: "SaaS MVP Brief for UK Businesses | Tech Eeez",
     seoDescription:
@@ -22,11 +23,60 @@ export const blogPosts = [
     image: cover("photo-1531403009284-440f080d1e12"),
     imageAlt:
       "Whiteboard and product sketches used to illustrate a UK SaaS MVP brief, not a Tech Eeez London studio",
+    faq: [
+      {
+        question: "How should a UK team brief a remote studio for a first SaaS MVP?",
+        answer:
+          "Write five lines: one workflow, one first user, one auth path and one payment path, where staging and UK personal data may live, and who signs off the staging build. Send that one-pager before a workshop. Delivery is remote from the Mumbai registered office. Tech Eeez does not operate a London studio.",
+      },
+      {
+        question: "Does Tech Eeez have a London office for SaaS work?",
+        answer:
+          "No. Tech Eeez is an international AI and software agency. The registered office is in Malad West, Mumbai. We will not invent a Companies House entity, a Shoreditch desk, or a UK phone number we do not have. UK mornings overlap with Mumbai afternoons.",
+      },
+      {
+        question: "Is a SaaS MVP the same as a website?",
+        answer:
+          "No. A marketing site is pages and conversion. A SaaS MVP is accounts, one workflow, and a login a named user returns to. Those are different first sprints. If you only need a brochure, brief web development. If you need a product people log into, brief the SaaS MVP.",
+      },
+      {
+        question: "Who signs off the staging build?",
+        answer:
+          "Name two people. On the UK side: the person who can say this is the workflow and accept or reject staging. On the studio side: the engineer who merges, which will be one of Aman Satija, Neeraj Shukla, Rahul Pandey, Saurabh Singh, or Karma. A committee of six stakeholders with no named signer is how a two-week MVP becomes a quarterly status call.",
+      },
+    ],
+    howto: {
+      name: "How a UK team should brief a remote studio for a first SaaS MVP",
+      description:
+        "Five lines a UK founder, product owner, or operations lead should send before asking a remote studio to build the first SaaS login.",
+      steps: [
+        {
+          name: "Write one workflow",
+          text: "State the one job a paying user or internal operator would log in to finish this quarter. Name the spreadsheet, inbox, or tool it replaces. Keep adjacent ideas on a later list.",
+        },
+        {
+          name: "Name one first user",
+          text: "Write the role, the job they finish, and what done looks like on screen. Bring ten real examples of that job as it happens today.",
+        },
+        {
+          name: "Pick one auth path and one payment path",
+          text: "Auth for v1 is magic link, Google Workspace, or email and password. Payment is Stripe in GBP, invoice outside the product, or no money in v1 because this is an internal tool.",
+        },
+        {
+          name: "Name staging, region, and who signs off",
+          text: "Give the staging URL you will actually open, whether UK personal data must stay in the UK or the EEA, and the UK person who accepts or rejects the staging build.",
+        },
+        {
+          name: "Plan the UK morning overlap",
+          text: "London 09:00 is Mumbai 14:30 in December. Use that window for kickoff, staging walkthrough, and sign-off. Async sits on email and WhatsApp +91 9619118917.",
+        },
+      ],
+    },
     sections: [
       {
         heading: null,
         paragraphs: [
-          "Today is Tuesday 8 December. The [4 December UK agents brief](/blog/ai-agents-uk-businesses-december-2026) is the mailbox calendar: unread mail, UK GDPR in the contract, overlap with Mumbai before Christmas. This page is a different product. It is how a UK founder, product owner, or operations lead should brief a remote studio for a first [SaaS MVP](/services/saas-development): one workflow, one user, one payment or auth path, a staging URL, and a named person who signs the build off. If those five lines are missing, you are asking for a platform, not an MVP.",
+          "Today is Wednesday 9 December. This working week is 9–11 December. After Friday, two more Monday-to-Friday stretches remain before Christmas: 14–18 and 21–24 December. The [4 December UK agents brief](/blog/ai-agents-uk-businesses-december-2026) is the mailbox calendar: unread mail, UK GDPR in the contract, overlap with Mumbai before Christmas. This page is a different product. It is how a UK founder, product owner, or operations lead should brief a remote studio for a first [SaaS MVP](/services/saas-development): one workflow, one user, one payment or auth path, a staging URL, and a named person who signs the build off. If those five lines are missing, you are asking for a platform, not an MVP.",
           "Tech Eeez is an international AI and software agency. We build SaaS products, [web applications](/services/web-development), and [AI agents](/services/ai-agents) for companies in the UK, the UAE, and India. Delivery is remote from the Mumbai registered office. We do not operate a London, Manchester, or Birmingham studio, and we will not invent a Companies House entity because a UK buyer asked for a local plaque. The people who will actually ship the first login are on the [About page](/about): Aman Satija, Neeraj Shukla, Rahul Pandey, Saurabh Singh, and Karma.",
         ],
       },
@@ -61,8 +111,15 @@ export const blogPosts = [
       {
         heading: "Staging, region, and who signs off",
         paragraphs: [
-          "Name the staging URL pattern you will actually open. A private staging host on AWS or Azure, in a region you can defend, is the default. If the SaaS holds personal data of UK users, say whether that data must stay in the UK or the EEA before we pick a region, a database, or a model vendor. UK GDPR and the Data Protection Act 2018 belong in the contract the same way they do on an agent brief. Signing a build and bolting residency on after the first login is how a demo stalls in legal review.",
+          "Name the staging URL pattern you will actually open. A private staging host on [AWS or Azure](/services/cloud-solutions), in a region you can defend, is the default. If the SaaS holds personal data of UK users, say whether that data must stay in the UK or the EEA before we pick a region, a database, or a model vendor. UK GDPR and the Data Protection Act 2018 belong in the contract the same way they do on an agent brief. Signing a build and bolting residency on after the first login is how a demo stalls in legal review.",
           "Name two people. On your side: the UK person who can say “this is the workflow” and accept or reject a staging build. On ours: the engineer who merges, which will be one of the people on the [About page](/about). A committee of six “stakeholders” with no named signer is how a two-week MVP becomes a quarterly status call. We are not your counsel and we will not quote an ICO registration or a Cyber Essentials badge we do not hold. We will name the region, the least-privilege accounts, and how long staging data lives.",
+        ],
+      },
+      {
+        heading: "Paste this one-pager before you book a call",
+        paragraphs: [
+          "Copy the five lines. Fill the blanks. Send them on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917). If a line is still a slogan, we will send it back. A one-pager that a remote studio can build from is the brief. A deck of competitor screens is not.",
+          "1. One workflow: [the job a user finishes in one sitting, and the spreadsheet, inbox, or tool it replaces]. 2. One first user: [role, and what “done” looks like on screen]. 3. One auth path: magic link / Google Workspace / email and password. One payment path: Stripe in GBP / invoice outside the product / no money in v1. 4. Staging and region: [URL you will open, and whether UK personal data must stay in the UK or the EEA]. 5. Sign-off: [UK name who accepts or rejects staging]. The studio signer is one of the people on the [About page](/about).",
         ],
       },
       {
@@ -70,6 +127,13 @@ export const blogPosts = [
         paragraphs: [
           "The UK is UTC+0 in December. India is UTC+5:30. London 09:00 is Mumbai 14:30. The shared window is a UK morning and an Indian afternoon. Use that window for the kickoff, the staging walkthrough, and the sign-off call. Do not brief us as if we staff a 24-hour Shoreditch stand-up. Async sits on email and [WhatsApp +91 9619118917](https://wa.me/919619118917).",
           "Friday 25 December is Christmas Day. Monday 28 December is the substitute bank holiday for Boxing Day. Write UK cover and Mumbai cover into the proposal if you want a staging review in that week. We plan live sessions on ordinary overlap days. We do not pretend 24 December is a go-live date. A first login on staging before the break, with a stop-or-continue on the first full week of January, is a sane shape. A platform launch on Christmas Eve is not.",
+        ],
+      },
+      {
+        heading: "What still fits after 9 December",
+        paragraphs: [
+          "A path still fits across 9–11, 14–18, and 21–24 December, subject to overlap and cover. This week locks the five-line one-pager and the ten real examples of the first user’s job. Week of 14–18 puts the first login on a private staging host, with the named UK signer on the walkthrough. Week of 21–24 replays those ten examples on staging, then a go or a stop. Stopping is cheaper than carrying a half-built platform through January.",
+          "Do not open a four-product platform, a new UK Ltd, SSO plus marketplace billing, or an unsupervised production cutover in December. If a labelled queue and a canned reply would empty the inbox, that is an [AI agent](/services/ai-agents) brief, not this one. Named clients and shipped work sit on the [Work page](/work). We will not pad this calendar with invented ARR, user counts, or rankings.",
         ],
       },
       {
@@ -1074,7 +1138,7 @@ export const blogPosts = [
         heading: "What to do next",
         paragraphs: [
           "If you have a workflow, start on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917). Read the [AI agent development service page](/services/ai-agents) for scope, and the [agents versus chatbots article](/blog/ai-agents-vs-chatbots) if the team is still choosing a shape. Bring the ten examples. We will tell you if a chatbot is enough.",
-          "For the remaining December working weeks — mailbox as the front desk, UK morning overlap with Mumbai, and UK GDPR in the contract — use the [December 2026 UK brief](/blog/ai-agents-uk-businesses-december-2026). If the missed-call list is the job, use the [December UK voice brief](/blog/ai-voice-agents-uk-businesses-december-2026). If you are not ready to build, the useful homework is still the same: one job, one system of record, one approver. That document is worth more than another vendor demo. When you do brief us, say whether the first workflow is mail, voice, or an internal copilot. Mixing all three in month one is how these projects stall.",
+          "For the remaining December working weeks — mailbox as the front desk, UK morning overlap with Mumbai, and UK GDPR in the contract — use the [December 2026 UK brief](/blog/ai-agents-uk-businesses-december-2026). If the missed-call list is the job, use the [December UK voice brief](/blog/ai-voice-agents-uk-businesses-december-2026). If the next thing to ship is a product people log into, use the [UK SaaS MVP brief](/blog/saas-mvp-for-uk-businesses). If you are not ready to build, the useful homework is still the same: one job, one system of record, one approver. That document is worth more than another vendor demo. When you do brief us, say whether the first workflow is mail, voice, or an internal copilot. Mixing all three in month one is how these projects stall.",
         ],
       },
     ],
@@ -1260,7 +1324,7 @@ export const blogPosts = [
       },
       {
         heading: "A practical way to choose",
-        body: "Define where growth constraints are likely to appear, then choose the path that avoids expensive platform limitations later.",
+        body: "Define where growth constraints are likely to appear, then choose the path that avoids expensive platform limitations later. If the next thing is a product people log into, not a brochure, use the [UK SaaS MVP brief](/blog/saas-mvp-for-uk-businesses) instead of a website-builder RFP.",
       },
     ],
   },
