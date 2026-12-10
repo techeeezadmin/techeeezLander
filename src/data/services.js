@@ -303,7 +303,7 @@ export const services = [
       {
         question: "How should a UK team brief a remote studio for a first SaaS MVP?",
         answer:
-          "Write five lines: one workflow, one first user, one auth path and one payment path, where staging and UK personal data may live, and who signs off. Delivery is remote from the Mumbai registered office. We do not operate a London studio. The paste-ready one-pager is on /blog/saas-mvp-for-uk-businesses. We do not publish /uk/ or /london/ clones of the homepage.",
+          "Write five lines: one workflow, one first user, one auth path and one payment path, where staging and UK personal data may live, and who signs off. Attach the artefacts packet (repo, domain, cloud account, Stripe test keys if needed, ten real examples). Book a 45-minute UK-morning overlap, not a discovery week. Delivery is remote from the Mumbai registered office. We do not operate a London studio. The paste-ready one-pager is on /blog/saas-mvp-for-uk-businesses. We do not publish /uk/ or /london/ clones of the homepage.",
       },
     ],
   },
@@ -477,6 +477,11 @@ export const services = [
         question: "Which cloud platforms do you support?",
         answer:
           "Current service coverage is focused on AWS and Azure, as listed in the company information.",
+      },
+      {
+        question: "Where should a UK SaaS MVP hold staging data?",
+        answer:
+          "Name the region before we pick a host. If the product holds UK personal data, say whether it must stay in the UK or the EEA. Default is a private staging host on AWS or Azure in a region you can defend. The briefing page is /blog/saas-mvp-for-uk-businesses. We do not invent a London office or a UK Ltd to host it.",
       },
       {
         question: "Do you provide DevOps integration?",
