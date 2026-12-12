@@ -7,18 +7,18 @@ export const blogPosts = [
     title:
       "How a UK Team Should Brief a Remote Studio for a First SaaS MVP",
     excerpt:
-      "The 4 December UK agents brief is the mailbox calendar. This page is the product brief: one workflow, one first user, one payment or auth path, a staging URL, who signs off, the artefacts packet, and four proofs the first login must pass. No London office.",
+      "The 4 December UK agents brief is the mailbox calendar. This page is the product brief: one workflow, one first user, one payment or auth path, a staging URL, who signs off, a weekend send before Monday 14 December, four proofs, and a written go or stop. No London office.",
     category: "SaaS",
     topic: "saas",
     layout: "vs-choice",
     kicker: "Brief",
     overlay: "UK SaaS MVP",
     publishedAt: "2026-12-08",
-    updatedAt: "2026-12-11",
+    updatedAt: "2026-12-12",
     author: "Tech Eeez",
     seoTitle: "SaaS MVP Brief for UK Businesses | Tech Eeez",
     seoDescription:
-      "How a UK team briefs a remote studio for a first SaaS MVP: one workflow, one user, one payment or auth path, staging, who signs off, the artefacts to attach, and four proofs the first login must pass. International agency, Mumbai registered office. No London office.",
+      "How a UK team briefs a remote studio for a first SaaS MVP: one workflow, one user, one payment or auth path, staging, who signs off, a weekend send before Monday 14 December, four proofs, and a written go or stop. International agency, Mumbai registered office. No London office.",
     relatedService: "saas-development",
     image: cover("photo-1531403009284-440f080d1e12"),
     imageAlt:
@@ -55,20 +55,25 @@ export const blogPosts = [
           "No. The first staging login can start while the UK team is still a sole trader, a partnership, or an overseas buyer. Invoices still come from the Indian entity at the Mumbai registered office. If procurement later needs a UK billing entity, say so in the first message. We will not invent a Companies House number or a London office to unblock a kickoff.",
       },
       {
-        question: "Can a UK team still start a SaaS MVP on Friday 11 December?",
+        question: "Can a UK team still start a SaaS MVP on Saturday 12 December?",
         answer:
-          "Yes. Send the five-line one-pager and the artefacts packet today. The 45-minute overlap kickoff sits on 14–18 December. The first staging login sits on that week. The go-or-stop walkthrough sits on 21–24, against four proofs: one workflow, one auth path, one payment path, and staging in the named region in a repo you own. Today is a send day, not a go-live. Delivery is remote from the Mumbai registered office. Tech Eeez does not operate a London studio.",
+          "Yes. UK desks are closed today. Send the five-line one-pager and the artefacts packet this weekend on the contact page or WhatsApp +91 9619118917 so they land before Monday 09:00 London / 14:30 Mumbai. The 45-minute overlap kickoff sits on 14–18 December. The first staging login sits on that week. The go-or-stop walkthrough sits on 21–24, against four proofs, then a written GO or STOP. Today is a send day. Kickoff is Monday. Delivery is remote from the Mumbai registered office. Tech Eeez does not operate a London studio.",
       },
       {
         question: "What must the first staging login prove?",
         answer:
           "Four proofs, in writing, on the walkthrough. The named first user finishes the one workflow without a studio call. Auth is only the path you picked. Payment is the path you picked, in test if money is in v1. Staging sits in the region you named, and the repository is one you own. If a proof fails, stop. Extra screens, a mobile app, or an agent on the mailbox are backlog, not a fifth proof.",
       },
+      {
+        question: "What does a written go or stop look like?",
+        answer:
+          "Four lines from the named UK signer after the walkthrough: 1. Workflow: pass or fail. 2. Auth: pass or fail. 3. Payment: pass or fail. 4. Region and repo: pass or fail. Then GO — first full week of January after the break — or STOP — reopen the failed proof, do not add screens. A thumbs-up in Slack is not sign-off. Delivery is remote from Mumbai. Tech Eeez does not operate a London studio.",
+      },
     ],
     howto: {
       name: "How a UK team should brief a remote studio for a first SaaS MVP",
       description:
-        "Five lines plus the artefacts packet a UK founder, product owner, or operations lead should send before a 45-minute overlap kickoff for the first SaaS login.",
+        "Five lines plus the artefacts packet a UK founder, product owner, or operations lead should send this weekend, before a 45-minute overlap kickoff on 14–18 December, four staging proofs, and a written go or stop.",
       steps: [
         {
           name: "Write one workflow",
@@ -98,13 +103,17 @@ export const blogPosts = [
           name: "Walk staging against four proofs",
           text: "On the second 45-minute slot, the named UK signer checks four proofs: the first user finishes the one workflow without a studio call; auth is only the path you picked; payment is the path you picked, in test if money is in v1; staging sits in the named region and the repo is yours. Accept or reject in writing. A fail is a stop, not a redesign workshop.",
         },
+        {
+          name: "Send a written go or stop",
+          text: "After the walkthrough, the named UK signer pastes four lines: workflow pass or fail, auth pass or fail, payment pass or fail, region and repo pass or fail. Then GO — first full week of January after the break — or STOP — reopen the failed proof. A silent Slack thread is not sign-off.",
+        },
       ],
     },
     sections: [
       {
         heading: null,
         paragraphs: [
-          "Today is Friday 11 December. This working week ends today. After close of play, two more Monday-to-Friday stretches remain before Christmas: 14–18 and 21–24 December. The [4 December UK agents brief](/blog/ai-agents-uk-businesses-december-2026) is the mailbox calendar: unread mail, UK GDPR in the contract, overlap with Mumbai before Christmas. This page is a different product. It is how a UK founder, product owner, or operations lead should brief a remote studio for a first [SaaS MVP](/services/saas-development): one workflow, one user, one payment or auth path, a staging URL, a named person who signs the build off, the artefacts packet that makes a 45-minute kickoff possible, and four proofs the first login must pass. If those five lines are missing, you are asking for a platform, not an MVP.",
+          "Today is Saturday 12 December. The UK working week ended yesterday. Two Monday-to-Friday stretches remain before Christmas: 14–18 and 21–24 December. Send the five-line one-pager and the artefacts packet this weekend so they sit in the inbox before Monday 09:00 London / 14:30 Mumbai. The first 45-minute overlap kickoff sits on 14–18. The four-proof walkthrough sits on 21–24, then a written GO or STOP. A Saturday send is a send day, not a kickoff. The [4 December UK agents brief](/blog/ai-agents-uk-businesses-december-2026) is the mailbox calendar: unread mail, UK GDPR in the contract, overlap with Mumbai before Christmas. This page is a different product. It is how a UK founder, product owner, or operations lead should brief a remote studio for a first [SaaS MVP](/services/saas-development): one workflow, one user, one payment or auth path, a staging URL, a named person who signs the build off, the artefacts packet that makes a 45-minute kickoff possible, four proofs the first login must pass, and a written go or stop. If those five lines are missing, you are asking for a platform, not an MVP.",
           "Tech Eeez is an international AI and software agency. We build SaaS products, [web applications](/services/web-development), and [AI agents](/services/ai-agents) for companies in the UK, the UAE, and India. Delivery is remote from the Mumbai registered office. We do not operate a London, Manchester, or Birmingham studio, and we will not invent a Companies House entity because a UK buyer asked for a local plaque. The people who will actually ship the first login are on the [About page](/about): Aman Satija, Neeraj Shukla, Rahul Pandey, Saurabh Singh, and Karma.",
         ],
       },
@@ -161,7 +170,7 @@ export const blogPosts = [
         heading: "The overlap kickoff is 45 minutes, not a discovery week",
         paragraphs: [
           "Book one 45-minute call on the UK morning overlap. London 09:00 is Mumbai 14:30. The agenda is fixed: read the five lines aloud, walk three of the ten real examples, confirm the staging region, name the two signers, and put the staging walkthrough on the calendar. If a line is still a slogan, we stop and send the one-pager back. That is cheaper than a three-hour workshop with six stakeholders and no packet.",
-          "Do not brief us as if we staff a 24-hour Shoreditch stand-up. Remaining live windows this month start Monday 14 December: 14–18 and 21–24, subject to cover. Send the one-pager today. Async sits on email and [WhatsApp +91 9619118917](https://wa.me/919619118917). A second 45-minute slot is for the staging walkthrough with the named UK signer, against four proofs, not for reopening the backlog.",
+          "Do not brief us as if we staff a 24-hour Shoreditch stand-up. Remaining live windows this month start Monday 14 December: 14–18 and 21–24, subject to cover. Send the one-pager this weekend so it sits in the inbox before Monday 09:00 London. Async sits on email and [WhatsApp +91 9619118917](https://wa.me/919619118917). A second 45-minute slot is for the staging walkthrough with the named UK signer, against four proofs and a written GO or STOP, not for reopening the backlog.",
         ],
       },
       {
@@ -172,6 +181,13 @@ export const blogPosts = [
         ],
       },
       {
+        heading: "Paste a written go or stop, not a Slack reaction",
+        paragraphs: [
+          "The walkthrough is not sign-off until the named UK signer sends four lines. Copy them. Fill pass or fail. Send them on the same thread as the kickoff, on the [contact page](/contact), or [WhatsApp +91 9619118917](https://wa.me/919619118917). 1. Workflow: [pass / fail — the named first user finished the one job without a studio call]. 2. Auth: [pass / fail — only the path in line three]. 3. Payment: [pass / fail — Stripe test in GBP / invoice outside / no money in v1]. 4. Region and repo: [pass / fail — staging in the named region, repository we own]. Then one word: GO — first full week of January after the break — or STOP — reopen the failed proof, do not add screens.",
+          "A thumbs-up in Slack, a “looks good” in a group chat, or silence after the call is not sign-off. If a proof fails, STOP is the useful answer. A fail on 21–24 December is cheaper than a January rewrite. The signer is the UK person named in line five, not a committee that was not on the kickoff. Delivery is remote from Mumbai. We will not ask you to fly in to sign a sheet.",
+        ],
+      },
+      {
         heading: "UK mornings, Mumbai afternoons, Christmas cover",
         paragraphs: [
           "The UK is UTC+0 in December. India is UTC+5:30. London 09:00 is Mumbai 14:30. The shared window is a UK morning and an Indian afternoon. The kickoff and the staging walkthrough sit on that window. Do not brief us as if we staff a 24-hour Shoreditch stand-up. Async sits on email and [WhatsApp +91 9619118917](https://wa.me/919619118917).",
@@ -179,9 +195,9 @@ export const blogPosts = [
         ],
       },
       {
-        heading: "What still fits after Friday 11 December",
+        heading: "What still fits from Saturday 12 December",
         paragraphs: [
-          "A path still fits across 14–18 and 21–24 December, subject to overlap and cover. Send the five-line one-pager, the artefacts packet, and the ten real examples of the first user’s job today. Week of 14–18 puts the first login on a private staging host, with the named UK signer on the 45-minute walkthrough. Week of 21–24 replays those ten examples on staging against the four proofs, then a go or a stop. Stopping is cheaper than carrying a half-built platform through January.",
+          "A path still fits across 14–18 and 21–24 December, subject to overlap and cover. Send the five-line one-pager, the artefacts packet, and the ten real examples of the first user’s job this weekend, before Monday 09:00 London. Week of 14–18 is the 45-minute overlap kickoff and the first login on a private staging host. Week of 21–24 is the four-proof walkthrough, then a written GO or STOP. If the packet is still a slogan on Monday morning, kickoff slips to 15–18 and the walkthrough week compresses. Stopping is cheaper than carrying a half-built platform through January.",
           "Do not open a four-product platform, a new UK Ltd, SSO plus marketplace billing, or an unsupervised production cutover in December. If a labelled queue and a canned reply would empty the inbox, that is an [AI agent](/services/ai-agents) brief, not this one. Named clients and shipped work sit on the [Work page](/work). We will not pad this calendar with invented ARR, user counts, or rankings.",
         ],
       },
@@ -202,7 +218,7 @@ export const blogPosts = [
       {
         heading: "What to do next",
         paragraphs: [
-          "If the first SaaS login is the job, start on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917). Read the [SaaS development service page](/services/saas-development) for scope. Bring the five-line one-pager, the artefacts packet, the name of the person who will sign off staging, and expect the walkthrough to be four proofs, not a demo reel.",
+          "If the first SaaS login is the job, start on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917) this weekend. Read the [SaaS development service page](/services/saas-development) for scope. Bring the five-line one-pager, the artefacts packet, the name of the person who will sign off staging, and expect the walkthrough to be four proofs plus a written GO or STOP, not a demo reel.",
           "For a marketing site rather than a product, use [web development](/services/web-development). For the mailbox as the UK front desk this month, use the [December 2026 UK agents brief](/blog/ai-agents-uk-businesses-december-2026). For missed calls, use the [December UK voice brief](/blog/ai-voice-agents-uk-businesses-december-2026). UAE and India operators should use their own December briefs, not this page with the city swapped.",
         ],
       },

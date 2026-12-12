@@ -310,6 +310,11 @@ export const services = [
         answer:
           "Four proofs on a 45-minute walkthrough: the named first user finishes the one workflow without a studio call; auth is only the path you picked; payment is the path you picked, in test if money is in v1; staging sits in the named region in a repo you own. The UK briefing page is /blog/saas-mvp-for-uk-businesses. Delivery is remote from Mumbai. We do not operate a London studio.",
       },
+      {
+        question: "What does a written go or stop look like after the first SaaS staging login?",
+        answer:
+          "Four lines from the named UK signer: workflow pass or fail, auth pass or fail, payment pass or fail, region and repo pass or fail. Then GO — first full week of January — or STOP — reopen the failed proof. A Slack reaction is not sign-off. The UK briefing page is /blog/saas-mvp-for-uk-businesses. Delivery is remote from Mumbai. We do not operate a London studio.",
+      },
     ],
   },
   {
