@@ -132,6 +132,24 @@ export function faqJsonLd(faq) {
   };
 }
 
+export function howToJsonLd({ name, description, path, steps } = {}) {
+  if (!steps?.length) return null;
+  const entity = {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    name,
+    step: steps.map((step, index) => ({
+      "@type": "HowToStep",
+      position: index + 1,
+      name: step.name,
+      text: step.text,
+    })),
+  };
+  if (description) entity.description = description;
+  if (path) entity.url = absoluteUrl(path);
+  return entity;
+}
+
 export function personJsonLd(person) {
   const entity = {
     "@context": "https://schema.org",

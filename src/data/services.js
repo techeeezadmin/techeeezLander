@@ -300,6 +300,21 @@ export const services = [
         answer:
           "You do. We build in a repository you control, with the stack agreed in the proposal. We do not lock the product to a proprietary Tech Eeez platform.",
       },
+      {
+        question: "How should a UK team brief a remote studio for a first SaaS MVP?",
+        answer:
+          "Write five lines: one workflow, one first user, one auth path and one payment path, where staging and UK personal data may live, and who signs off. Attach the artefacts packet (repo, domain, cloud account, Stripe test keys if needed, ten real examples). Book a 45-minute UK-morning overlap, not a discovery week. Delivery is remote from the Mumbai registered office. We do not operate a London studio. The paste-ready one-pager is on /blog/saas-mvp-for-uk-businesses. We do not publish /uk/ or /london/ clones of the homepage.",
+      },
+      {
+        question: "What must the first SaaS staging login prove?",
+        answer:
+          "Four proofs on a 45-minute walkthrough: the named first user finishes the one workflow without a studio call; auth is only the path you picked; payment is the path you picked, in test if money is in v1; staging sits in the named region in a repo you own. The UK briefing page is /blog/saas-mvp-for-uk-businesses. Delivery is remote from Mumbai. We do not operate a London studio.",
+      },
+      {
+        question: "What does a written go or stop look like after the first SaaS staging login?",
+        answer:
+          "Four lines from the named UK signer: workflow pass or fail, auth pass or fail, payment pass or fail, region and repo pass or fail. Then GO — first full week of January — or STOP — reopen the failed proof. A Slack reaction is not sign-off. The UK briefing page is /blog/saas-mvp-for-uk-businesses. Delivery is remote from Mumbai. We do not operate a London studio.",
+      },
     ],
   },
   {
@@ -342,6 +357,11 @@ export const services = [
         question: "How do you ensure performance?",
         answer:
           "We focus on lightweight components, optimized assets, and technical best practices to keep pages fast.",
+      },
+      {
+        question: "Is a SaaS MVP the same as a website?",
+        answer:
+          "No. A marketing site is pages and conversion. A SaaS MVP is accounts, one workflow, and a login a named user returns to. UK teams briefing a first product should use /blog/saas-mvp-for-uk-businesses, not a brochure RFP.",
       },
     ],
   },
@@ -467,6 +487,11 @@ export const services = [
         question: "Which cloud platforms do you support?",
         answer:
           "Current service coverage is focused on AWS and Azure, as listed in the company information.",
+      },
+      {
+        question: "Where should a UK SaaS MVP hold staging data?",
+        answer:
+          "Name the region before we pick a host. If the product holds UK personal data, say whether it must stay in the UK or the EEA. Default is a private staging host on AWS or Azure in a region you can defend. The briefing page is /blog/saas-mvp-for-uk-businesses. We do not invent a London office or a UK Ltd to host it.",
       },
       {
         question: "Do you provide DevOps integration?",
