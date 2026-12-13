@@ -315,6 +315,11 @@ export const services = [
         answer:
           "Four lines from the named UK signer: workflow pass or fail, auth pass or fail, payment pass or fail, region and repo pass or fail. Then GO — first full week of January — or STOP — reopen the failed proof. A Slack reaction is not sign-off. The UK briefing page is /blog/saas-mvp-for-uk-businesses. Delivery is remote from Mumbai. We do not operate a London studio.",
       },
+      {
+        question: "Who has to hold the keys before a UK SaaS MVP kickoff?",
+        answer:
+          "Name who can invite the studio to the GitHub or GitLab org, who can change DNS, who can hand over the AWS or Azure account, who can issue Stripe test keys if money is in v1, who can approve Google Workspace as auth, and who can say yes or no on a DPA. They must be reachable on the kickoff morning. A contractor already on leave until January is a stop on that artefact. The UK briefing page is /blog/saas-mvp-for-uk-businesses. Delivery is remote from Mumbai. We do not operate a London studio.",
+      },
     ],
   },
   {
