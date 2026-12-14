@@ -5,6 +5,7 @@ import { absoluteUrl } from "../lib/schema";
 export {
   breadcrumbJsonLd,
   faqJsonLd,
+  howToJsonLd,
   organizationJsonLd,
   personJsonLd,
   serviceJsonLd,

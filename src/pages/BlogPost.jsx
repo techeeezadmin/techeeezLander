@@ -5,7 +5,7 @@ import { FadeInUp } from "../components/FadeInUp";
 import { BlogCard } from "../components/BlogCard";
 import { BlogCover } from "../components/BlogCover";
 import { PrimaryButton } from "../components/Buttons";
-import { Seo, breadcrumbJsonLd } from "../components/Seo";
+import { Seo, breadcrumbJsonLd, faqJsonLd, howToJsonLd } from "../components/Seo";
 import { RichText } from "../components/RichText";
 import {
   estimateReadingTime,
@@ -44,6 +44,14 @@ export function BlogPost() {
   const relatedService = getServiceBySlug(post.relatedService);
   const minutes = estimateReadingTime(post);
   const accent = getCategoryAccent(post.category);
+  const jsonLd = [articleJsonLd(post, minutes)];
+  const faqs = faqJsonLd(post.faq);
+  if (faqs) jsonLd.push(faqs);
+  const howto = howToJsonLd({
+    ...(post.howto || {}),
+    path: `/blog/${post.slug}`,
+  });
+  if (howto) jsonLd.push(howto);
 
   return (
     <>
@@ -52,7 +60,7 @@ export function BlogPost() {
         description={post.seoDescription}
         path={`/blog/${post.slug}`}
         image={post.image}
-        jsonLd={articleJsonLd(post, minutes)}
+        jsonLd={jsonLd}
       />
       <div className="reading-progress" aria-hidden="true">
         <span style={{ transform: `scaleX(${progress})`, background: accent }} />
@@ -121,6 +129,23 @@ export function BlogPost() {
               })}
             </FadeInUp>
           </div>
+
+          {post.faq?.length ? (
+            <div className="mx-auto mt-16 max-w-[720px]">
+              <h2 className="text-2xl font-medium">Questions we hear often</h2>
+              <div className="mt-8 space-y-4">
+                {post.faq.map((item) => (
+                  <details
+                    key={item.question}
+                    className="rounded-2xl border border-white/10 bg-[#18181c] px-5 py-4"
+                  >
+                    <summary className="cursor-pointer text-lg font-medium">{item.question}</summary>
+                    <p className="mt-3 text-sm leading-6 text-[#D4D4D8]">{item.answer}</p>
+                  </details>
+                ))}
+              </div>
+            </div>
+          ) : null}
 
           <div className="mx-auto mt-16 max-w-[720px] rounded-[24px] border border-white/12 bg-[#1C1C22] p-8">
             <h2 className="text-2xl font-medium">Keep building</h2>
