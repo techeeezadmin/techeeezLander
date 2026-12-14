@@ -7,18 +7,18 @@ export const blogPosts = [
     title:
       "How a UK Team Should Brief a Remote Studio for a First SaaS MVP",
     excerpt:
-      "The 4 December UK agents brief is the mailbox calendar. This page is the product brief: one workflow, one first user, one payment or auth path, a staging URL, who signs off, a Sunday send before Monday 14 December, named key holders, four proofs, and a written go or stop. No London office.",
+      "The 4 December UK agents brief is the mailbox calendar. This page is the product brief: one workflow, one first user, one payment or auth path, a staging URL, who signs off, a Monday 14 December overlap kickoff with three people in the room, four proofs, and a written go or stop. No London office.",
     category: "SaaS",
     topic: "saas",
     layout: "vs-choice",
     kicker: "Brief",
     overlay: "UK SaaS MVP",
     publishedAt: "2026-12-08",
-    updatedAt: "2026-12-13",
+    updatedAt: "2026-12-14",
     author: "Tech Eeez",
     seoTitle: "SaaS MVP Brief for UK Businesses | Tech Eeez",
     seoDescription:
-      "How a UK team briefs a remote studio for a first SaaS MVP: one workflow, one user, one payment or auth path, staging, who signs off, a Sunday send before Monday 14 December, named key holders, four proofs, and a written go or stop. International agency, Mumbai registered office. No London office.",
+      "How a UK team briefs a remote studio for a first SaaS MVP: one workflow, one user, one payment or auth path, staging, who signs off, a 45-minute kickoff on 14–18 December with three named seats, four proofs, and a written go or stop. International agency, Mumbai registered office. No London office.",
     relatedService: "saas-development",
     image: cover("photo-1531403009284-440f080d1e12"),
     imageAlt:
@@ -55,14 +55,19 @@ export const blogPosts = [
           "No. The first staging login can start while the UK team is still a sole trader, a partnership, or an overseas buyer. Invoices still come from the Indian entity at the Mumbai registered office. If procurement later needs a UK billing entity, say so in the first message. We will not invent a Companies House number or a London office to unblock a kickoff.",
       },
       {
-        question: "Can a UK team still start a SaaS MVP on Sunday 13 December?",
+        question: "Can a UK team still start a SaaS MVP on Monday 14 December?",
         answer:
-          "Yes. UK desks are closed today. Sunday is the last send day before Monday 09:00 London / 14:30 Mumbai. Send the five-line one-pager, the artefacts packet, and the six key-holder names on the contact page or WhatsApp +91 9619118917 today. The 45-minute overlap kickoff sits on 14–18 December. The first staging login sits on that week. The go-or-stop walkthrough sits on 21–24, against four proofs, then a written GO or STOP. A packet that arrives after 09:00 London Monday misses the first overlap slot. Delivery is remote from the Mumbai registered office. Tech Eeez does not operate a London studio.",
+          "Yes. Today is the first overlap morning of the last two working weeks before Christmas. Send the five-line one-pager, the artefacts packet, the six key-holder names, and the three names for the kickoff room on the contact page or WhatsApp +91 9619118917 this morning. Book 45 minutes on a remaining slot this week: Monday 14 to Friday 18 December, typically 09:00–12:00 London / 14:30–17:30 Mumbai. The four-proof walkthrough sits on 21–24, then a written GO or STOP. A packet that arrives after Friday 18 December 12:00 London misses this week's kickoff. Delivery is remote from the Mumbai registered office. Tech Eeez does not operate a London studio.",
       },
       {
         question: "Who has to hold the keys for a Monday SaaS kickoff?",
         answer:
-          "Name six people, or the same person six times, and whether they will answer on Monday 14 December: who can invite the studio to the GitHub or GitLab org; who can change DNS; who can hand over the AWS or Azure account; who can issue Stripe test keys if money is in v1; who can approve Google Workspace as auth; and who can say yes or no on a DPA before staging holds UK personal data. A contractor already on leave until January is a stop on that artefact. Delivery is remote from Mumbai. Tech Eeez does not operate a London studio.",
+          "Name six people, or the same person six times, and whether they will answer this week, 14–18 December: who can invite the studio to the GitHub or GitLab org; who can change DNS; who can hand over the AWS or Azure account; who can issue Stripe test keys if money is in v1; who can approve Google Workspace as auth; and who can say yes or no on a DPA before staging holds UK personal data. A contractor already on leave until January is a stop on that artefact. Delivery is remote from Mumbai. Tech Eeez does not operate a London studio.",
+      },
+      {
+        question: "Who must be on the 45-minute SaaS kickoff this week?",
+        answer:
+          "Three seats. The named UK signer from line five. One operator who actually does the first user's job today, not a product manager describing it. The studio engineer who will merge, which will be one of Aman Satija, Neeraj Shukla, Rahul Pandey, Saurabh Singh, or Karma. A committee of six stakeholders is not a kickoff. Remaining overlap mornings are 14–18 December, London 09:00–12:00 / Mumbai 14:30–17:30. Delivery is remote from Mumbai. Tech Eeez does not operate a London studio.",
       },
       {
         question: "What must the first staging login prove?",
@@ -78,7 +83,7 @@ export const blogPosts = [
     howto: {
       name: "How a UK team should brief a remote studio for a first SaaS MVP",
       description:
-        "Five lines, the artefacts packet, and six named key holders a UK founder, product owner, or operations lead should send on Sunday 13 December, before a 45-minute overlap kickoff on 14–18 December, four staging proofs, and a written go or stop.",
+        "Five lines, the artefacts packet, six named key holders, and three named seats a UK founder, product owner, or operations lead should send on Monday 14 December, before a 45-minute overlap kickoff on 14–18 December, four staging proofs, and a written go or stop.",
       steps: [
         {
           name: "Write one workflow",
@@ -102,11 +107,15 @@ export const blogPosts = [
         },
         {
           name: "Name who holds each key",
-          text: "Write six names, or the same name six times, and whether they will answer on Monday 14 December: repo invite, DNS, cloud account, Stripe test keys if money is in v1, Workspace admin if that is auth, and DPA yes or no. A contractor already on leave until January is a stop on that artefact, not a reason to invent a London desk.",
+          text: "Write six names, or the same name six times, and whether they will answer this week, 14–18 December: repo invite, DNS, cloud account, Stripe test keys if money is in v1, Workspace admin if that is auth, and DPA yes or no. A contractor already on leave until January is a stop on that artefact, not a reason to invent a London desk.",
+        },
+        {
+          name: "Put three people in the 45-minute room",
+          text: "The named UK signer, one operator who does the first user's job today, and the studio engineer who will merge. A committee of six stakeholders is not a kickoff. Remaining overlap mornings this week are Monday 14 to Friday 18 December, London 09:00–12:00 / Mumbai 14:30–17:30.",
         },
         {
           name: "Book a 45-minute overlap kickoff",
-          text: "London 09:00 is Mumbai 14:30 in December. Use 45 minutes to read the five lines, walk the ten examples, confirm region, name the two signers, and book the staging walkthrough. Do not book a three-hour discovery week. Async sits on email and WhatsApp +91 9619118917.",
+          text: "London 09:00 is Mumbai 14:30 in December. Use 0–5 minutes for clocks and names, 5–15 to read the five lines, 15–30 for three real examples, 30–40 for region and keys, 40–45 to book the 21–24 walkthrough. Do not book a three-hour discovery week. Async sits on email and WhatsApp +91 9619118917.",
         },
         {
           name: "Walk staging against four proofs",
@@ -122,7 +131,7 @@ export const blogPosts = [
       {
         heading: null,
         paragraphs: [
-          "Today is Sunday 13 December. UK desks are closed. Tomorrow, Monday 14 December, is the first of two remaining working weeks before Christmas: 14–18 and 21–24. Send the five-line one-pager, the artefacts packet, and the six key-holder names today so they sit in the inbox before Monday 09:00 London / 14:30 Mumbai. The first 45-minute overlap kickoff sits on 14–18. The four-proof walkthrough sits on 21–24, then a written GO or STOP. A Sunday send is the last send day, not a kickoff. A packet that arrives after 09:00 London Monday misses the first overlap slot of the week. The [4 December UK agents brief](/blog/ai-agents-uk-businesses-december-2026) is the mailbox calendar: unread mail, UK GDPR in the contract, overlap with Mumbai before Christmas. This page is a different product. It is how a UK founder, product owner, or operations lead should brief a remote studio for a first [SaaS MVP](/services/saas-development): one workflow, one user, one payment or auth path, a staging URL, a named person who signs the build off, the artefacts packet that makes a 45-minute kickoff possible, named people who hold the keys, four proofs the first login must pass, and a written go or stop. If those five lines are missing, you are asking for a platform, not an MVP.",
+          "Today is Monday 14 December. This working week is 14–18 December. After Friday, one more Monday-to-Friday stretch remains before Christmas: 21–24 December, then a thinner close around 25 December and 1 January. The first 45-minute overlap kickoff sits this week, with three named seats in the room. The four-proof walkthrough sits on 21–24, then a written GO or STOP. Send the five-line one-pager, the artefacts packet, the six key-holder names, and the three names for the room this morning if they are not already in the inbox, then book 45 minutes on a remaining slot: Monday 14 to Friday 18, typically 09:00–12:00 London / 14:30–17:30 Mumbai. A packet that arrives after Friday 18 December 12:00 London misses this week's kickoff; the 21–24 week then has to hold both the kickoff and the proofs. The [4 December UK agents brief](/blog/ai-agents-uk-businesses-december-2026) is the mailbox calendar: unread mail, UK GDPR in the contract, overlap with Mumbai before Christmas. This page is a different product. It is how a UK founder, product owner, or operations lead should brief a remote studio for a first [SaaS MVP](/services/saas-development): one workflow, one user, one payment or auth path, a staging URL, a named person who signs the build off, the artefacts packet that makes a 45-minute kickoff possible, named people who hold the keys, three people in the room, four proofs the first login must pass, and a written go or stop. If those five lines are missing, you are asking for a platform, not an MVP.",
           "Tech Eeez is an international AI and software agency. We build SaaS products, [web applications](/services/web-development), and [AI agents](/services/ai-agents) for companies in the UK, the UAE, and India. Delivery is remote from the Mumbai registered office. We do not operate a London, Manchester, or Birmingham studio, and we will not invent a Companies House entity because a UK buyer asked for a local plaque. The people who will actually ship the first login are on the [About page](/about): Aman Satija, Neeraj Shukla, Rahul Pandey, Saurabh Singh, and Karma.",
         ],
       },
@@ -176,17 +185,31 @@ export const blogPosts = [
         ],
       },
       {
-        heading: "Name who holds each key before Monday 09:00 London",
+        heading: "Name who holds each key before the kickoff this week",
         paragraphs: [
-          "The packet lists artefacts. Kickoff fails when the artefact exists and the person who can use it is already on leave. Write six names, or the same name six times, and whether they will answer on Monday 14 December. 1. Repo: who can invite the studio to the GitHub or GitLab org. 2. DNS: who can add a staging CNAME. 3. Cloud: who can create an IAM user or hand over an AWS or Azure account. 4. Stripe: who can issue test keys if money is in v1. 5. Workspace: who can approve Google as the auth path. 6. DPA: who can say yes or no before staging holds UK personal data. If a name is a contractor who returns in January, write that. We will stand up a private staging host and a repository you own. We will not wait on a silent thread for a key that sits with someone already on holiday.",
-          "Copy the six lines. Fill the names. Send them with the five-line one-pager on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917) today, Sunday 13 December, so they sit in the inbox before Monday 09:00 London / 14:30 Mumbai. A packet that arrives after that hour misses the first overlap slot of 14–18. Kickoff then sits on 15–18 and the 21–24 walkthrough week compresses. A name with no cover is a stop on that artefact, not a reason to invent a London desk so someone can collect a USB stick.",
+          "The packet lists artefacts. Kickoff fails when the artefact exists and the person who can use it is already on leave. Write six names, or the same name six times, and whether they will answer this week, 14–18 December. 1. Repo: who can invite the studio to the GitHub or GitLab org. 2. DNS: who can add a staging CNAME. 3. Cloud: who can create an IAM user or hand over an AWS or Azure account. 4. Stripe: who can issue test keys if money is in v1. 5. Workspace: who can approve Google as the auth path. 6. DPA: who can say yes or no before staging holds UK personal data. If a name is a contractor who returns in January, write that. We will stand up a private staging host and a repository you own. We will not wait on a silent thread for a key that sits with someone already on holiday.",
+          "Copy the six lines. Fill the names. Send them with the five-line one-pager on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917) this morning, Monday 14 December, so they sit in the inbox before the first overlap slot at 09:00 London / 14:30 Mumbai. A packet that arrives after Friday 18 December 12:00 London misses this week's kickoff. The 21–24 walkthrough week then has to hold both the kickoff and the proofs. A name with no cover is a stop on that artefact, not a reason to invent a London desk so someone can collect a USB stick.",
         ],
       },
       {
         heading: "The overlap kickoff is 45 minutes, not a discovery week",
         paragraphs: [
-          "Book one 45-minute call on the UK morning overlap. London 09:00 is Mumbai 14:30. The agenda is fixed: read the five lines aloud, walk three of the ten real examples, confirm the staging region, name the two signers, and put the staging walkthrough on the calendar. If a line is still a slogan, we stop and send the one-pager back. That is cheaper than a three-hour workshop with six stakeholders and no packet.",
-          "Do not brief us as if we staff a 24-hour Shoreditch stand-up. Remaining live windows this month start Monday 14 December: 14–18 and 21–24, subject to cover. Send the one-pager, the packet, and the six key-holder names today, Sunday 13 December, so they sit in the inbox before Monday 09:00 London. Async sits on email and [WhatsApp +91 9619118917](https://wa.me/919619118917). A second 45-minute slot is for the staging walkthrough with the named UK signer, against four proofs and a written GO or STOP, not for reopening the backlog.",
+          "Book one 45-minute call on the UK morning overlap this week. London 09:00 is Mumbai 14:30. Remaining mornings are Monday 14, Tuesday 15, Wednesday 16, Thursday 17, and Friday 18 December, typically 09:00–12:00 London / 14:30–17:30 Mumbai. The agenda is fixed: clocks and names, the five lines aloud, three of the ten real examples, region and keys, then the 21–24 walkthrough on the calendar. If a line is still a slogan, we stop and send the one-pager back. That is cheaper than a three-hour workshop with six stakeholders and no packet.",
+          "Do not brief us as if we staff a 24-hour Shoreditch stand-up. Remaining live windows this month are 14–18 and 21–24, subject to cover. Send the one-pager, the packet, the six key-holder names, and the three names for the room this morning, Monday 14 December. Async sits on email and [WhatsApp +91 9619118917](https://wa.me/919619118917). A second 45-minute slot is for the staging walkthrough with the named UK signer, against four proofs and a written GO or STOP, not for reopening the backlog.",
+        ],
+      },
+      {
+        heading: "Who must be in the 45-minute room this week",
+        paragraphs: [
+          "Three seats. 1. The named UK signer from line five — the person who can accept or reject staging. 2. One operator who actually does the first user's job today, not a product manager describing it. 3. The studio engineer who will merge, which will be one of Aman Satija, Neeraj Shukla, Rahul Pandey, Saurabh Singh, or Karma on the [About page](/about). A founder plus a sales director plus a contractor who “might join from the train” is a committee, not a kickoff. The operator brings three of the ten real examples and walks them live. The signer accepts the five lines or sends them back. The engineer confirms region, repo, and the 21–24 walkthrough slot.",
+          "If the signer is already on leave until January, stop. If the operator who does the job is the only person who understands the spreadsheet and they finish on Friday 18 December, book them this week, not in the 21–24 walkthrough week. We will not invent a London meeting room so six stakeholders can sit around a whiteboard. Async before the call sits on email and [WhatsApp +91 9619118917](https://wa.me/919619118917).",
+        ],
+      },
+      {
+        heading: "Paste this 45-minute kickoff agenda for 14–18 December",
+        paragraphs: [
+          "Copy the agenda. Put it in the calendar invite. London 09:00 is Mumbai 14:30. Remaining overlap mornings this week are Monday 14, Tuesday 15, Wednesday 16, Thursday 17, and Friday 18 December, typically 09:00–12:00 London / 14:30–17:30 Mumbai. 0–5 minutes: clocks, names, confirm the two signers are on the call. 5–15: read the five lines aloud; stop and send the one-pager back if a line is still a slogan. 15–30: the operator walks three of the ten real examples. 30–40: confirm staging region, the repository you own, and that the six key holders will still answer this week. 40–45: book the 21–24 walkthrough and paste the four-line GO or STOP template into the thread.",
+          "A 45-minute slot that starts after 12:00 London leaves Mumbai past ordinary afternoon cover. Do not book a three-hour discovery week. If the packet arrives after Friday 18 December 12:00 London, this week's kickoff is gone; 21–24 then has to hold both the kickoff and the proofs, and a written GO before Christmas is unlikely. Send the packet and the three names for the room on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917) this morning.",
         ],
       },
       {
@@ -211,9 +234,9 @@ export const blogPosts = [
         ],
       },
       {
-        heading: "What still fits from Sunday 13 December",
+        heading: "What still fits from Monday 14 December",
         paragraphs: [
-          "A path still fits across 14–18 and 21–24 December, subject to overlap and cover. Send the five-line one-pager, the artefacts packet, the six key-holder names, and the ten real examples of the first user’s job today, Sunday 13 December, before Monday 09:00 London. Week of 14–18 is the 45-minute overlap kickoff and the first login on a private staging host. Week of 21–24 is the four-proof walkthrough, then a written GO or STOP. If the packet is still a slogan on Monday morning, or a key sits with someone already on leave, kickoff slips to 15–18 and the walkthrough week compresses. Stopping is cheaper than carrying a half-built platform through January.",
+          "A path still fits across 14–18 and 21–24 December, subject to overlap and cover. Send the five-line one-pager, the artefacts packet, the six key-holder names, the three names for the room, and the ten real examples of the first user’s job this morning, Monday 14 December. Week of 14–18 is the 45-minute overlap kickoff — three seats, a paste-ready agenda — and the first login on a private staging host. Week of 21–24 is the four-proof walkthrough, then a written GO or STOP. If the packet is still a slogan on Tuesday, or a key sits with someone already on leave, kickoff slips to 15–18 and the walkthrough week compresses. A packet after Friday 18 December 12:00 London misses this week's kickoff. Stopping is cheaper than carrying a half-built platform through January.",
           "Do not open a four-product platform, a new UK Ltd, SSO plus marketplace billing, or an unsupervised production cutover in December. If a labelled queue and a canned reply would empty the inbox, that is an [AI agent](/services/ai-agents) brief, not this one. Named clients and shipped work sit on the [Work page](/work). We will not pad this calendar with invented ARR, user counts, or rankings.",
         ],
       },
@@ -234,7 +257,7 @@ export const blogPosts = [
       {
         heading: "What to do next",
         paragraphs: [
-          "If the first SaaS login is the job, start on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917) today, Sunday 13 December. Read the [SaaS development service page](/services/saas-development) for scope. Bring the five-line one-pager, the artefacts packet, the six key-holder names, the name of the person who will sign off staging, and expect the walkthrough to be four proofs plus a written GO or STOP, not a demo reel.",
+          "If the first SaaS login is the job, start on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917) this morning, Monday 14 December. Read the [SaaS development service page](/services/saas-development) for scope. Bring the five-line one-pager, the artefacts packet, the six key-holder names, the three names for the 45-minute room, the name of the person who will sign off staging, and expect the walkthrough to be four proofs plus a written GO or STOP, not a demo reel.",
           "For a marketing site rather than a product, use [web development](/services/web-development). For the mailbox as the UK front desk this month, use the [December 2026 UK agents brief](/blog/ai-agents-uk-businesses-december-2026). For missed calls, use the [December UK voice brief](/blog/ai-voice-agents-uk-businesses-december-2026). UAE and India operators should use their own December briefs, not this page with the city swapped.",
         ],
       },

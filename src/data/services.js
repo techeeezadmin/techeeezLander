@@ -320,6 +320,11 @@ export const services = [
         answer:
           "Name who can invite the studio to the GitHub or GitLab org, who can change DNS, who can hand over the AWS or Azure account, who can issue Stripe test keys if money is in v1, who can approve Google Workspace as auth, and who can say yes or no on a DPA. They must be reachable on the kickoff morning. A contractor already on leave until January is a stop on that artefact. The UK briefing page is /blog/saas-mvp-for-uk-businesses. Delivery is remote from Mumbai. We do not operate a London studio.",
       },
+      {
+        question: "Who must be on the 45-minute UK SaaS kickoff this week?",
+        answer:
+          "Three seats: the named UK signer, one operator who does the first user's job today, and the studio engineer who will merge. Remaining overlap mornings are 14–18 December, London 09:00–12:00 / Mumbai 14:30–17:30. A committee of six stakeholders is not a kickoff. The paste-ready agenda is on /blog/saas-mvp-for-uk-businesses. Delivery is remote from Mumbai. We do not operate a London studio.",
+      },
     ],
   },
   {
