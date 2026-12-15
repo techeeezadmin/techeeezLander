@@ -301,6 +301,21 @@ export const services = [
           "You do. We build in a repository you control, with the stack agreed in the proposal. We do not lock the product to a proprietary Tech Eeez platform.",
       },
       {
+        question: "How should a business brief a remote studio for a first SaaS product?",
+        answer:
+          "Write five lines: the one job in v1 and the later list you will not build, one first user, how money moves in the product and how you expect the studio invoice, where staging lives and who owns the repo, and who signs off. Attach the artefacts packet. Book a 45-minute overlap kickoff, not a discovery week. Delivery is remote from the Mumbai registered office. The paste-ready one-pager is on /blog/saas-development-brief-for-business. UK teams on a December calendar should use /blog/saas-mvp-for-uk-businesses. We do not operate a UK or Dubai office.",
+      },
+      {
+        question: "What belongs in a SaaS development brief besides a feature list?",
+        answer:
+          "A feature list is a backlog. A brief is scope, first user, billing, staging, and a named signer, plus the repo, domain, cloud account, Stripe test keys if money is in v1, and ten real examples of the first user's job. The briefing page is /blog/saas-development-brief-for-business. Delivery is remote from Mumbai. We do not operate a UK or Dubai office.",
+      },
+      {
+        question: "Who signs off the first SaaS staging build?",
+        answer:
+          "Name two people: the person on your side who can accept or reject staging, and the studio engineer who merges. A steering committee with no named signer is not sign-off. The briefing page is /blog/saas-development-brief-for-business. UK teams on this month's calendar should use /blog/saas-mvp-for-uk-businesses. Delivery is remote from Mumbai.",
+      },
+      {
         question: "How should a UK team brief a remote studio for a first SaaS MVP?",
         answer:
           "Write five lines: one workflow, one first user, one auth path and one payment path, where staging and UK personal data may live, and who signs off. Attach the artefacts packet (repo, domain, cloud account, Stripe test keys if needed, ten real examples). Book a 45-minute UK-morning overlap, not a discovery week. Delivery is remote from the Mumbai registered office. We do not operate a London studio. The paste-ready one-pager is on /blog/saas-mvp-for-uk-businesses. We do not publish /uk/ or /london/ clones of the homepage.",
@@ -371,7 +386,7 @@ export const services = [
       {
         question: "Is a SaaS MVP the same as a website?",
         answer:
-          "No. A marketing site is pages and conversion. A SaaS MVP is accounts, one workflow, and a login a named user returns to. UK teams briefing a first product should use /blog/saas-mvp-for-uk-businesses, not a brochure RFP.",
+          "No. A marketing site is pages and conversion. A SaaS product is accounts, one workflow, and a login a named user returns to. The international product brief is /blog/saas-development-brief-for-business. UK teams on a December calendar should use /blog/saas-mvp-for-uk-businesses, not a brochure RFP.",
       },
     ],
   },
@@ -497,6 +512,11 @@ export const services = [
         question: "Which cloud platforms do you support?",
         answer:
           "Current service coverage is focused on AWS and Azure, as listed in the company information.",
+      },
+      {
+        question: "Where should staging for a first SaaS product live?",
+        answer:
+          "Name a private staging host on AWS or Azure in a region you can defend for the first users. India-first data can sit in an India region. UAE-first data may need a named Middle East or other region. The repository is one you own. The briefing page is /blog/saas-development-brief-for-business. We do not invent a London or Dubai data centre.",
       },
       {
         question: "Where should a UK SaaS MVP hold staging data?",
