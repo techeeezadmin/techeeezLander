@@ -3,6 +3,212 @@ const cover = (id) =>
 
 export const blogPosts = [
   {
+    slug: "multi-tenant-saas-mvp-brief",
+    title:
+      "How a Business Should Brief a Remote Studio for a Multi-Tenant SaaS MVP",
+    excerpt:
+      "The first-product SaaS brief is a different page. This is the tenancy brief: one tenancy model, one first tenant, isolation Tenant A cannot see Tenant B, billing per tenant, and a staging host with two seed organisations. International agency. No UK or Dubai office.",
+    category: "SaaS",
+    topic: "saas",
+    layout: "vs-choice",
+    kicker: "Brief",
+    overlay: "Multi-tenant",
+    publishedAt: "2026-12-16",
+    author: "Tech Eeez",
+    seoTitle: "Multi-Tenant SaaS MVP Brief | Tech Eeez",
+    seoDescription:
+      "How a business briefs a remote studio for a multi-tenant SaaS MVP: tenancy model, one first tenant, isolation, billing per tenant, and staging with two seed organisations. International agency, Mumbai registered office. Paste-ready one-pager. No UK or Dubai office.",
+    relatedService: "saas-development",
+    image: cover("photo-1558494949-ef010cbdcc31"),
+    imageAlt:
+      "Network cables used to illustrate tenant isolation in a multi-tenant SaaS MVP, not a Tech Eeez data centre",
+    faq: [
+      {
+        question:
+          "How should a business brief a remote studio for a multi-tenant SaaS MVP?",
+        answer:
+          "Write five lines: the tenancy model for v1 (shared schema, schema-per-tenant, or database-per-tenant), one first tenant organisation and what done looks like for that org, what Tenant A must never see of Tenant B, how money is charged per tenant plus how you expect the studio invoice, and a staging host that holds two seed organisations so isolation can be proven. Attach the artefacts. Send that on the contact page or WhatsApp +91 9619118917 before you book a 45-minute kickoff. Delivery is remote from the Mumbai registered office. Tech Eeez does not operate a UK or Dubai office.",
+      },
+      {
+        question: "What is a tenancy model in a first SaaS MVP?",
+        answer:
+          "It is how organisations share or separate the product. Shared schema: one database, a tenant_id on every row. Schema-per-tenant: one database, a schema per organisation. Database-per-tenant: a separate database per organisation. Pick one for v1. Mixing all three, plus a marketplace split, is three products hiding inside a workflow product. The paste-ready one-pager is on this page.",
+      },
+      {
+        question: "Why name one first tenant instead of one first user?",
+        answer:
+          "A multi-tenant product logs organisations in, then people inside those organisations. The first-product SaaS brief names one first user. This page names the first organisation that will actually log in: a real company, a real workspace, ten real examples of that org's job today. If the first tenant is every customer you hope to sign, you have not chosen a first tenant.",
+      },
+      {
+        question: "What does tenant isolation have to prove on staging?",
+        answer:
+          "Two seed organisations on the same staging host. A person in Tenant A finishes the one workflow and cannot open Tenant B's records, files, invoices, or audit trail. A person in Tenant B cannot open Tenant A's. If a shared admin login can see both, say so in the brief as a named operator role, not as an accident. Isolation is a product rule. It is not a later security ticket.",
+      },
+      {
+        question: "How does billing work in a multi-tenant MVP?",
+        answer:
+          "In-product billing is per tenant: a Stripe customer per organisation, an invoice outside the product per organisation, or no money in v1 because the first tenant is an internal workspace. Mixing user-level charges, a marketplace split, and usage metering on day one is a finance product. The studio invoice is separate: it comes from the Indian entity at the Mumbai registered office, with GST. We will not invent a UK Ltd invoice or a Dubai free-zone invoice.",
+      },
+      {
+        question: "Where should staging for a multi-tenant SaaS MVP live?",
+        answer:
+          "Name a private staging host on AWS or Azure in a region you can defend for the first tenant. Seed two organisations on that host so isolation can be walked. India-first data can sit in an India region. UAE-first data may need a named Middle East or other region you can defend. UK personal data has a separate calendar brief. The repository is one you own. We will not invent a London or Dubai data centre.",
+      },
+      {
+        question: "Is a multi-tenant brief the same as a first SaaS product brief?",
+        answer:
+          "No. The first-product brief is scope, first user, billing, staging, and who signs off. This page is the tenancy layer on top of that: one tenancy model, one first organisation, isolation, billing per tenant, and two seed tenants on staging. UK teams on a December calendar should use the UK SaaS MVP brief. Do not paste this page with the city swapped.",
+      },
+      {
+        question: "Does Tech Eeez have a UK or Dubai office for multi-tenant SaaS work?",
+        answer:
+          "No. Tech Eeez is an international AI and software agency. The registered office is in Malad West, Mumbai. We will not invent a Companies House entity, a DIFC desk, or a local phone number we do not have. UK mornings overlap with Mumbai afternoons. UAE mornings overlap with Mumbai late morning. Indian workshops sit on the same IST day.",
+      },
+    ],
+    howto: {
+      name: "How a business should brief a remote studio for a multi-tenant SaaS MVP",
+      description:
+        "Five lines a founder, product owner, or operations lead should send before a 45-minute kickoff: tenancy model, one first tenant, isolation, billing per tenant, and a staging host with two seed organisations.",
+      steps: [
+        {
+          name: "Pick one tenancy model for v1",
+          text: "Write shared schema, schema-per-tenant, or database-per-tenant. State why that model matches the first tenant. Put every other model on a later list. The studio will read that list. It will not build it in v1.",
+        },
+        {
+          name: "Name one first tenant organisation",
+          text: "Write the company or workspace that will actually log in, the job that organisation finishes, and what done looks like for that org on screen. Bring ten real examples of that job as it happens today.",
+        },
+        {
+          name: "Write the isolation rule",
+          text: "State what Tenant A must never see of Tenant B: records, files, invoices, search, audit trail. If a studio or operator admin can see both, name that role. Isolation is a product rule, not a later ticket.",
+        },
+        {
+          name: "Pick billing per tenant and billing from the studio",
+          text: "In-product money is a Stripe customer per organisation, an invoice outside the product per organisation, or no money in v1. The studio invoice still comes from the Indian entity in Mumbai with GST. We will not invent a UK or Dubai invoice.",
+        },
+        {
+          name: "Name staging with two seed tenants",
+          text: "Give the staging URL you will actually open, the region that matches the first tenant, the GitHub or GitLab org you own, and two seed organisation names so isolation can be walked.",
+        },
+        {
+          name: "Name who signs off isolation",
+          text: "Write the person on your side who accepts or rejects the staging walkthrough, including the isolation proof. Expect the studio signer to be one of the engineers on the About page.",
+        },
+        {
+          name: "Send the one-pager and book a 45-minute kickoff",
+          text: "Paste the five lines on the contact page or WhatsApp +91 9619118917. Book 45 minutes on the overlap that matches your market. Do not book a three-hour discovery week.",
+        },
+      ],
+    },
+    sections: [
+      {
+        heading: null,
+        paragraphs: [
+          "Today is Wednesday 16 December. The [first-product SaaS brief](/blog/saas-development-brief-for-business) is how any business briefs a remote studio for a first login: scope, first user, billing, staging, who signs off. The [UK SaaS MVP brief](/blog/saas-mvp-for-uk-businesses) is the December calendar for a UK team: remaining overlap, artefacts, four proofs, a written go or stop. This page is a different product. It is how a founder, product owner, or operations lead should brief a remote studio for a [multi-tenant SaaS MVP](/services/saas-development): one tenancy model, one first tenant organisation, an isolation rule Tenant A cannot see Tenant B, billing per tenant, and a staging host that already holds two seed organisations. If those five lines are missing, you are asking for a platform, not a first release.",
+          "Tech Eeez is an international AI and software agency. We build SaaS products, [web applications](/services/web-development), and [AI agents](/services/ai-agents) for companies in the UK, the UAE, and India. Delivery is remote from the Mumbai registered office. We do not operate a London studio or a Dubai free-zone desk, and we will not invent a Companies House entity or a DIFC licence because a buyer asked for a local plaque. The people who will actually ship the first tenant login are on the [About page](/about): Aman Satija, Neeraj Shukla, Rahul Pandey, Saurabh Singh, and Karma.",
+        ],
+      },
+      {
+        heading: "This is a tenancy brief, not a city landing page",
+        paragraphs: [
+          "Doorway pages that only change the city name are a penalty path. We will not publish a `/uk/`, `/dubai/`, or `/mumbai/` clone of the homepage, and we will not republish the [SaaS service page](/services/saas-development) with a skyline photograph. This article does not repeat the [first-product SaaS brief](/blog/saas-development-brief-for-business) with the word tenant swapped in, and it does not copy the [UK December SaaS MVP calendar](/blog/saas-mvp-for-uk-businesses). That calendar is for UK operators on this month's overlap. This page is the tenancy brief any business should send before a studio writes a proposal.",
+          "If you need a marketing site, a brochure, or a conversion page, use [web development](/services/web-development). If the unread pile is mail or WhatsApp, use the matching agents or automation brief, not a login screen. If the product is a first SaaS login and you have not yet chosen tenancy, start on the [first-product brief](/blog/saas-development-brief-for-business). Use this page if v1 is already a product more than one organisation will log into, and you need a remote studio to understand isolation without a week of workshops.",
+        ],
+      },
+      {
+        heading: "Pick one tenancy model in a sentence",
+        paragraphs: [
+          "A brief that starts with “shared database plus a schema per enterprise plus a dedicated cluster for the whale account plus AI that reads every tenant” is three products and a research programme. Tenancy for a first multi-tenant MVP is one model. Write it in one sentence. Shared schema: one database, a tenant_id on every row, the default when the first organisations are similar and you can defend row-level isolation. Schema-per-tenant: one database, a schema per organisation, useful when a tenant will later export or restore its own data. Database-per-tenant: a separate database per organisation, the heavier option when a first tenant already requires a hard wall. Pick one. Put the others on a later list. We will read that list. We will not build it in v1.",
+          "Do not hide the model inside a feature list. “CRM plus customer portal plus billing plus mobile plus per-tenant AI” still has no tenancy sentence. Name the model, then name the one job the first tenant finishes. Example: an operations lead at Tenant A logs in on Monday, sees only that organisation’s jobs, marks one complete, and the client PDF updates. That is a multi-tenant product. “Also a marketplace, a dedicated cluster for a second brand, and an agent that writes every tenant’s proposal” is a later list, not a first release. The [SaaS service page](/services/saas-development) is the product shape: accounts, roles, a workflow people will use. This page is the brief you send so that shape stays one tenancy model.",
+        ],
+      },
+      {
+        heading: "Name one first tenant, not a hoped-for marketplace",
+        paragraphs: [
+          "Who logs in first as an organisation? A named company, a named workspace, a named internal brand — not “all our customers” and not a persona workshop. Write the organisation, the job that organisation finishes, and what “done” looks like for that org on screen. People inside the tenant come after that: one first operator at that organisation who can complete the job without a call to you. If the first tenant is “every clinic, plus the insurer, plus the accountant,” you have not chosen a first tenant.",
+          "Bring ten real examples of that organisation’s job as it happens today: the spreadsheet tab, the forwarded thread, the PDF you currently email. Ugly is useful. A deck of screens from a competitor is not a brief. We test the first tenant login against those examples, not against a TAM slide. If you cannot name the first tenant in one sentence, stop and write that sentence before you ask for a proposal.",
+        ],
+      },
+      {
+        heading: "Isolation is a product rule, not a later ticket",
+        paragraphs: [
+          "Tenant A must not see Tenant B. Write the rule in one line: records, files, search, invoices, notifications, and the audit trail. Then write the exception, if there is one. A studio or operator admin who can see both organisations is a named role. An accidental join that leaks another tenant’s row is a fail. Search that returns another organisation’s document is a fail. A shared S3 prefix with guessable keys is a fail. Isolation belongs in the brief before anyone picks a framework.",
+          "Do not leave isolation to “we will add row-level security after the demo.” Signing a build and bolting tenancy on after the first login is how a demo stalls in a security review. If the first tenant holds personal data, say which region that data may live in before we pick a host, a database, or a model vendor. India-first data can sit in an India region. UAE-first data may need a named Middle East or other region you can defend. UK personal data, UK GDPR, and a December overlap calendar belong on the [UK SaaS MVP brief](/blog/saas-mvp-for-uk-businesses), not copied here with the city swapped.",
+        ],
+      },
+      {
+        heading: "Billing is per tenant, plus the studio invoice",
+        paragraphs: [
+          "In-product billing for a multi-tenant MVP is how an organisation pays, if it pays at all in v1. Pick one: a Stripe customer per tenant in the currency that organisation actually pays, an invoice outside the product per tenant, or no money in v1 because the first tenant is an internal workspace. Mixing user-level charges, a marketplace split, usage metering, and a second currency on day one is a finance product hiding inside a workflow product. Auth is how a person inside that tenant gets in. Pick one for v1: magic link, Google Workspace, or email and password, scoped to that organisation. Adding SSO, a customer login, and a contractor login across tenants in the same sprint is how an MVP becomes an identity project.",
+          "Studio billing is separate. The invoice comes from the Indian entity at the Mumbai registered office: Shop No 4017, 2nd Floor, Eaze Zone Mall, Sunder Nagar, Malad West, Mumbai 400064, with GST. We will not issue a UK Ltd invoice, a Dubai free-zone invoice, or a VAT number we do not hold. If procurement needs a UK or UAE billing entity, say so in the first message. That is a commercial constraint. It is not a reason for us to invent an office. UK teams still on this month's calendar should read the [UK SaaS MVP brief](/blog/saas-mvp-for-uk-businesses) for VAT and overlap detail. Teams who have not yet chosen tenancy should start on the [first-product SaaS brief](/blog/saas-development-brief-for-business).",
+        ],
+      },
+      {
+        heading: "Staging must hold two tenants, not one happy-path login",
+        paragraphs: [
+          "Name the staging URL pattern you will actually open. A private staging host on [AWS or Azure](/services/cloud-solutions), in a region you can defend for the first tenant, is the default. Seed two organisations on that host before the walkthrough. Tenant A is the first tenant you named. Tenant B is a second seed, ugly on purpose, so someone can try to open the other organisation’s records. One happy-path login with a single demo company does not prove isolation. The repository is one you own. We will not keep the product in a Tech Eeez-only repo, and we will not invent a London or Dubai data centre so DNS can be changed in person.",
+          "Name who owns the keys. A GitHub or GitLab organisation you control. The domain and the person who can change DNS. The cloud account that will hold staging. Stripe test keys if money is in v1, issued so each seed tenant can be a separate customer. We can stand up a private staging host and a repository you own if those do not exist yet. We will not ask you to buy a London desk or a Dubai coworking pass so a USB stick can change hands.",
+        ],
+      },
+      {
+        heading: "Who signs off is two names, and isolation is on the sheet",
+        paragraphs: [
+          "Name two people. On your side: the person who can say “this is the tenancy model and the isolation rule” and accept or reject a staging build. On ours: the engineer who merges, which will be one of the people on the [About page](/about). A committee of six stakeholders with no named signer is how a two-week product becomes a quarterly status call.",
+          "Sign-off is written. After the first staging walkthrough, the named signer sends pass or fail on the tenancy model, the first tenant’s one workflow, isolation between the two seed organisations, the billing path per tenant, and the region and repo. Then go or stop. A thumbs-up in Slack is not sign-off. We are not your counsel and we will not quote an ICO registration, a DIFC licence, or a Cyber Essentials badge we do not hold. We will name the region, the least-privilege accounts, and how long staging tenant data lives.",
+        ],
+      },
+      {
+        heading: "Paste this one-pager before you book a call",
+        paragraphs: [
+          "Copy the five lines. Fill the blanks. Send them on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917) with the artefacts packet below. If a line is still a slogan, we will send it back. A one-pager that a remote studio can build from is the brief. A deck of competitor screens is not.",
+          "1. Tenancy model: shared schema / schema-per-tenant / database-per-tenant — [one sentence on why this matches the first tenant, and the later list we will not build in v1]. 2. First tenant: [organisation name, the job that org finishes in one sitting, and what “done” looks like on screen]. 3. Isolation: Tenant A must never see [records / files / invoices / search / audit] of Tenant B; named admin exception: [none / role]. 4. Billing: in-product — Stripe customer per tenant in [currency] / invoice outside per tenant / no money in v1. Studio invoice — GST from the Mumbai entity; write if procurement needs a different billing entity. Auth: magic link / Google Workspace / email and password, scoped to the tenant. 5. Staging: [URL you will open, region that matches the first tenant, repo org you own, seed Tenant A and seed Tenant B]. Sign-off: [name who accepts or rejects staging, including the isolation proof]. The studio signer is one of the people on the [About page](/about).",
+        ],
+      },
+      {
+        heading: "Attach the artefacts packet, not a competitor deck",
+        paragraphs: [
+          "The five lines are the brief. The packet is what a remote studio needs before it can put two tenants on staging. Send: a GitHub or GitLab organisation you control, or say that we should create one you will own; the domain that will sit on the product and the person who can change DNS; the [AWS or Azure](/services/cloud-solutions) account that will hold staging, or say the studio hosts a private staging box until you take the keys; Stripe test keys if money is in v1, enough to create two test customers; a Google Workspace admin contact if that is the auth path; ten real examples of the first tenant’s job; two seed organisation names; and a yes or no on whether a data processing schedule is required before staging holds personal data.",
+          "Do not send a twenty-slide competitor teardown, a Notion graveyard of “nice to have,” or a Figma file of screens nobody at the first tenant has used. Those delay the packet. If you do not yet have a cloud account or a repo org, write that as a line. We will not ask you to buy a London desk or a Dubai coworking pass so DNS can be changed in person.",
+        ],
+      },
+      {
+        heading: "The kickoff is 45 minutes on your overlap, not a discovery week",
+        paragraphs: [
+          "Book one 45-minute call on the overlap that matches your market. London 09:00 is Mumbai 14:30. Dubai 09:00 is Mumbai 10:30. An Indian workshop sits on the same IST day as the Mumbai office. The agenda is fixed: clocks and names, the five lines aloud, three of the ten real examples from the first tenant, the isolation rule and the two seed names, region and keys, then a second slot for the staging walkthrough. If a line is still a slogan, we stop and send the one-pager back. That is cheaper than a three-hour workshop with six stakeholders and no packet.",
+          "UK teams who still want this month's remaining overlap and a written go or stop before the break should use the [UK SaaS MVP brief](/blog/saas-mvp-for-uk-businesses), which holds the 16–18 and 21–24 December calendar, then come back here for the tenancy lines. Do not brief us as if we staff a 24-hour Shoreditch or DIFC stand-up. Async sits on email and [WhatsApp +91 9619118917](https://wa.me/919619118917).",
+        ],
+      },
+      {
+        heading: "What the first staging login must prove",
+        paragraphs: [
+          "The second 45-minute slot is a walkthrough, not a pitch. The named signer accepts or rejects against five proofs, in writing, on the call. 1. The named first tenant finishes the one workflow without a studio call. 2. A person in Tenant A cannot open Tenant B’s records, files, invoices, search, or audit trail. 3. Auth is only the path you picked, scoped to that organisation. 4. Payment is the path you picked, per tenant, in test if money is in v1. 5. Staging sits in the region you named, holds both seed organisations, and the repository is one you own. If a proof fails, stop. Extra screens, a mobile app, or an [AI agent](/services/ai-agents) on the mailbox are backlog, not a sixth proof.",
+          "Do not add a marketplace, a second tenancy model, or a dedicated cluster on the call. Those reopen the five lines. The signer is the person named in line five, not a committee that was not on the kickoff. We will not treat a silent Slack thread as sign-off.",
+        ],
+      },
+      {
+        heading: "A multi-tenant MVP, a first SaaS login, and a website are three briefs",
+        paragraphs: [
+          "A marketing site is [web development](/services/web-development): pages, performance, conversion. A first SaaS login with one organisation in mind is the [first-product SaaS brief](/blog/saas-development-brief-for-business). A multi-tenant MVP is more than one organisation on the same product, with an isolation rule and billing per tenant. An [AI agent](/services/ai-agents) sits on a mailbox, a helpdesk, or a number you already control, with a human send. Those can share a company later. They should not share a first sprint.",
+          "If the real pain is unread mail, start with the matching agents brief and keep the SaaS idea on paper. If the real pain is “our operators live in a spreadsheet and the customer never sees status,” and only one organisation will log in, start on the first-product brief. If a second organisation will log in on the same product, start here. Mixing “empty the inbox” with “ship the platform” in one RFP is how you buy a demo that logs in and still leaks the other tenant. Named clients and shipped work sit on the [Work page](/work). We will not pad this brief with invented ARR, user counts, or rankings.",
+        ],
+      },
+      {
+        heading: "What we will not put on a multi-tenant briefing page",
+        paragraphs: [
+          "We will not publish a `/uk/`, `/dubai/`, or `/mumbai/` clone of the homepage. We will not list a Companies House entity, a DIFC desk, a London phone number, or a Dubai phone number we do not have. The registered office stays Mumbai. Contact is +91 9619118917, WhatsApp on the same number, and support@techeeez.com.",
+          "We will not claim a Google ranking, an AI citation, a testimonial we were not given, a headcount cut, or an ARR figure we have not measured on your product. We will not invent a UK Ltd, a VAT number we do not hold, or a Cyber Essentials badge. Quality is whether the named first tenant can finish the one workflow on staging, whether Tenant A cannot see Tenant B, whether billing or auth did one job per tenant, and whether a human had to sign off before production.",
+        ],
+      },
+      {
+        heading: "What to do next",
+        paragraphs: [
+          "If the first multi-tenant login is the job, start on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917). Read the [SaaS development service page](/services/saas-development) for product shape. Bring the five-line one-pager, the artefacts packet with two seed tenant names, and the name of the person who will sign off staging, including the isolation proof.",
+          "If you have not yet chosen tenancy, use the [first-product SaaS brief](/blog/saas-development-brief-for-business). UK teams still on this month's overlap should use the [UK SaaS MVP brief](/blog/saas-mvp-for-uk-businesses) for the calendar, then this page for the tenancy lines. For a marketing site rather than a product, use [web development](/services/web-development). For the mailbox as the front desk, use the matching December agents brief for your market, not this page with the city swapped.",
+        ],
+      },
+    ],
+  },
+  {
     slug: "saas-development-brief-for-business",
     title:
       "How a Business Should Brief a Remote Studio for a First SaaS Product",
@@ -104,7 +310,7 @@ export const blogPosts = [
       {
         heading: null,
         paragraphs: [
-          "Today is Tuesday 15 December. The [UK SaaS MVP brief](/blog/saas-mvp-for-uk-businesses) is the December calendar for a UK team: remaining overlap this week, artefacts, four proofs, a written go or stop. This page is a different product. It is how a founder, product owner, or operations lead in the UK, the UAE, India, or elsewhere should brief a remote studio for a first [SaaS product](/services/saas-development): scope, first user, billing, staging, and who signs off. If those five lines are missing, you are asking for a platform, not a first release.",
+          "Today is Tuesday 15 December. The [UK SaaS MVP brief](/blog/saas-mvp-for-uk-businesses) is the December calendar for a UK team: remaining overlap this week, artefacts, four proofs, a written go or stop. The [multi-tenant SaaS MVP brief](/blog/multi-tenant-saas-mvp-brief) is the tenancy layer: one model, one first organisation, isolation, billing per tenant, two seed tenants on staging. This page is a different product. It is how a founder, product owner, or operations lead in the UK, the UAE, India, or elsewhere should brief a remote studio for a first [SaaS product](/services/saas-development): scope, first user, billing, staging, and who signs off. If those five lines are missing, you are asking for a platform, not a first release.",
           "Tech Eeez is an international AI and software agency. We build SaaS products, [web applications](/services/web-development), and [AI agents](/services/ai-agents) for companies in the UK, the UAE, and India. Delivery is remote from the Mumbai registered office. We do not operate a London studio or a Dubai free-zone desk, and we will not invent a Companies House entity or a DIFC licence because a buyer asked for a local plaque. The people who will actually ship the first login are on the [About page](/about): Aman Satija, Neeraj Shukla, Rahul Pandey, Saurabh Singh, and Karma.",
         ],
       },
@@ -189,7 +395,7 @@ export const blogPosts = [
         heading: "What to do next",
         paragraphs: [
           "If the first SaaS login is the job, start on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917). Read the [SaaS development service page](/services/saas-development) for product shape. Bring the five-line one-pager, the artefacts packet, and the name of the person who will sign off staging.",
-          "UK teams still on this month's overlap should use the [UK SaaS MVP brief](/blog/saas-mvp-for-uk-businesses). For a marketing site rather than a product, use [web development](/services/web-development). For the mailbox as the front desk, use the matching December agents brief for your market, not this page with the city swapped.",
+          "If v1 is already more than one organisation on the same product, use the [multi-tenant SaaS MVP brief](/blog/multi-tenant-saas-mvp-brief). UK teams still on this month's overlap should use the [UK SaaS MVP brief](/blog/saas-mvp-for-uk-businesses). For a marketing site rather than a product, use [web development](/services/web-development). For the mailbox as the front desk, use the matching December agents brief for your market, not this page with the city swapped.",
         ],
       },
     ],
@@ -450,7 +656,7 @@ export const blogPosts = [
         heading: "What to do next",
         paragraphs: [
           "If the first SaaS login is the job, start on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917) this morning, Monday 14 December. Read the [SaaS development service page](/services/saas-development) for scope. Bring the five-line one-pager, the artefacts packet, the six key-holder names, the three names for the 45-minute room, the name of the person who will sign off staging, and expect the walkthrough to be four proofs plus a written GO or STOP, not a demo reel.",
-          "For a marketing site rather than a product, use [web development](/services/web-development). For the mailbox as the UK front desk this month, use the [December 2026 UK agents brief](/blog/ai-agents-uk-businesses-december-2026). For missed calls, use the [December UK voice brief](/blog/ai-voice-agents-uk-businesses-december-2026). If you need the international product brief — scope, first user, billing, staging, who signs off — rather than this UK December calendar, use the [SaaS development brief](/blog/saas-development-brief-for-business). UAE and India operators should use their own December briefs, not this page with the city swapped.",
+          "For a marketing site rather than a product, use [web development](/services/web-development). For the mailbox as the UK front desk this month, use the [December 2026 UK agents brief](/blog/ai-agents-uk-businesses-december-2026). For missed calls, use the [December UK voice brief](/blog/ai-voice-agents-uk-businesses-december-2026). If you need the international product brief — scope, first user, billing, staging, who signs off — rather than this UK December calendar, use the [SaaS development brief](/blog/saas-development-brief-for-business). If v1 is already more than one organisation on the same product, use the [multi-tenant SaaS MVP brief](/blog/multi-tenant-saas-mvp-brief). UAE and India operators should use their own December briefs, not this page with the city swapped.",
         ],
       },
     ],
