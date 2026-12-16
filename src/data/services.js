@@ -303,7 +303,7 @@ export const services = [
       {
         question: "How should a business brief a remote studio for a first SaaS product?",
         answer:
-          "Write five lines: the one job in v1 and the later list you will not build, one first user, how money moves in the product and how you expect the studio invoice, where staging lives and who owns the repo, and who signs off. Attach the artefacts packet. Book a 45-minute overlap kickoff, not a discovery week. Delivery is remote from the Mumbai registered office. The paste-ready one-pager is on /blog/saas-development-brief-for-business. UK teams on a December calendar should use /blog/saas-mvp-for-uk-businesses. We do not operate a UK or Dubai office.",
+          "Write five lines: the one job in v1 and the later list you will not build, one first user, how money moves in the product and how you expect the studio invoice, where staging lives and who owns the repo, and who signs off. Attach the artefacts packet. Book a 45-minute overlap kickoff, not a discovery week. Delivery is remote from the Mumbai registered office. The paste-ready one-pager is on /blog/saas-development-brief-for-business. If v1 is already more than one organisation on the same product, use /blog/multi-tenant-saas-mvp-brief. UK teams on a December calendar should use /blog/saas-mvp-for-uk-businesses. We do not operate a UK or Dubai office.",
       },
       {
         question: "What belongs in a SaaS development brief besides a feature list?",
@@ -314,6 +314,16 @@ export const services = [
         question: "Who signs off the first SaaS staging build?",
         answer:
           "Name two people: the person on your side who can accept or reject staging, and the studio engineer who merges. A steering committee with no named signer is not sign-off. The briefing page is /blog/saas-development-brief-for-business. UK teams on this month's calendar should use /blog/saas-mvp-for-uk-businesses. Delivery is remote from Mumbai.",
+      },
+      {
+        question: "How should a business brief a remote studio for a multi-tenant SaaS MVP?",
+        answer:
+          "Write five lines: one tenancy model for v1 (shared schema, schema-per-tenant, or database-per-tenant), one first tenant organisation, what Tenant A must never see of Tenant B, billing per tenant plus how you expect the studio invoice, and a staging host with two seed organisations so isolation can be proven. Attach the artefacts packet. Book a 45-minute overlap kickoff, not a discovery week. Delivery is remote from the Mumbai registered office. The paste-ready one-pager is on /blog/multi-tenant-saas-mvp-brief. We do not operate a UK or Dubai office.",
+      },
+      {
+        question: "What does tenant isolation have to prove on staging?",
+        answer:
+          "Two seed organisations on the same staging host. A person in Tenant A finishes the one workflow and cannot open Tenant B's records, files, invoices, or audit trail. If a shared admin login can see both, name that role in the brief. Isolation is a product rule, not a later security ticket. The briefing page is /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai.",
       },
       {
         question: "How should a UK team brief a remote studio for a first SaaS MVP?",
@@ -386,7 +396,7 @@ export const services = [
       {
         question: "Is a SaaS MVP the same as a website?",
         answer:
-          "No. A marketing site is pages and conversion. A SaaS product is accounts, one workflow, and a login a named user returns to. The international product brief is /blog/saas-development-brief-for-business. UK teams on a December calendar should use /blog/saas-mvp-for-uk-businesses, not a brochure RFP.",
+          "No. A marketing site is pages and conversion. A SaaS product is accounts, one workflow, and a login a named user returns to. The international product brief is /blog/saas-development-brief-for-business. If v1 is already more than one organisation on the same product, use /blog/multi-tenant-saas-mvp-brief. UK teams on a December calendar should use /blog/saas-mvp-for-uk-businesses, not a brochure RFP.",
       },
     ],
   },
@@ -517,6 +527,11 @@ export const services = [
         question: "Where should staging for a first SaaS product live?",
         answer:
           "Name a private staging host on AWS or Azure in a region you can defend for the first users. India-first data can sit in an India region. UAE-first data may need a named Middle East or other region. The repository is one you own. The briefing page is /blog/saas-development-brief-for-business. We do not invent a London or Dubai data centre.",
+      },
+      {
+        question: "Where should staging for a multi-tenant SaaS MVP live?",
+        answer:
+          "Name a private staging host on AWS or Azure in a region you can defend for the first tenant. Seed two organisations on that host so isolation can be walked: Tenant A must not see Tenant B. India-first data can sit in an India region. UAE-first data may need a named Middle East or other region. The repository is one you own. The briefing page is /blog/multi-tenant-saas-mvp-brief. We do not invent a London or Dubai data centre.",
       },
       {
         question: "Where should a UK SaaS MVP hold staging data?",
