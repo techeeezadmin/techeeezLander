@@ -326,6 +326,18 @@ export const services = [
           "Two seed organisations on the same staging host. A person in Tenant A finishes the one workflow and cannot open Tenant B's records, files, invoices, or audit trail. If a shared admin login can see both, name that role in the brief. Isolation is a product rule, not a later security ticket. The briefing page is /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai.",
       },
       {
+        question:
+          "Can a business still start a multi-tenant SaaS MVP on Thursday 17 December?",
+        answer:
+          "Yes. Remaining overlap this week is Thursday 17 and Friday 18 December. The isolation walkthrough sits on 21–24 December. Send the five-line one-pager, two seed organisation names, and the two login names for Tenant A and Tenant B this morning. A packet after Friday 18 December misses this week's kickoff. The paste-ready agenda is on /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai. We do not operate a UK or Dubai office.",
+      },
+      {
+        question:
+          "Who logs in as Tenant A and Tenant B on the isolation walkthrough?",
+        answer:
+          "Two named logins. The same person with two accounts is allowed. A committee watching a demo is not a walkthrough. Remaining kickoff slots this week are Thursday 17 and Friday 18 December. The 45-minute isolation agenda for 21–24 is on /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai.",
+      },
+      {
         question: "How should a UK team brief a remote studio for a first SaaS MVP?",
         answer:
           "Write five lines: one workflow, one first user, one auth path and one payment path, where staging and UK personal data may live, and who signs off. Attach the artefacts packet (repo, domain, cloud account, Stripe test keys if needed, ten real examples). Book a 45-minute UK-morning overlap, not a discovery week. Delivery is remote from the Mumbai registered office. We do not operate a London studio. The paste-ready one-pager is on /blog/saas-mvp-for-uk-businesses. We do not publish /uk/ or /london/ clones of the homepage.",
