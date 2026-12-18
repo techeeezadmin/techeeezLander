@@ -327,15 +327,21 @@ export const services = [
       },
       {
         question:
-          "Can a business still start a multi-tenant SaaS MVP on Thursday 17 December?",
+          "Can a business still start a multi-tenant SaaS MVP on Friday 18 December?",
         answer:
-          "Yes. Remaining overlap this week is Thursday 17 and Friday 18 December. The isolation walkthrough sits on 21–24 December. Send the five-line one-pager, two seed organisation names, and the two login names for Tenant A and Tenant B this morning. A packet after Friday 18 December misses this week's kickoff. The paste-ready agenda is on /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai. We do not operate a UK or Dubai office.",
+          "Yes. Today is the last 45-minute kickoff slot this week. Send the five-line one-pager, two seed organisation names, and the two login names for Tenant A and Tenant B this morning. Book 45 minutes on today's overlap. A packet after Friday 18 December misses this week's kickoff; 21–24 then has to hold both the kickoff and the isolation proof. The paste-ready Friday send list is on /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai. We do not operate a UK or Dubai office.",
+      },
+      {
+        question:
+          "What happens if the multi-tenant packet arrives after Friday 18 December?",
+        answer:
+          "This week's kickoff is gone. The 21–24 December week then has to hold both the 45-minute kickoff and the isolation walkthrough. A written go or stop before Christmas is then unlikely. Send the five lines, two seed names, and two login names this morning. The paste-ready Friday send list is on /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai. We do not operate a UK or Dubai office.",
       },
       {
         question:
           "Who logs in as Tenant A and Tenant B on the isolation walkthrough?",
         answer:
-          "Two named logins. The same person with two accounts is allowed. A committee watching a demo is not a walkthrough. Remaining kickoff slots this week are Thursday 17 and Friday 18 December. The 45-minute isolation agenda for 21–24 is on /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai.",
+          "Two named logins. The same person with two accounts is allowed. A committee watching a demo is not a walkthrough. Today's kickoff is the last slot this week. If the Tenant A operator finishes today, name them on the 21–24 invite this morning. The 45-minute isolation agenda for 21–24 is on /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai.",
       },
       {
         question: "How should a UK team brief a remote studio for a first SaaS MVP?",
