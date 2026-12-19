@@ -327,21 +327,27 @@ export const services = [
       },
       {
         question:
-          "Can a business still start a multi-tenant SaaS MVP on Friday 18 December?",
+          "Can a business still start a multi-tenant SaaS MVP on Saturday 19 December?",
         answer:
-          "Yes. Today is the last 45-minute kickoff slot this week. Send the five-line one-pager, two seed organisation names, and the two login names for Tenant A and Tenant B this morning. Book 45 minutes on today's overlap. A packet after Friday 18 December misses this week's kickoff; 21–24 then has to hold both the kickoff and the isolation proof. The paste-ready Friday send list is on /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai. We do not operate a UK or Dubai office.",
+          "Yes. UK and UAE desks are closed today. Send the five-line one-pager, two seed organisation names, and the two login names for Tenant A and Tenant B this weekend so they land before Monday 21 09:00 London / 14:30 Mumbai. Last week's kickoff is gone. 21–24 then holds both the kickoff and the isolation proof. The paste-ready Saturday weekend send list is on /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai. We do not operate a UK or Dubai office.",
       },
       {
         question:
           "What happens if the multi-tenant packet arrives after Friday 18 December?",
         answer:
-          "This week's kickoff is gone. The 21–24 December week then has to hold both the 45-minute kickoff and the isolation walkthrough. A written go or stop before Christmas is then unlikely. Send the five lines, two seed names, and two login names this morning. The paste-ready Friday send list is on /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai. We do not operate a UK or Dubai office.",
+          "Last week's kickoff is gone. That is now the case. Send the packet this weekend anyway. The 21–24 December week then has to hold both the 45-minute kickoff and the isolation walkthrough. A written go or stop before Christmas is unlikely. The first live slot is Monday 21. The paste-ready Saturday weekend send list is on /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai. We do not operate a UK or Dubai office.",
+      },
+      {
+        question:
+          "When is the first live multi-tenant kickoff after Friday 18 December?",
+        answer:
+          "Monday 21 December. London 09:00–12:00 is Mumbai 14:30–17:30. Dubai 09:00–12:00 is Mumbai 10:30–13:30. Kickoff sits Monday 21. Isolation sits 22–24. Thursday 24 is Christmas Eve and the last live day. Send the packet this weekend so Monday is not spent chasing names. The paste-ready Saturday weekend send list is on /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai. We do not operate a UK or Dubai office.",
       },
       {
         question:
           "Who logs in as Tenant A and Tenant B on the isolation walkthrough?",
         answer:
-          "Two named logins. The same person with two accounts is allowed. A committee watching a demo is not a walkthrough. Today's kickoff is the last slot this week. If the Tenant A operator finishes today, name them on the 21–24 invite this morning. The 45-minute isolation agenda for 21–24 is on /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai.",
+          "Two named logins. The same person with two accounts is allowed. A committee watching a demo is not a walkthrough. If the Tenant A operator already left on Friday 18, name their cover on the weekend send. Isolation sits 22–24 after a Monday 21 kickoff. The 45-minute isolation agenda is on /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai.",
       },
       {
         question: "How should a UK team brief a remote studio for a first SaaS MVP?",
