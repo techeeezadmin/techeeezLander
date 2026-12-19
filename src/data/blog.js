@@ -7,18 +7,18 @@ export const blogPosts = [
     title:
       "How a Business Should Brief a Remote Studio for a Multi-Tenant SaaS MVP",
     excerpt:
-      "The first-product SaaS brief is a different page. This is the tenancy brief: one tenancy model, one first tenant, isolation Tenant A cannot see Tenant B, billing per tenant, two seed logins, the last kickoff this week on Friday 18 December, and a paste-ready isolation walkthrough on 21–24 December. International agency. No UK or Dubai office.",
+      "The first-product SaaS brief is a different page. This is the tenancy brief: one tenancy model, one first tenant, isolation Tenant A cannot see Tenant B, billing per tenant, two seed logins, a weekend send on Saturday 19 December, and a compressed 21–24 kickoff plus isolation walkthrough. International agency. No UK or Dubai office.",
     category: "SaaS",
     topic: "saas",
     layout: "vs-choice",
     kicker: "Brief",
     overlay: "Multi-tenant",
     publishedAt: "2026-12-16",
-    updatedAt: "2026-12-18",
+    updatedAt: "2026-12-19",
     author: "Tech Eeez",
     seoTitle: "Multi-Tenant SaaS MVP Brief | Tech Eeez",
     seoDescription:
-      "How a business briefs a remote studio for a multi-tenant SaaS MVP on Friday 18 December: tenancy model, one first tenant, isolation, two seed logins, billing per tenant, last 45-minute kickoff this week, and an isolation walkthrough on 21–24 December. International agency, Mumbai registered office. No UK or Dubai office.",
+      "How a business briefs a remote studio for a multi-tenant SaaS MVP on Saturday 19 December: tenancy model, one first tenant, isolation, two seed logins, billing per tenant, a weekend send before Monday 21, and a compressed kickoff plus isolation walkthrough on 21–24 December. International agency, Mumbai registered office. No UK or Dubai office.",
     relatedService: "saas-development",
     image: cover("photo-1558494949-ef010cbdcc31"),
     imageAlt:
@@ -28,7 +28,7 @@ export const blogPosts = [
         question:
           "How should a business brief a remote studio for a multi-tenant SaaS MVP?",
         answer:
-          "Write five lines: the tenancy model for v1 (shared schema, schema-per-tenant, or database-per-tenant), one first tenant organisation and what done looks like for that org, what Tenant A must never see of Tenant B, how money is charged per tenant plus how you expect the studio invoice, and a staging host that holds two seed organisations so isolation can be proven. Attach the artefacts and the two login names for Tenant A and Tenant B. Send that on the contact page or WhatsApp +91 9619118917 this morning, Friday 18 December, before today's last 45-minute kickoff this week. The isolation walkthrough sits on 21–24. Delivery is remote from the Mumbai registered office. Tech Eeez does not operate a UK or Dubai office.",
+          "Write five lines: the tenancy model for v1 (shared schema, schema-per-tenant, or database-per-tenant), one first tenant organisation and what done looks like for that org, what Tenant A must never see of Tenant B, how money is charged per tenant plus how you expect the studio invoice, and a staging host that holds two seed organisations so isolation can be proven. Attach the artefacts and the two login names for Tenant A and Tenant B. Send that on the contact page or WhatsApp +91 9619118917 this weekend, Saturday 19 December, so it lands before Monday 21. Last week's kickoff is gone. 21–24 then holds both the 45-minute kickoff and the isolation walkthrough. Delivery is remote from the Mumbai registered office. Tech Eeez does not operate a UK or Dubai office.",
       },
       {
         question: "What is a tenancy model in a first SaaS MVP?",
@@ -47,27 +47,33 @@ export const blogPosts = [
       },
       {
         question:
-          "Can a business still start a multi-tenant SaaS MVP on Friday 18 December?",
+          "Can a business still start a multi-tenant SaaS MVP on Saturday 19 December?",
         answer:
-          "Yes. Today is the last 45-minute kickoff slot this week. Send the five-line one-pager, the artefacts packet, two seed organisation names, and the two login names for Tenant A and Tenant B on the contact page or WhatsApp +91 9619118917 this morning. Book 45 minutes on today's overlap: London 09:00–12:00 is Mumbai 14:30–17:30; Dubai 09:00–12:00 is Mumbai 10:30–13:30; an Indian workshop sits on the same IST day. A packet that arrives after Friday 18 December misses this week's kickoff; 21–24 then has to hold both the kickoff and the isolation proof. Delivery is remote from the Mumbai registered office. Tech Eeez does not operate a UK or Dubai office.",
+          "Yes. UK and UAE desks are closed today. Send the five-line one-pager, the artefacts packet, two seed organisation names, and the two login names for Tenant A and Tenant B on the contact page or WhatsApp +91 9619118917 this weekend so they land before Monday 21 09:00 London / 14:30 Mumbai. Last week's kickoff is gone. 21–24 then holds both the 45-minute kickoff and the isolation proof. Today is a send day. Kickoff is Monday. Delivery is remote from the Mumbai registered office. Tech Eeez does not operate a UK or Dubai office.",
       },
       {
         question:
           "What happens if the multi-tenant packet arrives after Friday 18 December?",
         answer:
-          "This week's kickoff is gone. The 21–24 December week then has to hold both the 45-minute kickoff and the isolation walkthrough. A written go or stop before Christmas is then unlikely. Send the five lines, two seed names, and two login names this morning. The paste-ready Friday send list is on this page. Delivery is remote from Mumbai. Tech Eeez does not operate a UK or Dubai office.",
+          "Last week's kickoff is gone. That is now the case. Send the packet this weekend anyway. The 21–24 December week then has to hold both the 45-minute kickoff and the isolation walkthrough. A written go or stop before Christmas is unlikely. The first live slot is Monday 21 overlap. The paste-ready Saturday weekend send list is on this page. Delivery is remote from Mumbai. Tech Eeez does not operate a UK or Dubai office.",
+      },
+      {
+        question:
+          "When is the first live multi-tenant kickoff after Friday 18 December?",
+        answer:
+          "Monday 21 December. London 09:00–12:00 is Mumbai 14:30–17:30. Dubai 09:00–12:00 is Mumbai 10:30–13:30. An Indian workshop sits on the same IST day. That week is only 21–24. Thursday 24 December is Christmas Eve and the last live day before the break. Kickoff sits Monday 21. Isolation sits 22–24. Send the packet this weekend so Monday is not spent chasing names. Delivery is remote from Mumbai. Tech Eeez does not operate a UK or Dubai office.",
       },
       {
         question:
           "Who logs in as Tenant A and Tenant B on the isolation walkthrough?",
         answer:
-          "Two logins. Name the person who will sign in as Tenant A and the person who will sign in as Tenant B. The same person with two accounts is allowed. A committee watching a studio demo is not a walkthrough. The named signer from line five must be on the call and write pass or fail. Today's kickoff is the last slot this week. The walkthrough itself sits on 21–24. If the Tenant A operator finishes today, name them on that invite this morning. Delivery is remote from Mumbai.",
+          "Two logins. Name the person who will sign in as Tenant A and the person who will sign in as Tenant B. The same person with two accounts is allowed. A committee watching a studio demo is not a walkthrough. The named signer from line five must be on the call and write pass or fail. If the Tenant A operator already left on Friday 18, name their cover on the weekend send. Isolation sits 22–24 after a Monday 21 kickoff. Delivery is remote from Mumbai.",
       },
       {
         question:
-          "What is the paste-ready isolation walkthrough for 21–24 December?",
+          "What is the paste-ready isolation walkthrough for 22–24 December?",
         answer:
-          "Forty-five minutes. 0–5: clocks, names, confirm two seed organisations exist on staging. 5–15: Tenant A finishes the one workflow. 15–30: Tenant A tries to open Tenant B's records, files, invoices, search, audit trail, and guessable IDs — must fail. 30–40: Tenant B tries the reverse. 40–45: the named signer writes pass or fail on isolation. The agenda is on this page. Delivery is remote from Mumbai.",
+          "Forty-five minutes after the Monday 21 kickoff. Isolation sits 22–24. Thursday 24 is Christmas Eve and the last live day. 0–5: clocks, names, confirm two seed organisations exist on staging. 5–15: Tenant A finishes the one workflow. 15–30: Tenant A tries to open Tenant B's records, files, invoices, search, audit trail, and guessable IDs — must fail. 30–40: Tenant B tries the reverse. 40–45: the named signer writes pass or fail on isolation. The agenda is on this page. Delivery is remote from Mumbai.",
       },
       {
         question: "How does billing work in a multi-tenant MVP?",
@@ -93,7 +99,7 @@ export const blogPosts = [
     howto: {
       name: "How a business should brief a remote studio for a multi-tenant SaaS MVP",
       description:
-        "Five lines, two seed logins, and a paste-ready isolation walkthrough a founder, product owner, or operations lead should send on Friday 18 December, before today's last 45-minute kickoff this week and an isolation proof on 21–24 December.",
+        "Five lines, two seed logins, and a paste-ready isolation walkthrough a founder, product owner, or operations lead should send this weekend, Saturday 19 December, before a compressed 45-minute kickoff on Monday 21 December and an isolation proof on 22–24 December.",
       steps: [
         {
           name: "Pick one tenancy model for v1",
@@ -117,19 +123,19 @@ export const blogPosts = [
         },
         {
           name: "Name two logins for the isolation walkthrough",
-          text: "Write who signs in as Tenant A and who signs in as Tenant B on 21–24 December. The same person with two accounts is allowed. A committee watching a demo is not a walkthrough.",
+          text: "Write who signs in as Tenant A and who signs in as Tenant B on 22–24 December after the Monday 21 kickoff. The same person with two accounts is allowed. A committee watching a demo is not a walkthrough.",
         },
         {
           name: "Name who signs off isolation",
           text: "Write the person on your side who accepts or rejects the staging walkthrough, including the isolation proof. Expect the studio signer to be one of the engineers on the About page.",
         },
         {
-          name: "Send the Friday packet before today's last kickoff",
-          text: "Paste the five lines, two seed organisation names, two login names, and the artefacts packet on the contact page or WhatsApp +91 9619118917 this morning, Friday 18 December. Today is the last 45-minute kickoff this week. Do not wait until Monday 21, and do not book a three-hour discovery week.",
+          name: "Send the Saturday weekend packet before Monday 21",
+          text: "Paste the five lines, two seed organisation names, two login names, and the artefacts packet on the contact page or WhatsApp +91 9619118917 this weekend, Saturday 19 December, so they land before Monday 21 09:00 London / 14:30 Mumbai. Last week's kickoff is gone. Do not wait until Monday morning, and do not book a three-hour discovery week.",
         },
         {
-          name: "Walk isolation on 21–24 December",
-          text: "Use the paste-ready 45-minute agenda: Tenant A finishes the one workflow, Tenant A fails to open Tenant B, Tenant B fails to open Tenant A, the named signer writes pass or fail. A Slack reaction is not sign-off.",
+          name: "Kick off Monday 21, walk isolation 22–24 December",
+          text: "Monday 21 is the first live 45-minute slot. Isolation uses the paste-ready agenda on 22–24: Tenant A finishes the one workflow, Tenant A fails to open Tenant B, Tenant B fails to open Tenant A, the named signer writes pass or fail. Thursday 24 is Christmas Eve and the last live day. A Slack reaction is not sign-off.",
         },
       ],
     },
@@ -137,7 +143,7 @@ export const blogPosts = [
       {
         heading: null,
         paragraphs: [
-          "Today is Friday 18 December. This is the last 45-minute kickoff slot this week. After today, one more Monday-to-Friday stretch remains before Christmas: 21–24 December. Today is the kickoff and two named seed logins. 21–24 is the isolation walkthrough, then a written go or stop. Send the five-line one-pager, the artefacts packet, two seed organisation names, and who logs in as Tenant A and Tenant B this morning if they are not already in the inbox. A packet that arrives after today misses this week's kickoff; 21–24 then has to hold both the kickoff and the isolation proof. The [first-product SaaS brief](/blog/saas-development-brief-for-business) is how any business briefs a remote studio for a first login: scope, first user, billing, staging, who signs off. The [UK SaaS MVP brief](/blog/saas-mvp-for-uk-businesses) is the December calendar for a UK team. This page is a different product. It is how a founder, product owner, or operations lead should brief a remote studio for a [multi-tenant SaaS MVP](/services/saas-development): one tenancy model, one first tenant organisation, an isolation rule Tenant A cannot see Tenant B, billing per tenant, two seed logins, and a staging host that already holds two seed organisations. If those five lines are missing, you are asking for a platform, not a first release.",
+          "Today is Saturday 19 December. Friday's last 45-minute kickoff is gone. One Monday-to-Thursday stretch remains before Christmas: 21–24 December. Send the five-line one-pager, the artefacts packet, two seed organisation names, and who logs in as Tenant A and Tenant B this weekend so they sit in the inbox before Monday 21 09:00 London / 14:30 Mumbai. A Saturday send is a send day, not a kickoff. 21–24 then holds both the 45-minute kickoff and the isolation walkthrough. Kickoff sits Monday 21. Isolation sits 22–24. A written go or stop before Christmas is unlikely. The [first-product SaaS brief](/blog/saas-development-brief-for-business) is how any business briefs a remote studio for a first login: scope, first user, billing, staging, who signs off. The [UK SaaS MVP brief](/blog/saas-mvp-for-uk-businesses) is the December calendar for a UK team. This page is a different product. It is how a founder, product owner, or operations lead should brief a remote studio for a [multi-tenant SaaS MVP](/services/saas-development): one tenancy model, one first tenant organisation, an isolation rule Tenant A cannot see Tenant B, billing per tenant, two seed logins, and a staging host that already holds two seed organisations. If those five lines are missing, you are asking for a platform, not a first release.",
           "Tech Eeez is an international AI and software agency. We build SaaS products, [web applications](/services/web-development), and [AI agents](/services/ai-agents) for companies in the UK, the UAE, and India. Delivery is remote from the Mumbai registered office. We do not operate a London studio or a Dubai free-zone desk, and we will not invent a Companies House entity or a DIFC licence because a buyer asked for a local plaque. The people who will actually ship the first tenant login are on the [About page](/about): Aman Satija, Neeraj Shukla, Rahul Pandey, Saurabh Singh, and Karma.",
         ],
       },
@@ -207,8 +213,8 @@ export const blogPosts = [
       {
         heading: "The kickoff is 45 minutes on your overlap, not a discovery week",
         paragraphs: [
-          "Book one 45-minute call on the overlap that matches your market today. This is the last kickoff slot this week. London 09:00–12:00 is Mumbai 14:30–17:30. Dubai 09:00–12:00 is Mumbai 10:30–13:30. An Indian workshop sits on the same IST day as the Mumbai office. A slot that starts after 12:00 London leaves Mumbai past ordinary afternoon cover. The agenda is fixed: clocks and names, the five lines aloud, three of the ten real examples from the first tenant, the isolation rule and the two seed names, who logs in as Tenant A and Tenant B, region and keys, then the 21–24 isolation walkthrough on the calendar. If a line is still a slogan, we stop and send the one-pager back. That is cheaper than a three-hour workshop with six stakeholders and no packet.",
-          "UK teams who still want this month's remaining overlap and a written go or stop before the break should use the [UK SaaS MVP brief](/blog/saas-mvp-for-uk-businesses) for the calendar, then come back here for the tenancy lines. Do not brief us as if we staff a 24-hour Shoreditch or DIFC stand-up. Send the packet this morning, Friday 18 December. Async sits on email and [WhatsApp +91 9619118917](https://wa.me/919619118917).",
+          "Book one 45-minute call on the overlap that matches your market on Monday 21 December. That is the first live slot after Friday. London 09:00–12:00 is Mumbai 14:30–17:30. Dubai 09:00–12:00 is Mumbai 10:30–13:30. An Indian workshop sits on the same IST day as the Mumbai office. A slot that starts after 12:00 London leaves Mumbai past ordinary afternoon cover. The agenda is fixed: clocks and names, the five lines aloud, three of the ten real examples from the first tenant, the isolation rule and the two seed names, who logs in as Tenant A and Tenant B, region and keys, then the 22–24 isolation walkthrough on the calendar. If a line is still a slogan, we stop and send the one-pager back. That is cheaper than a three-hour workshop with six stakeholders and no packet.",
+          "UK teams who still want this month's remaining overlap and a written go or stop before the break should use the [UK SaaS MVP brief](/blog/saas-mvp-for-uk-businesses) for the calendar, then come back here for the tenancy lines. Do not brief us as if we staff a 24-hour Shoreditch or DIFC stand-up. Send the packet this weekend, Saturday 19 December, so Monday 21 is a kickoff, not a chase. Async sits on email and [WhatsApp +91 9619118917](https://wa.me/919619118917).",
         ],
       },
       {
@@ -222,27 +228,27 @@ export const blogPosts = [
         heading: "Who logs in as Tenant A and Tenant B",
         paragraphs: [
           "Two logins, named before the walkthrough. 1. The person who signs in as Tenant A — usually the first operator at the first tenant organisation. 2. The person who signs in as Tenant B — a second seed, ugly on purpose, so someone can try to open the other organisation’s records. The same person with two accounts is allowed. A founder plus a sales director plus a contractor who “might join from the train” is a committee, not a walkthrough. The named signer from line five must be on the 21–24 call and write pass or fail. The studio engineer who merges will be one of Aman Satija, Neeraj Shukla, Rahul Pandey, Saurabh Singh, or Karma on the [About page](/about).",
-          "If the person who actually does Tenant A’s job finishes today, Friday 18 December, name them on the 21–24 isolation invite this morning, not after they leave. If Tenant B has no named login, you have not seeded two organisations. We will not invent a London meeting room or a Dubai coworking pass so six stakeholders can watch a demo. Async before the call sits on email and [WhatsApp +91 9619118917](https://wa.me/919619118917).",
+          "If the person who actually does Tenant A’s job already left on Friday 18 December, name their cover on the weekend send, not on Monday morning. If Tenant B has no named login, you have not seeded two organisations. We will not invent a London meeting room or a Dubai coworking pass so six stakeholders can watch a demo. Async before Monday sits on email and [WhatsApp +91 9619118917](https://wa.me/919619118917).",
         ],
       },
       {
-        heading: "Paste this isolation walkthrough agenda for 21–24 December",
+        heading: "Paste this isolation walkthrough agenda for 22–24 December",
         paragraphs: [
-          "Copy the agenda. Put it in the calendar invite for the second 45-minute slot. Today's kickoff is the last slot this week. The walkthrough itself sits on 21–24. 0–5 minutes: clocks, names, confirm two seed organisations exist on the staging host you named. 5–15: Tenant A finishes the one workflow without a studio call. 15–30: Tenant A tries to open Tenant B — records, files, invoices, search, audit trail, and guessable IDs. Each of those must fail. 30–40: Tenant B tries the reverse. 40–45: the named signer writes pass or fail on isolation, then go or stop.",
-          "A fail is a leak, not a missing feature. Search that returns another organisation’s document is a fail. A shared object-storage prefix with guessable keys is a fail. An ID in the URL that opens the other tenant’s invoice is a fail. A shared admin login that can see both, if it was not named in the brief as an operator role, is a fail. Do not add a marketplace, a second tenancy model, or a mobile app on the call. Send the two login names with the packet on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917) this morning, Friday 18 December.",
+          "Copy the agenda. Put it in the calendar invite for the second 45-minute slot. Kickoff sits Monday 21 December. Isolation sits 22–24. Thursday 24 is Christmas Eve and the last live day. 0–5 minutes: clocks, names, confirm two seed organisations exist on the staging host you named. 5–15: Tenant A finishes the one workflow without a studio call. 15–30: Tenant A tries to open Tenant B — records, files, invoices, search, audit trail, and guessable IDs. Each of those must fail. 30–40: Tenant B tries the reverse. 40–45: the named signer writes pass or fail on isolation, then go or stop.",
+          "A fail is a leak, not a missing feature. Search that returns another organisation’s document is a fail. A shared object-storage prefix with guessable keys is a fail. An ID in the URL that opens the other tenant’s invoice is a fail. A shared admin login that can see both, if it was not named in the brief as an operator role, is a fail. Do not add a marketplace, a second tenancy model, or a mobile app on the call. Send the two login names with the packet on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917) this weekend, Saturday 19 December.",
         ],
       },
       {
-        heading: "Paste this Friday 18 December send list",
+        heading: "Paste this Saturday 19 December weekend send list",
         paragraphs: [
-          "Copy the list. Send it on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917) this morning, Friday 18 December, before today's last overlap kickoff. 1. The five-line one-pager: tenancy model, first tenant, isolation rule, billing per tenant plus studio invoice, staging with two seed organisations. 2. Two seed organisation names, ugly on purpose. 3. Who logs in as Tenant A and who logs in as Tenant B on 21–24. 4. The artefacts packet: repo you own, domain and DNS name, cloud account, Stripe test keys if money is in v1, ten real examples of the first tenant’s job. 5. The named signer who will write pass or fail on isolation. If a line is still a slogan, we send it back. A list that arrives after today is not this week's kickoff.",
-          "Overlap cutoffs today: London 09:00–12:00 is Mumbai 14:30–17:30. Dubai 09:00–12:00 is Mumbai 10:30–13:30. An Indian workshop sits on the same IST day as the Mumbai office. A slot that starts after 12:00 London leaves Mumbai past ordinary afternoon cover. If the person who does Tenant A’s job finishes today, name them on the 21–24 isolation invite this morning, not after they leave. We will not invent a London meeting room or a Dubai coworking pass so a USB stick can change hands.",
+          "Copy the list. Send it on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917) this weekend, Saturday 19 or Sunday 20 December, so it sits in the inbox before Monday 21 09:00 London / 14:30 Mumbai. 1. The five-line one-pager: tenancy model, first tenant, isolation rule, billing per tenant plus studio invoice, staging with two seed organisations. 2. Two seed organisation names, ugly on purpose. 3. Who logs in as Tenant A and who logs in as Tenant B on 22–24. If the Tenant A operator already left Friday, write the cover name on the same line. 4. The artefacts packet: repo you own, domain and DNS name, cloud account, Stripe test keys if money is in v1, ten real examples of the first tenant’s job. 5. The named signer who will write pass or fail on isolation, and whether they still answer 21–24. If a line is still a slogan, we send it back. A list that arrives after Monday 21 09:00 London compresses kickoff and isolation onto the remaining days.",
+          "First live overlap after Friday: Monday 21 December. London 09:00–12:00 is Mumbai 14:30–17:30. Dubai 09:00–12:00 is Mumbai 10:30–13:30. An Indian workshop sits on the same IST day as the Mumbai office. A slot that starts after 12:00 London leaves Mumbai past ordinary afternoon cover. Thursday 24 December is Christmas Eve and the last live day before the break. We will not invent a London meeting room or a Dubai coworking pass so a USB stick can change hands.",
         ],
       },
       {
-        heading: "What still fits from Friday 18 December",
+        heading: "What still fits from Saturday 19 December",
         paragraphs: [
-          "A path still fits across today and 21–24 December, subject to overlap and cover. Send the five-line one-pager, the artefacts packet, two seed organisation names, the two login names, and the ten real examples of the first tenant’s job this morning, Friday 18 December. Today is the last 45-minute overlap kickoff this week. Week of 21–24 is the isolation walkthrough against the paste-ready agenda, then a written go or stop. If the packet is still a slogan this morning, or a seed login sits with someone already on leave, kickoff slips and the walkthrough week has to hold both. A packet after Friday 18 December misses this week's kickoff. Stopping is cheaper than carrying a half-isolated platform through January.",
+          "A path still fits across 21–24 December, subject to overlap and cover. Send the five-line one-pager, the artefacts packet, two seed organisation names, the two login names, and the ten real examples of the first tenant’s job this weekend, Saturday 19 December. Last week's kickoff is gone. Week of 21–24 is compressed: Monday 21 is the 45-minute overlap kickoff; 22–24 is the isolation walkthrough against the paste-ready agenda. A written go or stop before Christmas is unlikely; a fail on 24 December is still cheaper than a January rewrite. If the packet is still a slogan on Monday morning, or a seed login sits with someone already on leave, kickoff slips and isolation has to share the remaining days. Stopping is cheaper than carrying a half-isolated platform through January.",
           "Do not open a second tenancy model, a dedicated cluster for a whale account, a marketplace split, or an unsupervised production cutover in December. If a labelled queue and a canned reply would empty the inbox, that is an [AI agent](/services/ai-agents) brief, not this one. Named clients and shipped work sit on the [Work page](/work). We will not pad this brief with invented ARR, user counts, or rankings.",
         ],
       },
@@ -263,7 +269,7 @@ export const blogPosts = [
       {
         heading: "What to do next",
         paragraphs: [
-          "If the first multi-tenant login is the job, start on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917) this morning, Friday 18 December. Read the [SaaS development service page](/services/saas-development) for product shape. Bring the five-line one-pager, the artefacts packet with two seed tenant names, the two login names for Tenant A and Tenant B, and the name of the person who will sign off staging, including the isolation proof. Today is the last kickoff slot this week. The isolation walkthrough sits on 21–24.",
+          "If the first multi-tenant login is the job, start on the [contact page](/contact) or [WhatsApp +91 9619118917](https://wa.me/919619118917) this weekend, Saturday 19 December. Read the [SaaS development service page](/services/saas-development) for product shape. Bring the five-line one-pager, the artefacts packet with two seed tenant names, the two login names for Tenant A and Tenant B, and the name of the person who will sign off staging, including the isolation proof. Today is a send day. Kickoff sits Monday 21. Isolation sits 22–24.",
           "If you have not yet chosen tenancy, use the [first-product SaaS brief](/blog/saas-development-brief-for-business). UK teams still on this month's overlap should use the [UK SaaS MVP brief](/blog/saas-mvp-for-uk-businesses) for the calendar, then this page for the tenancy lines. For a marketing site rather than a product, use [web development](/services/web-development). For the mailbox as the front desk, use the matching December agents brief for your market, not this page with the city swapped.",
         ],
       },
