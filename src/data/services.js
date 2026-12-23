@@ -327,45 +327,57 @@ export const services = [
       },
       {
         question:
-          "Can a business still start a multi-tenant SaaS MVP on Tuesday 22 December?",
+          "Can a business still start a multi-tenant SaaS MVP on Wednesday 23 December?",
         answer:
-          "Yes. Today is the first isolation morning of the last three live days before Christmas. Monday 21 kickoff is gone. Isolation sits this morning, typically 09:00–12:00 London / 14:30–17:30 Mumbai. Remaining isolation sits 23–24. If the five-line one-pager, two seed organisation names, the two login names, and the named signer are not already in the inbox, send them before 09:00 London. A packet after that hour spends today's isolation slot chasing names. The paste-ready Tuesday isolation agenda is on /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai. We do not operate a UK or Dubai office.",
+          "Yes. Today is the second isolation morning of the last two live days before Christmas. Tuesday 22 isolation is gone. Isolation sits this morning, typically 09:00–12:00 London / 14:30–17:30 Mumbai. Remaining isolation sits Thursday 24 only. If the five-line one-pager, two seed organisation names, the two login names, the named signer, and Tuesday 22's pass or fail if it exists are not already in the inbox, send them before 09:00 London. A packet after that hour spends today's isolation slot chasing names. The paste-ready Wednesday isolation agenda is on /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai. We do not operate a UK or Dubai office.",
       },
       {
         question:
           "What happens if the multi-tenant packet arrives after Friday 18 December?",
         answer:
-          "Monday 21 kickoff is gone. That is now the case. If the packet is not already in the inbox, send it this morning, Tuesday 22 December, before 09:00 London / 14:30 Mumbai. After that hour today's isolation walkthrough is spent chasing names and 23–24 has to hold both a delayed start and the proof. A written go or stop before Christmas is unlikely. The paste-ready Tuesday isolation agenda is on /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai. We do not operate a UK or Dubai office.",
+          "Tuesday 22 isolation is gone. That is now the case. If the packet is not already in the inbox, send it this morning, Wednesday 23 December, before 09:00 London / 14:30 Mumbai. After that hour today's isolation walkthrough is spent chasing names and Thursday 24 has to hold both a delayed start and the proof. A written go or stop before Christmas is unlikely. The paste-ready Wednesday isolation agenda is on /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai. We do not operate a UK or Dubai office.",
       },
       {
         question:
-          "When is the first live multi-tenant isolation walkthrough after Monday 21 December?",
+          "When is the first live multi-tenant isolation walkthrough after Tuesday 22 December?",
         answer:
-          "Today, Tuesday 22 December. London 09:00–12:00 is Mumbai 14:30–17:30. Dubai 09:00–12:00 is Mumbai 10:30–13:30. Monday 21 kickoff is gone. Isolation sits this morning. Remaining isolation sits 23–24. Thursday 24 is Christmas Eve and the last live day. If the packet is not already in the inbox, send it before 09:00 London so the slot is a walkthrough, not a chase. The paste-ready Tuesday isolation agenda is on /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai. We do not operate a UK or Dubai office.",
+          "Today, Wednesday 23 December. London 09:00–12:00 is Mumbai 14:30–17:30. Dubai 09:00–12:00 is Mumbai 10:30–13:30. Tuesday 22 isolation is gone. Isolation sits this morning. Remaining isolation sits Thursday 24 only. Thursday 24 is Christmas Eve and the last live day. If Tuesday already wrote fail, this morning re-walks only those lines. If the packet is not already in the inbox, send it before 09:00 London so the slot is a walkthrough, not a chase. The paste-ready Wednesday isolation agenda is on /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai. We do not operate a UK or Dubai office.",
       },
       {
         question:
-          "Who has to answer on Tuesday 22 December for a multi-tenant isolation walkthrough?",
+          "Who has to answer on Wednesday 23 December for a multi-tenant isolation walkthrough?",
         answer:
-          "Name three people, or the same person three times, and whether they will answer this morning, Tuesday 22 09:00 London / 14:30 Mumbai: who logs in as Tenant A, or their Friday cover; who logs in as Tenant B; and who writes pass or fail on isolation. If seeds are not on staging, also name who can invite the studio to the repo and who can change DNS or hand over the cloud account. A contractor already on leave until January is a stop on that line. The paste-ready Tuesday isolation agenda is on /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai. We do not operate a UK or Dubai office.",
+          "Name three people, or the same person three times, and whether they will answer this morning, Wednesday 23 09:00 London / 14:30 Mumbai: who logs in as Tenant A, or their Friday cover; who logs in as Tenant B; and who writes pass or fail on isolation. If seeds are not on staging, also name who can invite the studio to the repo and who can change DNS or hand over the cloud account. A contractor already on leave until January is a stop on that line. The paste-ready Wednesday isolation agenda is on /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai. We do not operate a UK or Dubai office.",
       },
       {
         question:
-          "What is the paste-ready 45-minute isolation walkthrough for Tuesday 22 December?",
+          "What is the paste-ready 45-minute isolation walkthrough for Wednesday 23 December?",
         answer:
-          "Forty-five minutes this morning. Isolation sits today. Remaining isolation sits 23–24. 0–5: clocks, names, confirm two seed organisations exist on staging. 5–15: Tenant A finishes the one workflow. 15–30: Tenant A tries to open Tenant B's records, files, invoices, search, audit trail, and guessable IDs — must fail. 30–40: Tenant B tries the reverse. 40–45: the named signer writes pass or fail on the paste-ready template. A slot after 12:00 London leaves Mumbai past ordinary afternoon cover. The agenda is on /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai.",
+          "Forty-five minutes this morning. Isolation sits today. Remaining isolation sits Thursday 24 only. 0–5: clocks, names, confirm two seed organisations exist on staging, and read Tuesday 22's pass or fail if it exists. 5–15: Tenant A finishes the one workflow, or skip if Tuesday already PASS. 15–30: Tenant A tries to open Tenant B on the FAIL lines from Tuesday, or all five if Tuesday never ran — must fail. 30–40: Tenant B tries the reverse. 40–45: the named signer writes pass or fail on the paste-ready template and books Thursday 24 as the last live proof. A slot after 12:00 London leaves Mumbai past ordinary afternoon cover. The agenda is on /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai.",
       },
       {
         question:
           "Who logs in as Tenant A and Tenant B on the isolation walkthrough?",
         answer:
-          "Two named logins. The same person with two accounts is allowed. A committee watching a demo is not a walkthrough. If the Tenant A operator already left on Friday 18, name their cover this morning. Isolation sits this morning, Tuesday 22, then 23–24. Monday 21 kickoff is gone. The 45-minute isolation agenda is on /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai.",
+          "Two named logins. The same person with two accounts is allowed. A committee watching a demo is not a walkthrough. If the Tenant A operator already left on Friday 18, name their cover this morning. Isolation sits this morning, Wednesday 23, then Thursday 24 only. Tuesday 22 isolation is gone. The 45-minute isolation agenda is on /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai.",
       },
       {
         question:
-          "What is the paste-ready isolation pass or fail template for Tuesday 22 December?",
+          "What is the paste-ready isolation pass or fail template for Wednesday 23 December?",
         answer:
-          "Copy it into the thread before the call. ISOLATION 22 Dec — Tenant A finishes the one workflow: PASS / FAIL. Tenant A cannot open Tenant B records, files, invoices, search, audit trail, or guessable IDs: PASS / FAIL on each. Tenant B cannot open Tenant A on the same five: PASS / FAIL on each. Named admin exception as briefed: YES / NO / FAIL if the leak was unnamed. Signer name, then GO or STOP. A Slack reaction is not sign-off. The template is on /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai.",
+          "Copy it into the thread before the call. ISOLATION 23 Dec — Tuesday 22 result: PASS / FAIL / DID NOT RUN. Tenant A finishes the one workflow: PASS / FAIL / SKIP if Tuesday already PASS. Tenant A cannot open Tenant B records, files, invoices, search, audit trail, or guessable IDs: PASS / FAIL on each, or SKIP if Tuesday PASS and unchanged. Tenant B cannot open Tenant A on the same five: PASS / FAIL on each. Named admin exception as briefed: YES / NO / FAIL if the leak was unnamed. Thursday 24 last proof booked: YES / NO. Signer name, then GO or STOP. A Slack reaction is not sign-off. The template is on /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai.",
+      },
+      {
+        question:
+          "What if Tuesday 22 isolation already failed?",
+        answer:
+          "This morning re-walks only the FAIL lines. Do not replay a PASS workflow to fill the slot. Paste Tuesday's template into the thread, mark each FAIL, and walk those lines first. If a leak is still open at 12:00 London, write FAIL again and book Thursday 24 09:00–12:00 London as the last live proof. The briefing page is /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai. We do not operate a UK or Dubai office.",
+      },
+      {
+        question:
+          "What still fits on Thursday 24 Christmas Eve?",
+        answer:
+          "One 45-minute isolation slot, typically 09:00–12:00 London / 14:30–17:30 Mumbai. That is the last live day before the break. Book it on this morning's call. If Wednesday still wrote FAIL, Thursday re-walks those lines only. A written go or stop before Christmas is unlikely; a fail on 24 December is still cheaper than a January rewrite. The briefing page is /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai. We do not operate a UK or Dubai office.",
       },
       {
         question: "How should a UK team brief a remote studio for a first SaaS MVP?",
