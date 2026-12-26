@@ -327,27 +327,27 @@ export const services = [
       },
       {
         question:
-          "Can a business still start a multi-tenant SaaS MVP on Friday 25 December Christmas Day?",
+          "Can a business still start a multi-tenant SaaS MVP on Saturday 26 December Boxing Day?",
         answer:
-          "Not as a live isolation morning. Today is Friday 25 December, Christmas Day. Thursday 24 last-proof is gone. Isolation of 2026 is closed. UK desks are closed. UAE and India may have skeleton cover; that is not a booked isolation walkthrough. Send the January reopen packet async: five-line one-pager, two seed organisation names, the two login names for Monday 4 January 2027, the named signer, and Thursday 24's pass or fail if it exists. First live slot is Monday 4 January, typically 09:00–12:00 London / 14:30–17:30 Mumbai. The paste-ready January reopen agenda is on /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai. We do not operate a UK or Dubai office.",
+          "Not as a live isolation morning. Today is Saturday 26 December, Boxing Day. Thursday 24 last-proof is gone. Christmas Day is gone. Isolation of 2026 is closed. UK desks are closed. Monday 28 December is the UK substitute bank holiday because Boxing Day fell on Saturday. UAE and India may have skeleton cover on 28–31 December; that is not a booked isolation walkthrough. Send the Boxing Day weekend packet async: five-line one-pager, two seed organisation names, the two login names for Monday 4 January 2027, the named signer, and Thursday 24's pass or fail if it exists. First live slot is Monday 4 January, typically 09:00–12:00 London / 14:30–17:30 Mumbai. The paste-ready Boxing Day weekend send is on /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai. We do not operate a UK or Dubai office.",
       },
       {
         question:
-          "What happens if the multi-tenant packet arrives on Christmas Day?",
+          "What happens if the multi-tenant packet arrives on Boxing Day?",
         answer:
-          "It sits async. Thursday 24 last-proof is gone. Isolation of 2026 is closed. A packet that arrives today, Friday 25 December Christmas Day, is read when cover returns. Nothing live runs until Monday 4 January 2027. A written go or stop before New Year is unlikely. Send it anyway so Monday's slot is a walkthrough, not a chase. The paste-ready January reopen agenda is on /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai. We do not operate a UK or Dubai office.",
+          "It sits async. Thursday 24 last-proof is gone. Christmas Day is gone. Isolation of 2026 is closed. A packet that arrives today, Saturday 26 December Boxing Day, is read when cover returns. Nothing live runs until Monday 4 January 2027. A written go or stop before New Year is unlikely. Send it anyway so Monday's slot is a walkthrough, not a chase. The paste-ready Boxing Day weekend send is on /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai. We do not operate a UK or Dubai office.",
       },
       {
         question:
           "When is the last live multi-tenant isolation walkthrough of 2026?",
         answer:
-          "Thursday 24 December Christmas Eve. That slot is gone. Isolation of 2026 is closed. There is no remaining isolation on Friday 25 Christmas Day, Boxing Day 26 December, or 28–31 December unless the three named people already confirmed they answer, which is not a default. The next live slot is Monday 4 January 2027. Bring Thursday 24's pass or fail into that January slot. The paste-ready January reopen agenda is on /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai. We do not operate a UK or Dubai office.",
+          "Thursday 24 December Christmas Eve. That slot is gone. Christmas Day is gone. Isolation of 2026 is closed. Today is Saturday 26 December Boxing Day. There is no remaining isolation today, on Sunday 27 December, on Monday 28 December UK substitute bank holiday, or on 29–31 December unless the three named people already confirmed they answer, which is not a default. The next live slot is Monday 4 January 2027. Bring Thursday 24's pass or fail into that January slot. The paste-ready Boxing Day weekend send is on /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai. We do not operate a UK or Dubai office.",
       },
       {
         question:
           "Who has to be named for Monday 4 January 2027 multi-tenant isolation?",
         answer:
-          "Name three people, or the same person three times, who will answer Monday 4 January 09:00 London / 14:30 Mumbai: who logs in as Tenant A; who logs in as Tenant B; and who writes pass or fail on isolation. If seeds are not on staging, also name who can invite the studio to the repo and who can change DNS or hand over the cloud account. A Christmas Day login is not that slot. A contractor still on leave that Monday is a stop on that line. The paste-ready January reopen agenda is on /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai. We do not operate a UK or Dubai office.",
+          "Name three people, or the same person three times, who will answer Monday 4 January 09:00 London / 14:30 Mumbai: who logs in as Tenant A; who logs in as Tenant B; and who writes pass or fail on isolation. If seeds are not on staging, also name who can invite the studio to the repo and who can change DNS or hand over the cloud account. A Boxing Day login is not that slot. A contractor still on leave that Monday is a stop on that line. The paste-ready Boxing Day weekend send is on /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai. We do not operate a UK or Dubai office.",
       },
       {
         question:
@@ -359,7 +359,7 @@ export const services = [
         question:
           "Who logs in as Tenant A and Tenant B on the isolation walkthrough?",
         answer:
-          "Two named logins who will answer Monday 4 January 2027. The same person with two accounts is allowed. A committee watching a demo is not a walkthrough. Isolation of 2026 is closed. A Christmas Day cover is not the January login. A contractor still on leave that Monday is a stop on that line. The 45-minute January reopen agenda is on /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai.",
+          "Two named logins who will answer Monday 4 January 2027. The same person with two accounts is allowed. A committee watching a demo is not a walkthrough. Isolation of 2026 is closed. A Boxing Day cover is not the January login. A contractor still on leave that Monday is a stop on that line. The 45-minute January reopen agenda is on /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai.",
       },
       {
         question:
@@ -375,33 +375,39 @@ export const services = [
       },
       {
         question:
-          "What still fits on Friday 25 December Christmas Day?",
+          "What still fits on Saturday 26 December Boxing Day?",
         answer:
-          "The January reopen packet, async. Isolation of 2026 is closed. There is no live walkthrough today. After Thursday 24 last-proof, nothing live remains until Monday 4 January 2027. Send the five-line one-pager, two seed names, two January login names, the named signer, and Thursday 24's pass or fail if it exists, on email or WhatsApp +91 9619118917. Boxing Day 26 December is also not a live isolation morning. Do not cut over to production unsupervised over the break. The briefing page is /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai. We do not operate a UK or Dubai office.",
+          "The Boxing Day weekend send, async. Isolation of 2026 is closed. Christmas Day is gone. There is no live walkthrough today. After Thursday 24 last-proof, nothing live remains until Monday 4 January 2027. Send the five-line one-pager, two seed names, two January login names, the named signer, and Thursday 24's pass or fail if it exists, on email or WhatsApp +91 9619118917. Sunday 27 December and Monday 28 December UK substitute bank holiday are also not live isolation mornings. Do not cut over to production unsupervised over the Boxing Day weekend. The briefing page is /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai. We do not operate a UK or Dubai office.",
       },
       {
         question:
           "When is the first live multi-tenant isolation slot in January?",
         answer:
-          "Monday 4 January 2027, the first full UK week after New Year. London 09:00–12:00 is Mumbai 14:30–17:30. Isolation of 2026 is closed. Boxing Day 26 December is not a slot. UAE and India may have skeleton cover on 28–31 December; do not treat those days as a booked isolation morning unless the three named people already confirmed they answer. Bring Thursday 24's pass or fail into that January slot, or Wednesday 23's if Thursday never ran. The briefing page is /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai. We do not operate a UK or Dubai office.",
+          "Monday 4 January 2027, the first full UK week after New Year. London 09:00–12:00 is Mumbai 14:30–17:30. Isolation of 2026 is closed. Today is Boxing Day and is not a slot. Sunday 27 December is not a slot. Monday 28 December is the UK substitute bank holiday for Boxing Day and is not a slot. New Year's Day Friday 1 January 2027 is not a slot. UAE and India may have skeleton cover on 28–31 December; do not treat those days as a booked isolation morning unless the three named people already confirmed they answer. Bring Thursday 24's pass or fail into that January slot, or Wednesday 23's if Thursday never ran. The briefing page is /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai. We do not operate a UK or Dubai office.",
       },
       {
         question:
-          "Can a multi-tenant SaaS MVP cut over to production on Christmas Day?",
+          "Can a multi-tenant SaaS MVP cut over to production on Boxing Day?",
         answer:
-          "No. Isolation of 2026 is closed. Christmas Day is not a cutover. Thursday 24 last-proof wrote pass or fail. It did not flip DNS, issue live Stripe keys, or move tenant data into production. If isolation still failed on Thursday, write FAIL into the January template. If it passed, GO still means the first named January overlap, not an unsupervised cutover over Christmas, Boxing Day, or New Year. The briefing page is /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai. We do not operate a UK or Dubai office.",
+          "No. Isolation of 2026 is closed. Boxing Day is not a cutover. Thursday 24 last-proof wrote pass or fail. It did not flip DNS, issue live Stripe keys, or move tenant data into production. If isolation still failed on Thursday, write FAIL into the January template. If it passed, GO still means the first named January overlap, not an unsupervised cutover over Boxing Day weekend, Monday 28 UK substitute bank holiday, or New Year. The briefing page is /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai. We do not operate a UK or Dubai office.",
       },
       {
         question:
-          "Is Boxing Day 26 December a live isolation morning?",
+          "Is Sunday 27 December a live isolation morning?",
         answer:
-          "No. Isolation of 2026 closed after Thursday 24 December Christmas Eve. Boxing Day is not a walkthrough. UK desks are closed. A skeleton UAE or India desk on 28–31 December is not a booked isolation morning unless the three named people already confirmed they answer. Next live slot: Monday 4 January 2027. The briefing page is /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai. We do not operate a UK or Dubai office.",
+          "No. Isolation of 2026 closed after Thursday 24 December Christmas Eve. Christmas Day is gone. Boxing Day is today and is not a walkthrough. Sunday 27 December is not a walkthrough. UK desks stay closed. Next live slot: Monday 4 January 2027. The briefing page is /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai. We do not operate a UK or Dubai office.",
       },
       {
         question:
-          "What belongs in the January reopen packet?",
+          "Is Monday 28 December a live isolation morning?",
         answer:
-          "Five lines: tenancy model, first tenant, isolation rule, billing per tenant plus studio invoice, staging with two seed organisations. Two seed organisation names. Who logs in as Tenant A and Tenant B on Monday 4 January 2027. The named signer. Thursday 24's pass or fail if it exists. Send it async today on the contact page or WhatsApp +91 9619118917 so Monday's slot is a walkthrough, not a chase. The briefing page is /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai. We do not operate a UK or Dubai office.",
+          "No. Monday 28 December 2026 is the UK substitute bank holiday because Boxing Day fell on Saturday. Isolation of 2026 is closed. A skeleton UAE or India desk on 28–31 December is not a booked isolation morning unless the three named people already confirmed they answer. Next live slot: Monday 4 January 2027. The briefing page is /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai. We do not operate a UK or Dubai office.",
+      },
+      {
+        question:
+          "What belongs in the Boxing Day weekend send?",
+        answer:
+          "Five lines: tenancy model, first tenant, isolation rule, billing per tenant plus studio invoice, staging with two seed organisations. Two seed organisation names. Who logs in as Tenant A and Tenant B on Monday 4 January 2027. The named signer. Thursday 24's pass or fail if it exists. Send it async today, Saturday 26 December Boxing Day, on the contact page or WhatsApp +91 9619118917 so Monday's slot is a walkthrough, not a chase. The briefing page is /blog/multi-tenant-saas-mvp-brief. Delivery is remote from Mumbai. We do not operate a UK or Dubai office.",
       },
       {
         question: "How should a UK team brief a remote studio for a first SaaS MVP?",
